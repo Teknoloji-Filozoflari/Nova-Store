@@ -1,6 +1,6 @@
 id = "neofetch"
 name = "neofetch"
-description = "Sistem bilgisi ASCII logo ile (bakımda)."
+description = "Sistem bilgisi ASCII logo ile. Artık geliştirilmiyor; yerine fastfetch önerilir."
 category = "system"
 source = "https://github.com/dylanaraps/neofetch"
 license = "MIT"

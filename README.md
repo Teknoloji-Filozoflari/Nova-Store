@@ -6,7 +6,7 @@ Signed, PR-reviewed application catalog for
 Contributors add apps here; Nova fetches **signed** release artifacts only and
 falls back to the last trusted catalog if verification fails.
 
-**519 apps** across 18 categories · Trust A 401 · B 7 · C 88 · D 23
+**506 apps** across 18 categories · Trust A 395 · B 7 · C 83 · D 21
 
 > Catalog entries below are generated from `apps/**/*.toml` (name, short
 > description, upstream link). Install methods and trust classes live in those
@@ -48,18 +48,18 @@ Details: [docs/catalog-signing.md](docs/catalog-signing.md) ·
 | [Dosya ve Arama](#files) | 41 | Finders, fuzzy selectors, file managers, and search. |
 | [Geliştirme](#development) | 67 | HTTP clients, JSON tools, language CLIs, and developer utilities. |
 | [Editörler](#editors) | 22 | Terminal editors and modal text editing tools. |
-| [Sistem](#system) | 32 | Process monitors, disk tools, and host observability. |
-| [Paneller](#panels) | 21 | Dashboards and system overview panels. |
-| [Ağ](#networking) | 32 | DNS, bandwidth, traceroute, and network diagnostics. |
-| [Konteyner](#containers) | 37 | Docker, Kubernetes, and container inspection tools. |
+| [Sistem](#system) | 29 | Process monitors, disk tools, and host observability. |
+| [Paneller](#panels) | 20 | Dashboards and system overview panels. |
+| [Ağ](#networking) | 31 | DNS, bandwidth, traceroute, and network diagnostics. |
+| [Konteyner](#containers) | 36 | Docker, Kubernetes, and container inspection tools. |
 | [Veritabanı](#database) | 19 | Database CLIs, TUI clients, and query helpers. |
 | [Güvenlik](#security) | 25 | Crypto, secrets, scanners, and signing tooling. |
-| [Medya](#media) | 18 | Audio, video, and image terminal tools. |
-| [Mesajlaşma](#messaging) | 21 | IRC, Matrix, and chat terminal clients. |
-| [Verimlilik](#productivity) | 31 | Terminal multiplexers, notes, backup, and workflow helpers. |
-| [Oyunlar](#games) | 26 | Terminal games and playful diversions. |
-| [Ekran Koruyucular](#screensavers) | 11 | ASCII / terminal screensaver animations. |
-| [Web](#web) | 12 | Text-mode browsers and web fetch helpers. |
+| [Medya](#media) | 16 | Audio, video, and image terminal tools. |
+| [Mesajlaşma](#messaging) | 20 | IRC, Matrix, and chat terminal clients. |
+| [Verimlilik](#productivity) | 30 | Terminal multiplexers, notes, backup, and workflow helpers. |
+| [Oyunlar](#games) | 22 | Terminal games and playful diversions. |
+| [Ekran Koruyucular](#screensavers) | 13 | ASCII / terminal screensaver animations. |
+| [Web](#web) | 11 | Text-mode browsers and web fetch helpers. |
 | [Günlük](#daily) | 59 | Everyday utilities and general-purpose CLIs. |
 
 ## Trust classes
@@ -128,7 +128,7 @@ Git TUIs, diff tools, and VCS helpers.
 | [GitHub CLI](https://cli.github.com/) | GitHub için resmi komut satırı aracı (PR, issue, Actions). | A | `apt` |
 | [gitoxide](https://github.com/Byron/gitoxide) | Rust ile yazılmış hızlı Git uygulaması (gix). | A | `pacman` |
 | [gitu](https://github.com/altsem/gitu) | Magit esinli TUI Git istemcisi. | A | `pacman` |
-| [gitui](https://github.com/extrawurst/gitui) | Rust ile yazılmış hızlı Git terminal arayüzü. | A | `apt` |
+| [gitui](https://github.com/extrawurst/gitui) | Rust ile yazılmış hızlı Git terminal arayüzü. | A | `pacman` |
 | [glab](https://gitlab.com/gitlab-org/cli) | GitLab resmi CLI. | A | `pacman` |
 | [jj](https://github.com/jj-vcs/jj) | Jujutsu: Git uyumlu, basit ve güçlü sürüm kontrol sistemi. | A | `pacman` |
 | [lazygit](https://github.com/jesseduffield/lazygit) | Git işlemleri için klavye odaklı terminal arayüzü. | B | `download_archive` |
@@ -316,18 +316,15 @@ Process monitors, disk tools, and host observability.
 | [inxi](https://smxi.org/docs/inxi.htm) | Sistem bilgi özeti. | A | `pacman` |
 | [kmon](https://github.com/orhun/kmon) | Linux çekirdek yöneticisi ve etkinlik monitörü. | C | `cargo` |
 | [lazyjournal](https://github.com/Lifailon/lazyjournal) | journalctl, dosya ve konteyner günlükleri için TUI. | A | `brew` |
-| [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) | [macOS] Önbellek/log tarayıp Trash’e taşıyan disk temizleme TUI’si. | A | `brew` |
 | [macchina](https://github.com/Macchina-CLI/macchina) | Hızlı sistem bilgisi (Rust). | A | `pacman` |
-| [macmon](https://github.com/vladkens/macmon) | [macOS] Apple Silicon için sudosuz gerçek zamanlı performans monitörü. | A | `brew` |
 | [ncpamixer](https://github.com/fulhax/ncpamixer) | ncurses PulseAudio karıştırıcı. | A | `pacman` |
-| [neofetch](https://github.com/dylanaraps/neofetch) | Sistem bilgisi ASCII logo ile (bakımda). | A | `pacman` |
+| [neofetch](https://github.com/dylanaraps/neofetch) | Sistem bilgisi ASCII logo ile. Artık geliştirilmiyor; yerine fastfetch önerilir. | A | `pacman` |
 | [nerdlog](https://github.com/dimonomid/nerdlog) | Zaman çizelgeli, uzak öncelikli çoklu host TUI log görüntüleyici. | A | `brew` |
 | [nmon](https://nmon.sourceforge.io/) | Linux performans ve kaynak izleme aracı. | A | `pacman` |
 | [nvtop](https://github.com/Syllo/nvtop) | AMD, Intel ve NVIDIA GPU süreç monitörü. | A | `apt` |
 | [paleofetch](https://github.com/ssleert/paleofetch) | C ile yazılmış hızlı neofetch. | D | `manual` |
 | [powertop](https://github.com/fenrus75/powertop) | Güç tüketimi analizcisi. | A | `pacman` |
 | [procs](https://github.com/dalance/procs) | Modern, kullanıcı dostu ps alternatifi. | C | `cargo` |
-| [pstop](https://github.com/psmux/pstop) | [Windows] Çekirdek başına CPU çubukları ve ağaç görünümlü htop tarzı sistem monitörü. | C | `cargo` |
 | [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer) | PulseAudio/PipeWire TUI karıştırıcı. | A | `pacman` |
 | [screenfetch](https://github.com/KittyKatt/screenFetch) | Sistem bilgisi görüntüleyici. | A | `pacman` |
 | [sensors](https://hwmon.wiki.kernel.org/lm_sensors) | Donanım sensörleri. | A | `pacman` |
@@ -345,7 +342,7 @@ Dashboards and system overview panels.
 | App | Description | Trust | Install |
 |-----|-------------|:-----:|---------|
 | [atop](https://www.atoptool.nl/) | Gelişmiş sistem/process izleyici. | A | `pacman` |
-| [bashtop](https://github.com/aristocratos/bashtop) | Bash kaynak izleyici (btop atası). | A | `pacman` |
+| [bashtop](https://github.com/aristocratos/bashtop) | Bash kaynak izleyici. Artık geliştirilmiyor; yerine btop önerilir. | A | `pacman` |
 | [below](https://github.com/facebookincubator/below) | Facebook'un zaman yolculuklu kaynak izleyicisi. | A | `pacman` |
 | [bmon](https://github.com/tgraf/bmon) | Bant genişliği izleyici ve hız ölçer. | A | `pacman` |
 | [bpytop](https://github.com/aristocratos/bpytop) | Python kaynak izleyici. | A | `pacman` |
@@ -364,7 +361,6 @@ Dashboards and system overview panels.
 | [ticker](https://github.com/achannarasappa/ticker) | Hisse senedi, kripto ve türev fiyatlarını terminalde izler. | A | `brew` |
 | [tiptop](https://github.com/nschloe/tiptop) | Modern kaynak izleyici. | C | `pipx` |
 | [viddy](https://github.com/sachaos/viddy) | Modern watch, tarihçe ve diff ile. | A | `pacman` |
-| [ytop](https://github.com/cjbassi/ytop) | Rust TUI sistem izleyici (gotop esinli). | C | `cargo` |
 
 <a id="networking"></a>
 
@@ -388,11 +384,10 @@ DNS, bandwidth, traceroute, and network diagnostics.
 | [mosh](https://mosh.org/) | Kopmalara dayanıklı mobil kabuk (SSH alternatifi). | A | `pacman` |
 | [mtr](https://github.com/traviscross/mtr) | ping ve traceroute'u birleştiren ağ tanılama aracı. Hedef adresi vermek gerekir. | A | `apt` |
 | [ncat](https://nmap.org/ncat/) | Nmap netcat (ncat). | A | `pacman` |
-| [netcat](https://nmap.org/ncat/) | TCP/UDP İsviçre çakısı. | A | `pacman` |
+| [netcat](https://man.openbsd.org/nc.1) | TCP/UDP İsviçre çakısı (OpenBSD netcat). | A | `pacman` |
 | [nmap](https://nmap.org/) | Ağ keşif ve güvenlik tarama aracı. | A | `apt` |
 | [oha](https://github.com/hatoo/oha) | HTTP yük üreteci (rakyll/hey esinli, TUI). | A | `pacman` |
 | [oryx](https://github.com/pythops/oryx) | eBPF ile ağ trafiği dinleme TUI'si. | A | `pacman` |
-| [psnet](https://github.com/psmux/psnet) | [Windows] Hız grafikleri ve DNS çözümlemeli gerçek zamanlı ağ monitörü TUI. | C | `cargo` |
 | [rustnet](https://github.com/domcyrus/rustnet) | eBPF ve paket incelemesiyle gerçek zamanlı ağ izleme TUI'si. | A | `pacman` |
 | [rustscan](https://github.com/bee-san/RustScan) | Hızlı modern port tarayıcı. | A | `pacman` |
 | [socat](https://github.com/3ndG4me/socat) | Çok amaçlı röle (netcat++). | A | `pacman` |
@@ -439,7 +434,6 @@ Docker, Kubernetes, and container inspection tools.
 | [kubens](https://github.com/ahmetb/kubectx) | Kubernetes namespace değiştirici. | A | `pacman` |
 | [kubetui](https://github.com/sarub0b0/kubetui) | Kubernetes kaynakları için TUI. | C | `cargo` |
 | [kustomize](https://kustomize.io/) | Kubernetes YAML özelleştirme. | A | `pacman` |
-| [lazycontainer](https://github.com/andreybleme/lazycontainer) | [macOS] Apple Containers yönetimi için TUI. | A | `brew` |
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | Docker konteynerleri, imajları ve günlükleri için terminal arayüzü. | B | `download_archive` |
 | [lfk](https://github.com/janosmiko/lfk) | Kubernetes kaynaklarını gezmek için klavye odaklı TUI. | A | `brew` |
 | [minikube](https://minikube.sigs.k8s.io/) | Yerel Kubernetes kümesi. | A | `pacman` |
@@ -530,12 +524,10 @@ Audio, video, and image terminal tools.
 | [freeze](https://github.com/charmbracelet/freeze) | Kod ve terminal çıktısından görüntü üreten Charm aracı. | A | `brew` |
 | [jp2a](https://github.com/cslarsen/jp2a) | JPEG görsellerini ASCII sanata dönüştürür. | A | `pacman` |
 | [mpc](https://www.musicpd.org/clients/mpc/) | MPD için minimalist komut satırı istemcisi. | A | `pacman` |
-| [mpsyt](https://github.com/mps-youtube/mps-youtube) | YouTube müzik CLI (bakımda). | C | `pipx` |
 | [mpv](https://mpv.io/) | Özgür, açık kaynaklı medya oynatıcı (CLI/TUI dostu). | A | `apt` |
 | [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp) | MPD için özellikli müzik istemcisi. | A | `pacman` |
 | [ncspot](https://github.com/hrkfdn/ncspot) | Spotify için ncurses istemcisi. | C | `cargo` |
 | [playerctl](https://github.com/altdesktop/playerctl) | MPRIS medya oynatıcı denetleyicisi (Spotify, VLC, …). | A | `pacman` |
-| [spt](https://github.com/Rigellute/spotify-tui) | Spotify TUI istemcisi. | A | `pacman` |
 | [termusic](https://github.com/tramhao/termusic) | Rust terminal müzik çalar. | C | `cargo` |
 | [timg](https://github.com/hzeller/timg) | Terminal görüntü ve video görüntüleyici. | A | `brew` |
 | [viu](https://github.com/atanunq/viu) | Basit terminal görüntü görüntüleyici. | A | `pacman` |
@@ -565,7 +557,6 @@ IRC, Matrix, and chat terminal clients.
 | [profanity](https://profanity-im.github.io/) | Konsol XMPP istemcisi. | A | `pacman` |
 | [senpai](https://git.sr.ht/~delthas/senpai) | Modern IRC istemcisi. | A | `pacman` |
 | [signal-cli](https://github.com/AsamK/signal-cli) | Signal için resmi olmayan komut satırı istemcisi. | D | `manual` |
-| [slack-term](https://github.com/erroneousboat/slack-term) | Slack terminal istemcisi. | D | `manual` |
 | [tiny](https://github.com/osa1/tiny) | Rust IRC istemcisi. | A | `pacman` |
 | [toot](https://github.com/ihabunek/toot) | Mastodon CLI istemcisi. | A | `pacman` |
 | [tut](https://github.com/RasmusLindroth/tut) | Mastodon için TUI istemcisi. | A | `brew` |
@@ -596,7 +587,6 @@ Terminal multiplexers, notes, backup, and workflow helpers.
 | [khard](https://github.com/lucc/khard) | CardDAV / vCard konsol adres defteri yöneticisi. | A | `pacman` |
 | [mcfly](https://github.com/cantino/mcfly) | Akıllı kabuk geçmişi araması. | A | `pacman` |
 | [navi](https://github.com/denisidoro/navi) | Etkileşimli cheatsheet aracı. | C | `cargo` |
-| [psmux](https://github.com/psmux/psmux) | [Windows] PowerShell/Windows Terminal için yerel tmux uyumlu çoğullayıcı. | C | `cargo` |
 | [restic](https://restic.net/) | Hızlı, güvenli ve verimli yedekleme aracı. | A | `pacman` |
 | [screen](https://www.gnu.org/software/screen/) | GNU Screen — klasik terminal çoğullayıcı. | A | `pacman` |
 | [slides](https://github.com/maaslalani/slides) | Markdown ile terminal sunumları. | A | `brew` |
@@ -623,12 +613,9 @@ Terminal games and playful diversions.
 | [2048](https://github.com/tiehuis/2048-cli) | 2048 terminal oyunu. | A | `pacman` |
 | [2048-cli](https://github.com/tiehuis/2048-cli) | Terminalde 2048 oyunu. | A | `apt` |
 | [Angband](https://rephial.org/) | Roguelike zindan keşfi. | A | `pacman` |
-| [asciiquarium](https://robobunny.com/projects/asciiquarium/html/) | ASCII akvaryum ekran koruyucusu. | A | `apt` |
 | [bastet](https://fph.altervista.org/prog/bastet.html) | Terminal Tetris (bastard tetris). | A | `apt` |
 | [bsdgames](https://github.com/vattam/BSDGames) | Klasik BSD terminal oyunları seti. | A | `pacman` |
-| [cbonsai](https://gitlab.com/jallbrit/cbonsai) | Terminalde büyüyen bonsai ağacı. | A | `pacman` |
 | [chess-tui](https://github.com/thomas-daniels/chess-tui) | Terminal satranç arayüzü. | C | `cargo` |
-| [cmatrix](https://github.com/abishekvashok/cmatrix) | Matrix yağmuru ekran efekti. | A | `apt` |
 | [cowsay](https://github.com/tnalpgge/rank-amateur-cowsay) | Konuşan inek ASCII sanatı. | A | `pacman` |
 | [Dungeon Crawl Stone Soup](https://crawl.develz.org/) | Roguelike macera (crawl). | A | `pacman` |
 | [fortune](https://www.ibiblio.org/pub/linux/games/amusements/fortune/) | Rastgele özlü sözler. | A | `pacman` |
@@ -643,7 +630,6 @@ Terminal games and playful diversions.
 | [pacman4console](https://github.com/ebuchman/pacman-console) | Konsol Pac-Man. | A | `pacman` |
 | [robotfindskitten](https://robotfindskitten.org/) | robotfindskitten zen oyunu. | A | `pacman` |
 | [sl](https://github.com/mtoyoda/sl) | ls yazım hatası için buharlı tren. | A | `pacman` |
-| [tetris](https://github.com/vattam/BSDGames) | BSD tetris (bsd-games). | A | `pacman` |
 | [ttysolitaire](https://github.com/mpereira/tty-solitaire) | Terminal solitaire. | A | `pacman` |
 | [typespeed](https://typespeed.sourceforge.net/) | Yazma hızı yarışı. | A | `pacman` |
 
@@ -656,8 +642,10 @@ ASCII / terminal screensaver animations.
 | App | Description | Trust | Install |
 |-----|-------------|:-----:|---------|
 | [asciimatics](https://github.com/peterbrittain/asciimatics) | ASCII animasyon kütüphanesi demo. | C | `pipx` |
+| [asciiquarium](https://robobunny.com/projects/asciiquarium/html/) | ASCII akvaryum ekran koruyucusu. | A | `pacman` |
 | [astroterm](https://github.com/da-luce/astroterm) | Terminal için planetaryum / gökyüzü görüntüleyici. | A | `pacman` |
-| [bonsai.sh](https://gitlab.com/jallbrit/cbonsai) | Kabuk ile bonsai ağacı. | D | `manual` |
+| [cbonsai](https://gitlab.com/jallbrit/cbonsai) | Terminalde büyüyen bonsai ağacı. | A | `pacman` |
+| [cmatrix](https://github.com/abishekvashok/cmatrix) | Matrix yağmuru ekran efekti. | A | `apt` |
 | [lavat](https://github.com/AngelJumbo/lavat) | Lava lamba ASCII animasyonu. | D | `manual` |
 | [nyancat](https://github.com/klange/nyancat) | Nyan Cat terminal animasyonu. | A | `pacman` |
 | [pipes.sh](https://github.com/pipeseroni/pipes.sh) | Rastgele boru ekran koruyucusu. | A | `pacman` |
@@ -682,7 +670,6 @@ Text-mode browsers and web fetch helpers.
 | [chawan](https://git.sr.ht/~bptato/chawan) | Modern terminal web tarayıcı. | A | `pacman` |
 | [ddgr](https://github.com/jarun/ddgr) | DuckDuckGo komut satırı arama aracı. | A | `apt` |
 | [elinks](https://github.com/rkd77/elinks) | Gelişmiş metin web tarayıcı. | A | `pacman` |
-| [googler](https://github.com/jarun/googler) | Google arama CLI (bakımda). | A | `pacman` |
 | [links](https://github.com/twibright-links/links) | Metin web tarayıcı. | A | `pacman` |
 | [Lynx](https://lynx.invisible-island.net/) | Klasik metin kipinde web tarayıcı. | A | `apt` |
 | [newsboat](https://newsboat.org/) | RSS/Atom besleme okuyucusu. | A | `apt` |
@@ -748,11 +735,10 @@ Everyday utilities and general-purpose CLIs.
 | [ttygif](https://github.com/icholy/ttygif) | ttyrec → GIF dönüştürücü. | A | `pacman` |
 | [unzip](https://infozip.sourceforge.net/UnZip.html) | ZIP arşivlerini açma aracı. | A | `apt` |
 | [vhs](https://github.com/charmbracelet/vhs) | Charmbracelet terminal GIF kaydı. | A | `pacman` |
-| [visiData](https://www.visidata.org/) | Tablo verisi keşif TUI (vd). | A | `pacman` |
+| [VisiData](https://www.visidata.org/) | Tablo verisi keşif TUI (vd). | A | `pacman` |
 | [watson](https://github.com/TailorDev/Watson) | Zarif zaman takip CLI. | C | `pipx` |
 | [when](https://github.com/bcg/when) | Basit komut satırı kişisel takvim aracı. | A | `pacman` |
 | [wordgrinder](https://cowlark.com/wordgrinder/) | Terminal kelime işlemci. | A | `pacman` |
 | [xsv](https://github.com/BurntSushi/xsv) | Hızlı CSV komut satırı araç seti. | C | `cargo` |
 | [yq](https://github.com/mikefarah/yq) | YAML, JSON ve TOML sorgulama ve dönüştürme aracı. | A | `brew` |
 | [zk](https://github.com/zk-org/zk) | Zettelkasten not CLI. | A | `pacman` |
-

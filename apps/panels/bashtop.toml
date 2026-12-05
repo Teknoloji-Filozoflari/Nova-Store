@@ -1,6 +1,6 @@
 id = "bashtop"
 name = "bashtop"
-description = "Bash kaynak izleyici (btop atası)."
+description = "Bash kaynak izleyici. Artık geliştirilmiyor; yerine btop önerilir."
 category = "panels"
 source = "https://github.com/aristocratos/bashtop"
 license = "Apache-2.0"

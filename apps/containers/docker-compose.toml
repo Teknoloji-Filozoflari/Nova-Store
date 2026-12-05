@@ -12,6 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "docker-compose"]
 install_notes = """
 pacman: sudo pacman -S docker-compose
-apt: sudo apt install docker-compose-plugin
+apt: sudo apt install docker-compose-v2
 Resmî: https://docs.docker.com/compose/
 """
