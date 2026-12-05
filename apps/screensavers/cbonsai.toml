@@ -1,7 +1,7 @@
 id = "cbonsai"
 name = "cbonsai"
 description = "Terminalde büyüyen bonsai ağacı."
-category = "games"
+category = "screensavers"
 source = "https://gitlab.com/jallbrit/cbonsai"
 license = "GPL-3.0"
 executable = "cbonsai"

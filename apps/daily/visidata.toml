@@ -1,5 +1,5 @@
-id = "vz"
-name = "visiData"
+id = "visidata"
+name = "VisiData"
 description = "Tablo verisi keşif TUI (vd)."
 category = "daily"
 source = "https://www.visidata.org/"

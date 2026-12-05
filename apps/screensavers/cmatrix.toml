@@ -1,7 +1,7 @@
 id = "cmatrix"
 name = "cmatrix"
 description = "Matrix yağmuru ekran efekti."
-category = "games"
+category = "screensavers"
 source = "https://github.com/abishekvashok/cmatrix"
 license = "GPL-3.0"
 executable = "cmatrix"

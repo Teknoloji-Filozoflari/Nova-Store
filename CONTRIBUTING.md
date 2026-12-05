@@ -18,6 +18,8 @@ not in the Nova Rust tree.
    ```bash
    python3 -m pip install -r requirements-dev.txt
    python3 scripts/validate_catalog.py
+   python3 scripts/build_catalog.py   # metadata/catalog.json
+   python3 scripts/build_readme.py    # README app index
    ```
 
 5. Open a pull request. CI must pass before merge.

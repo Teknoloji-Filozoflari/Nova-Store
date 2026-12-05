@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-09T20:47:13Z",
+  "generated_at": "2026-12-05T11:03:46Z",
   "apps": [
     {
       "id": "2048",
@@ -427,11 +427,11 @@
       "id": "asciiquarium",
       "name": "asciiquarium",
       "description": "ASCII akvaryum ekran koruyucusu.",
-      "category": "games",
+      "category": "screensavers",
       "source": "https://robobunny.com/projects/asciiquarium/html/",
       "license": "GPL-2.0",
       "executable": "asciiquarium",
-      "install_method": "apt",
+      "install_method": "pacman",
       "supported_platforms": [
         "linux-x64",
         "linux-aarch64"
@@ -440,12 +440,12 @@
       "trust_class": "A",
       "install_command": [
         "sudo",
-        "apt",
-        "install",
-        "-y",
+        "pacman",
+        "-S",
+        "--noconfirm",
         "asciiquarium"
       ],
-      "install_notes": "brew: brew install asciiquarium\napt: sudo apt install asciiquarium\npacman: sudo pacman -S asciiquarium\nResmî: https://robobunny.com/projects/asciiquarium/html/\n"
+      "install_notes": "brew: brew install asciiquarium\npacman: sudo pacman -S asciiquarium\nResmî: https://robobunny.com/projects/asciiquarium/html/\n"
     },
     {
       "id": "ast-grep",
@@ -662,7 +662,7 @@
     {
       "id": "bashtop",
       "name": "bashtop",
-      "description": "Bash kaynak izleyici (btop atası).",
+      "description": "Bash kaynak izleyici. Artık geliştirilmiyor; yerine btop önerilir.",
       "category": "panels",
       "source": "https://github.com/aristocratos/bashtop",
       "license": "Apache-2.0",
@@ -923,23 +923,6 @@
       "install_notes": "pacman: sudo pacman -S bmon\napt: sudo apt install bmon\nbrew: brew install bmon\n"
     },
     {
-      "id": "bonsai-sh",
-      "name": "bonsai.sh",
-      "description": "Kabuk ile bonsai ağacı.",
-      "category": "screensavers",
-      "source": "https://gitlab.com/jallbrit/cbonsai",
-      "license": "GPL-3.0",
-      "executable": "bonsai",
-      "install_method": "manual",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "none",
-      "trust_class": "D",
-      "install_notes": "cbonsai tercih edilir: pacman -S cbonsai\nResmî: https://gitlab.com/jallbrit/cbonsai\n"
-    },
-    {
       "id": "borg",
       "name": "borg",
       "description": "Tekilleştirmeli, sıkıştırmalı ve şifreli yedekleme (BorgBackup).",
@@ -1079,30 +1062,6 @@
         "browsh"
       ],
       "install_notes": "brew: brew install browsh\nResmî: https://www.brow.sh/\n"
-    },
-    {
-      "id": "bsd-tetris",
-      "name": "tetris",
-      "description": "BSD tetris (bsd-games).",
-      "category": "games",
-      "source": "https://github.com/vattam/BSDGames",
-      "license": "BSD-3-Clause",
-      "executable": "tetris",
-      "install_method": "pacman",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "elevated",
-      "trust_class": "A",
-      "install_command": [
-        "sudo",
-        "pacman",
-        "-S",
-        "--noconfirm",
-        "bsd-games"
-      ],
-      "install_notes": "pacman: sudo pacman -S bsd-games\napt: sudo apt install bsdgames\n"
     },
     {
       "id": "bsdgames",
@@ -1348,7 +1307,7 @@
       "id": "cbonsai",
       "name": "cbonsai",
       "description": "Terminalde büyüyen bonsai ağacı.",
-      "category": "games",
+      "category": "screensavers",
       "source": "https://gitlab.com/jallbrit/cbonsai",
       "license": "GPL-3.0",
       "executable": "cbonsai",
@@ -1592,7 +1551,7 @@
         "--noconfirm",
         "chezmoi"
       ],
-      "install_notes": "pacman: sudo pacman -S chezmoi\napt: sudo apt-get install chezmoi\ndnf: sudo dnf install chezmoi\nbrew: brew install chezmoi\nResmî: https://www.chezmoi.io/install/\n"
+      "install_notes": "pacman: sudo pacman -S chezmoi\ndnf: sudo dnf install chezmoi\nbrew: brew install chezmoi\nResmî: https://www.chezmoi.io/install/\n"
     },
     {
       "id": "choose",
@@ -1741,7 +1700,7 @@
       "id": "cmatrix",
       "name": "cmatrix",
       "description": "Matrix yağmuru ekran efekti.",
-      "category": "games",
+      "category": "screensavers",
       "source": "https://github.com/abishekvashok/cmatrix",
       "license": "GPL-3.0",
       "executable": "cmatrix",
@@ -2501,7 +2460,7 @@
         "--noconfirm",
         "docker-compose"
       ],
-      "install_notes": "pacman: sudo pacman -S docker-compose\napt: sudo apt install docker-compose-plugin\nResmî: https://docs.docker.com/compose/\n"
+      "install_notes": "pacman: sudo pacman -S docker-compose\napt: sudo apt install docker-compose-v2\nResmî: https://docs.docker.com/compose/\n"
     },
     {
       "id": "dockly",
@@ -3799,7 +3758,7 @@
       "source": "https://github.com/extrawurst/gitui",
       "license": "MIT",
       "executable": "gitui",
-      "install_method": "apt",
+      "install_method": "pacman",
       "supported_platforms": [
         "linux-x64",
         "linux-aarch64"
@@ -3808,12 +3767,12 @@
       "trust_class": "A",
       "install_command": [
         "sudo",
-        "apt",
-        "install",
-        "-y",
+        "pacman",
+        "-S",
+        "--noconfirm",
         "gitui"
       ],
-      "install_notes": "cargo: cargo install gitui\nbrew: brew install gitui\napt: sudo apt install gitui\npacman: sudo pacman -S gitui\nResmî: https://github.com/extrawurst/gitui#installation\n"
+      "install_notes": "cargo: cargo install gitui\nbrew: brew install gitui\npacman: sudo pacman -S gitui\nResmî: https://github.com/extrawurst/gitui#installation\n"
     },
     {
       "id": "glab",
@@ -3990,30 +3949,6 @@
         "gonzo"
       ],
       "install_notes": "brew: brew install gonzo\nResmî: https://github.com/control-theory/gonzo\n"
-    },
-    {
-      "id": "googler",
-      "name": "googler",
-      "description": "Google arama CLI (bakımda).",
-      "category": "web",
-      "source": "https://github.com/jarun/googler",
-      "license": "GPL-3.0",
-      "executable": "googler",
-      "install_method": "pacman",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "elevated",
-      "trust_class": "A",
-      "install_command": [
-        "sudo",
-        "pacman",
-        "-S",
-        "--noconfirm",
-        "googler"
-      ],
-      "install_notes": "pacman: sudo pacman -S googler\nResmî: https://github.com/jarun/googler\n"
     },
     {
       "id": "goose",
@@ -5227,7 +5162,7 @@
       "category": "editors",
       "source": "https://kakoune.org/",
       "license": "Unlicense",
-      "executable": "kakoune",
+      "executable": "kak",
       "install_method": "apt",
       "supported_platforms": [
         "linux-x64",
@@ -5537,27 +5472,6 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "Resmî: https://github.com/AngelJumbo/lavat\nmake && sudo make install\n"
-    },
-    {
-      "id": "lazycontainer",
-      "name": "lazycontainer",
-      "description": "[macOS] Apple Containers yönetimi için TUI.",
-      "category": "containers",
-      "source": "https://github.com/andreybleme/lazycontainer",
-      "license": "MIT",
-      "executable": "lazycontainer",
-      "install_method": "brew",
-      "supported_platforms": [
-        "macos-aarch64"
-      ],
-      "privilege": "user",
-      "trust_class": "A",
-      "install_command": [
-        "brew",
-        "install",
-        "lazycontainer"
-      ],
-      "install_notes": "brew: brew install lazycontainer\nGereksinim: brew install container (Apple containers CLI)\nResmî: https://github.com/andreybleme/lazycontainer\n"
     },
     {
       "id": "lazydocker",
@@ -5913,7 +5827,7 @@
       "install_notes": "pacman: sudo pacman -S lm_sensors\napt: sudo apt install lm-sensors\n"
     },
     {
-      "id": "lnk",
+      "id": "lnav",
       "name": "lnav",
       "description": "Gelişmiş günlük dosyası görüntüleyici.",
       "category": "daily",
@@ -6056,28 +5970,6 @@
       "install_notes": "apt: sudo apt install lynx\nbrew: brew install lynx\npacman: sudo pacman -S lynx\nResmî: https://lynx.invisible-island.net/\n"
     },
     {
-      "id": "mac-cleanup-go",
-      "name": "mac-cleanup-go",
-      "description": "[macOS] Önbellek/log tarayıp Trash’e taşıyan disk temizleme TUI’si.",
-      "category": "system",
-      "source": "https://github.com/2ykwang/mac-cleanup-go",
-      "license": "MIT",
-      "executable": "mac-cleanup",
-      "install_method": "brew",
-      "supported_platforms": [
-        "macos-x64",
-        "macos-aarch64"
-      ],
-      "privilege": "user",
-      "trust_class": "A",
-      "install_command": [
-        "brew",
-        "install",
-        "mac-cleanup-go"
-      ],
-      "install_notes": "brew: brew install mac-cleanup-go\nResmî: https://github.com/2ykwang/mac-cleanup-go\n"
-    },
-    {
       "id": "macchina",
       "name": "macchina",
       "description": "Hızlı sistem bilgisi (Rust).",
@@ -6100,27 +5992,6 @@
         "macchina"
       ],
       "install_notes": "pacman: sudo pacman -S macchina\ncargo: cargo install macchina\nResmî: https://github.com/Macchina-CLI/macchina\n"
-    },
-    {
-      "id": "macmon",
-      "name": "macmon",
-      "description": "[macOS] Apple Silicon için sudosuz gerçek zamanlı performans monitörü.",
-      "category": "system",
-      "source": "https://github.com/vladkens/macmon",
-      "license": "MIT",
-      "executable": "macmon",
-      "install_method": "brew",
-      "supported_platforms": [
-        "macos-aarch64"
-      ],
-      "privilege": "user",
-      "trust_class": "A",
-      "install_command": [
-        "brew",
-        "install",
-        "macmon"
-      ],
-      "install_notes": "brew: brew install macmon\ncargo: cargo install macmon\nResmî: https://github.com/vladkens/macmon\n"
     },
     {
       "id": "masscan",
@@ -6576,29 +6447,6 @@
       "install_notes": "pacman: sudo pacman -S mpc\nResmî: https://www.musicpd.org/clients/mpc/\n"
     },
     {
-      "id": "mps-youtube",
-      "name": "mpsyt",
-      "description": "YouTube müzik CLI (bakımda).",
-      "category": "media",
-      "source": "https://github.com/mps-youtube/mps-youtube",
-      "license": "GPL-3.0",
-      "executable": "mpsyt",
-      "install_method": "pipx",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "user",
-      "trust_class": "C",
-      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
-      "install_command": [
-        "pipx",
-        "install",
-        "mps-youtube"
-      ],
-      "install_notes": "pipx: pipx install mps-youtube\nResmî: https://github.com/mps-youtube/mps-youtube\n"
-    },
-    {
       "id": "mpv",
       "name": "mpv",
       "description": "Özgür, açık kaynaklı medya oynatıcı (CLI/TUI dostu).",
@@ -6986,7 +6834,7 @@
     {
       "id": "neofetch",
       "name": "neofetch",
-      "description": "Sistem bilgisi ASCII logo ile (bakımda).",
+      "description": "Sistem bilgisi ASCII logo ile. Artık geliştirilmiyor; yerine fastfetch önerilir.",
       "category": "system",
       "source": "https://github.com/dylanaraps/neofetch",
       "license": "MIT",
@@ -7107,9 +6955,9 @@
     {
       "id": "netcat",
       "name": "netcat",
-      "description": "TCP/UDP İsviçre çakısı.",
+      "description": "TCP/UDP İsviçre çakısı (OpenBSD netcat).",
       "category": "networking",
-      "source": "https://nmap.org/ncat/",
+      "source": "https://man.openbsd.org/nc.1",
       "license": "BSD-3-Clause",
       "executable": "nc",
       "install_method": "pacman",
@@ -7124,9 +6972,9 @@
         "pacman",
         "-S",
         "--noconfirm",
-        "gnu-netcat"
+        "openbsd-netcat"
       ],
-      "install_notes": "pacman: sudo pacman -S gnu-netcat openbsd-netcat\napt: sudo apt install netcat-openbsd\n"
+      "install_notes": "pacman: sudo pacman -S openbsd-netcat\napt: sudo apt install netcat-openbsd\n"
     },
     {
       "id": "nethack",
@@ -8504,51 +8352,6 @@
       }
     },
     {
-      "id": "psmux",
-      "name": "psmux",
-      "description": "[Windows] PowerShell/Windows Terminal için yerel tmux uyumlu çoğullayıcı.",
-      "category": "productivity",
-      "source": "https://github.com/psmux/psmux",
-      "license": "MIT",
-      "executable": "psmux",
-      "install_method": "cargo",
-      "supported_platforms": [
-        "windows-x64",
-        "windows-aarch64"
-      ],
-      "privilege": "user",
-      "trust_class": "C",
-      "risk_note": "crates.io üzerinden kurulur; Nova-Store imzası yoktur. WinGet/Scoop tercih edilebilir.",
-      "install_command": [
-        "cargo",
-        "install",
-        "psmux"
-      ],
-      "install_notes": "cargo: cargo install psmux\nwinget: winget install psmux\nscoop: scoop bucket add psmux https://github.com/psmux/scoop-psmux && scoop install psmux\nResmî: https://github.com/psmux/psmux\n"
-    },
-    {
-      "id": "psnet",
-      "name": "psnet",
-      "description": "[Windows] Hız grafikleri ve DNS çözümlemeli gerçek zamanlı ağ monitörü TUI.",
-      "category": "networking",
-      "source": "https://github.com/psmux/psnet",
-      "license": "MIT",
-      "executable": "psnet",
-      "install_method": "cargo",
-      "supported_platforms": [
-        "windows-x64"
-      ],
-      "privilege": "user",
-      "trust_class": "C",
-      "risk_note": "crates.io üzerinden kurulur; Nova-Store imzası yoktur. WinGet tercih edilebilir.",
-      "install_command": [
-        "cargo",
-        "install",
-        "psnet"
-      ],
-      "install_notes": "cargo: cargo install psnet\nwinget: winget install psmux.psnet\nResmî: https://github.com/psmux/psnet\n"
-    },
-    {
       "id": "psql",
       "name": "psql",
       "description": "PostgreSQL etkileşimli terminal.",
@@ -8571,28 +8374,6 @@
         "postgresql"
       ],
       "install_notes": "pacman: sudo pacman -S postgresql\napt: sudo apt install postgresql-client\nbrew: brew install libpq\n"
-    },
-    {
-      "id": "pstop",
-      "name": "pstop",
-      "description": "[Windows] Çekirdek başına CPU çubukları ve ağaç görünümlü htop tarzı sistem monitörü.",
-      "category": "system",
-      "source": "https://github.com/psmux/pstop",
-      "license": "MIT",
-      "executable": "pstop",
-      "install_method": "cargo",
-      "supported_platforms": [
-        "windows-x64"
-      ],
-      "privilege": "user",
-      "trust_class": "C",
-      "risk_note": "crates.io üzerinden kurulur; Nova-Store imzası yoktur. WinGet tercih edilebilir.",
-      "install_command": [
-        "cargo",
-        "install",
-        "pstop"
-      ],
-      "install_notes": "cargo: cargo install pstop\nwinget: winget install marlocarlo.pstop\nResmî: https://github.com/psmux/pstop\n"
     },
     {
       "id": "pudb",
@@ -9775,23 +9556,6 @@
       "install_notes": "pacman: sudo pacman -S sl\napt: sudo apt install sl\nbrew: brew install sl\n"
     },
     {
-      "id": "slack-term",
-      "name": "slack-term",
-      "description": "Slack terminal istemcisi.",
-      "category": "messaging",
-      "source": "https://github.com/erroneousboat/slack-term",
-      "license": "MIT",
-      "executable": "slack-term",
-      "install_method": "manual",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "none",
-      "trust_class": "D",
-      "install_notes": "go: go install github.com/erroneousboat/slack-term@latest\nResmî: https://github.com/erroneousboat/slack-term\n"
-    },
-    {
       "id": "slides",
       "name": "slides",
       "description": "Markdown ile terminal sunumları.",
@@ -9954,30 +9718,6 @@
         "speedtest-cli"
       ],
       "install_notes": "pacman: sudo pacman -S speedtest-cli\npipx: pipx install speedtest-cli\napt: sudo apt install speedtest-cli\n"
-    },
-    {
-      "id": "spotify-tui",
-      "name": "spt",
-      "description": "Spotify TUI istemcisi.",
-      "category": "media",
-      "source": "https://github.com/Rigellute/spotify-tui",
-      "license": "MIT",
-      "executable": "spt",
-      "install_method": "pacman",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "elevated",
-      "trust_class": "A",
-      "install_command": [
-        "sudo",
-        "pacman",
-        "-S",
-        "--noconfirm",
-        "spotify-tui"
-      ],
-      "install_notes": "pacman: sudo pacman -S spotify-tui\ncargo: cargo install spotify-tui\nResmî: https://github.com/Rigellute/spotify-tui\n"
     },
     {
       "id": "sqlite-utils",
@@ -11606,6 +11346,30 @@
       "install_notes": "pacman: sudo pacman -S vis\napt: sudo apt install vis\nResmî: https://github.com/martanne/vis\n"
     },
     {
+      "id": "visidata",
+      "name": "VisiData",
+      "description": "Tablo verisi keşif TUI (vd).",
+      "category": "daily",
+      "source": "https://www.visidata.org/",
+      "license": "GPL-3.0",
+      "executable": "vd",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "visidata"
+      ],
+      "install_notes": "pacman: sudo pacman -S visidata\npipx: pipx install visidata\napt: sudo apt install visidata\nResmî: https://www.visidata.org/\n"
+    },
+    {
       "id": "viu",
       "name": "viu",
       "description": "Basit terminal görüntü görüntüleyici.",
@@ -11653,30 +11417,6 @@
       "release": {
         "repo": "vinhnx/vtcode"
       }
-    },
-    {
-      "id": "vz",
-      "name": "visiData",
-      "description": "Tablo verisi keşif TUI (vd).",
-      "category": "daily",
-      "source": "https://www.visidata.org/",
-      "license": "GPL-3.0",
-      "executable": "vd",
-      "install_method": "pacman",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "elevated",
-      "trust_class": "A",
-      "install_command": [
-        "sudo",
-        "pacman",
-        "-S",
-        "--noconfirm",
-        "visidata"
-      ],
-      "install_notes": "pacman: sudo pacman -S visidata\npipx: pipx install visidata\napt: sudo apt install visidata\nResmî: https://www.visidata.org/\n"
     },
     {
       "id": "w3m",
@@ -12231,29 +11971,6 @@
       "install_notes": "pacman: sudo pacman -S ytfzf\nResmî: https://github.com/pystardust/ytfzf\n"
     },
     {
-      "id": "ytop",
-      "name": "ytop",
-      "description": "Rust TUI sistem izleyici (gotop esinli).",
-      "category": "panels",
-      "source": "https://github.com/cjbassi/ytop",
-      "license": "MIT",
-      "executable": "ytop",
-      "install_method": "cargo",
-      "supported_platforms": [
-        "linux-x64",
-        "linux-aarch64"
-      ],
-      "privilege": "user",
-      "trust_class": "C",
-      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
-      "install_command": [
-        "cargo",
-        "install",
-        "ytop"
-      ],
-      "install_notes": "cargo: cargo install ytop\nNot: bakım durumu değişken; bottom/btop alternatif.\nResmî: https://github.com/cjbassi/ytop\n"
-    },
-    {
       "id": "zellij",
       "name": "zellij",
       "description": "Kullanıcı dostu terminal çalışma alanı / çoğullayıcı.",
@@ -12350,5 +12067,5 @@
       "install_notes": "cargo: cargo install zoxide --locked\nbrew: brew install zoxide\napt: sudo apt install zoxide\npacman: sudo pacman -S zoxide\nResmî: https://github.com/ajeetdsouza/zoxide#installation\n"
     }
   ],
-  "git_sha": "6cf82fec0d85aa23dde69c9f703a1655f743c343"
+  "git_sha": "23a2a05ef28138d6d185482196fc3ad93a7e9c8c"
 }

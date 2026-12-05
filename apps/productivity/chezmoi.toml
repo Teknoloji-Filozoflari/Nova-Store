@@ -12,7 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "chezmoi"]
 install_notes = """
 pacman: sudo pacman -S chezmoi
-apt: sudo apt-get install chezmoi
 dnf: sudo dnf install chezmoi
 brew: brew install chezmoi
 Resmî: https://www.chezmoi.io/install/

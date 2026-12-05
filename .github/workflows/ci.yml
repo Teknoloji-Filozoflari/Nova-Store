@@ -25,6 +25,9 @@ jobs:
       - name: Schema + unique id + SPDX + source + method + OS/arch + privilege
         run: python3 scripts/validate_catalog.py
 
+      - name: README index matches apps/
+        run: python3 scripts/build_readme.py --check
+
       - name: Build aggregate catalog.json + store-catalog.toml
         run: |
           python3 scripts/build_catalog.py
