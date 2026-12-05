@@ -1,0 +1,17 @@
+id = "rustic"
+name = "rustic"
+description = "restic uyumlu, Rust ile yazılmış yedekleme aracı."
+category = "daily"
+source = "https://rustic.cli.rs/"
+license = "Apache-2.0 OR MIT"
+executable = "rustic"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "rustic"]
+install_notes = """
+brew: brew install rustic
+cargo: cargo install rustic-rs
+Resmî: https://rustic.cli.rs/
+"""

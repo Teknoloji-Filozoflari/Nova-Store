@@ -1,0 +1,16 @@
+id = "moc"
+name = "MOC"
+description = "Konsol ses çalar (mocp)."
+category = "media"
+source = "https://moc.daper.net/"
+license = "GPL-2.0-or-later"
+executable = "mocp"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "moc"]
+install_notes = """
+apt: sudo apt install moc
+Resmî: https://moc.daper.net/
+"""

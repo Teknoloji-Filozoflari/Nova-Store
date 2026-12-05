@@ -1,0 +1,15 @@
+id = "taskell"
+name = "taskell"
+description = "Terminal içinde Kanban panosu."
+category = "daily"
+source = "https://github.com/smallhadroncollider/taskell"
+license = "BSD-3-Clause"
+executable = "taskell"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır paketler: https://github.com/smallhadroncollider/taskell/releases
+Resmî: https://github.com/smallhadroncollider/taskell
+"""

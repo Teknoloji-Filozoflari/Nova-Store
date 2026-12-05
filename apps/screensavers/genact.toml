@@ -1,0 +1,18 @@
+id = "genact"
+name = "genact"
+description = "Meşgul görünmek için sahte derleme ve indirme çıktısı üretir."
+category = "screensavers"
+source = "https://github.com/svenstaro/genact"
+license = "MIT"
+executable = "genact"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "genact"]
+install_notes = """
+pacman: sudo pacman -S genact
+brew: brew install genact
+cargo: cargo install genact
+Resmî: https://github.com/svenstaro/genact
+"""

@@ -1,0 +1,15 @@
+id = "pokete"
+name = "Pokete"
+description = "Terminalde yaratık toplama macera oyunu."
+category = "games"
+source = "https://github.com/lxgr-linux/pokete"
+license = "GPL-3.0-only"
+executable = "pokete"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Kaynak: https://github.com/lxgr-linux/pokete#installation
+Resmî: https://github.com/lxgr-linux/pokete
+"""

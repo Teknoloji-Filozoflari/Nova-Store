@@ -1,0 +1,18 @@
+id = "borgmatic"
+name = "borgmatic"
+description = "Borg yedeklemelerini yapılandırma dosyasıyla otomatikleştirir."
+category = "daily"
+source = "https://torsion.org/borgmatic/"
+license = "GPL-3.0-only"
+executable = "borgmatic"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "borgmatic"]
+install_notes = """
+pacman: sudo pacman -S borgmatic
+apt: sudo apt install borgmatic
+pipx: pipx install borgmatic
+Resmî: https://torsion.org/borgmatic/
+"""

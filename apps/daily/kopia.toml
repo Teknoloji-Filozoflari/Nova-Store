@@ -1,0 +1,16 @@
+id = "kopia"
+name = "Kopia"
+description = "Hızlı, şifreli ve tekilleştirmeli yedekleme."
+category = "daily"
+source = "https://kopia.io/"
+license = "Apache-2.0"
+executable = "kopia"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kopia"]
+install_notes = """
+brew: brew install kopia
+Resmî depo: https://kopia.io/docs/installation/
+"""

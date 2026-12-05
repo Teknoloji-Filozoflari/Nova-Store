@@ -1,0 +1,14 @@
+id = "espanso"
+name = "espanso"
+description = "Kısaltmaları yazarken otomatik metne genişletir."
+category = "daily"
+source = "https://espanso.org/"
+license = "GPL-3.0-only"
+executable = "espanso"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Resmî: https://espanso.org/install/linux/
+"""

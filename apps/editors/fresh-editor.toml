@@ -1,0 +1,20 @@
+id = "fresh-editor"
+name = "Fresh"
+description = "Fare destekli, kolay öğrenilen modern terminal editörü."
+category = "editors"
+source = "https://github.com/sinelaw/fresh"
+license = "GPL-2.0-only"
+executable = "fresh"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "@fresh-editor/fresh-editor"]
+install_notes = """
+cargo: cargo install fresh-editor
+npm: npm install -g @fresh-editor/fresh-editor
+Resmî: https://github.com/sinelaw/fresh
+"""

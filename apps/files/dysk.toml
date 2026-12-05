@@ -1,0 +1,17 @@
+id = "dysk"
+name = "dysk"
+description = "Bağlı diskleri ve doluluklarını tabloda gösterir."
+category = "files"
+source = "https://dystroy.org/dysk/"
+license = "MIT"
+executable = "dysk"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "dysk"]
+install_notes = """
+brew: brew install dysk
+cargo: cargo install dysk
+Resmî: https://dystroy.org/dysk/
+"""

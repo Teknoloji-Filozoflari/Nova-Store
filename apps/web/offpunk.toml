@@ -1,0 +1,17 @@
+id = "offpunk"
+name = "Offpunk"
+description = "Çevrimdışı öncelikli web, Gemini ve Gopher tarayıcısı."
+category = "web"
+source = "https://offpunk.net/"
+license = "AGPL-3.0-or-later"
+executable = "offpunk"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "offpunk"]
+install_notes = """
+apt: sudo apt install offpunk
+pipx: pipx install offpunk
+Resmî: https://offpunk.net/
+"""

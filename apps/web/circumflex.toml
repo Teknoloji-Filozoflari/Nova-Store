@@ -1,0 +1,16 @@
+id = "circumflex"
+name = "circumflex"
+description = "Hacker News'i terminalde okur (clx)."
+category = "web"
+source = "https://github.com/bensadeh/circumflex"
+license = "AGPL-3.0-only"
+executable = "clx"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "circumflex"]
+install_notes = """
+brew: brew install circumflex
+Resmî: https://github.com/bensadeh/circumflex
+"""

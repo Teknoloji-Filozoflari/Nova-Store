@@ -1,0 +1,18 @@
+id = "zip"
+name = "zip"
+description = "ZIP arşivleri oluşturur."
+category = "files"
+source = "https://infozip.sourceforge.net/Zip.html"
+license = "Info-ZIP"
+executable = "zip"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "zip"]
+install_notes = """
+pacman: sudo pacman -S zip
+apt: sudo apt install zip
+brew: brew install zip
+Resmî: https://infozip.sourceforge.net/Zip.html
+"""

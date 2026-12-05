@@ -1,0 +1,19 @@
+id = "streamlink"
+name = "Streamlink"
+description = "Canlı yayınları medya oynatıcıda açar."
+category = "media"
+source = "https://streamlink.github.io/"
+license = "BSD-2-Clause"
+executable = "streamlink"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "streamlink"]
+install_notes = """
+pacman: sudo pacman -S streamlink
+apt: sudo apt install streamlink
+brew: brew install streamlink
+pipx: pipx install streamlink
+Resmî: https://streamlink.github.io/
+"""

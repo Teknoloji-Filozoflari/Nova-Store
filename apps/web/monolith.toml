@@ -1,0 +1,18 @@
+id = "monolith"
+name = "monolith"
+description = "Web sayfasını tek bir HTML dosyası olarak kaydeder."
+category = "web"
+source = "https://github.com/Y2Z/monolith"
+license = "CC0-1.0"
+executable = "monolith"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "monolith"]
+install_notes = """
+pacman: sudo pacman -S monolith
+brew: brew install monolith
+cargo: cargo install monolith
+Resmî: https://github.com/Y2Z/monolith
+"""

@@ -1,0 +1,17 @@
+id = "git-quick-stats"
+name = "git-quick-stats"
+description = "Depo için hızlı katkı ve commit istatistikleri."
+category = "git"
+source = "https://github.com/arzzen/git-quick-stats"
+license = "MIT"
+executable = "git-quick-stats"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "git-quick-stats"]
+install_notes = """
+apt: sudo apt install git-quick-stats
+brew: brew install git-quick-stats
+Resmî: https://github.com/arzzen/git-quick-stats
+"""

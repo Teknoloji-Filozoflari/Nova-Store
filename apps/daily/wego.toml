@@ -1,0 +1,17 @@
+id = "wego"
+name = "wego"
+description = "Terminalde grafikli hava durumu."
+category = "daily"
+source = "https://github.com/schachmat/wego"
+license = "ISC"
+executable = "wego"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "wego"]
+install_notes = """
+apt: sudo apt install wego
+brew: brew install wego
+Resmî: https://github.com/schachmat/wego
+"""

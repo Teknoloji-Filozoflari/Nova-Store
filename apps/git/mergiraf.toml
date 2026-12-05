@@ -1,0 +1,18 @@
+id = "mergiraf"
+name = "Mergiraf"
+description = "Söz dizimini anlayarak git çakışmalarını çözer."
+category = "git"
+source = "https://mergiraf.org/"
+license = "GPL-3.0-only"
+executable = "mergiraf"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "mergiraf"]
+install_notes = """
+pacman: sudo pacman -S mergiraf
+brew: brew install mergiraf
+cargo: cargo install mergiraf
+Resmî: https://mergiraf.org/
+"""

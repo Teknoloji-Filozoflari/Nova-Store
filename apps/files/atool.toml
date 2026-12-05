@@ -1,0 +1,18 @@
+id = "atool"
+name = "atool"
+description = "Her türlü arşivi tek komutla açar ve oluşturur."
+category = "files"
+source = "https://www.nongnu.org/atool/"
+license = "GPL-3.0-or-later"
+executable = "atool"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "atool"]
+install_notes = """
+pacman: sudo pacman -S atool
+apt: sudo apt install atool
+brew: brew install atool
+Resmî: https://www.nongnu.org/atool/
+"""

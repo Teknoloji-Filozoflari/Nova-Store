@@ -1,0 +1,17 @@
+id = "cataclysm-dda"
+name = "Cataclysm: DDA"
+description = "Kıyamet sonrası hayatta kalma roguelike oyunu."
+category = "games"
+source = "https://cataclysmdda.org/"
+license = "CC-BY-SA-3.0"
+executable = "cataclysm"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "cataclysm-dda"]
+install_notes = """
+pacman: sudo pacman -S cataclysm-dda
+apt: sudo apt install cataclysm-dda-curses
+Resmî: https://cataclysmdda.org/
+"""

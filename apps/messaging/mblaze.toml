@@ -1,0 +1,16 @@
+id = "mblaze"
+name = "mblaze"
+description = "Maildir e-postaları için Unix tarzı araç seti."
+category = "messaging"
+source = "https://github.com/leahneukirchen/mblaze"
+license = "CC0-1.0"
+executable = "mlist"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "mblaze"]
+install_notes = """
+apt: sudo apt install mblaze
+Resmî: https://github.com/leahneukirchen/mblaze
+"""

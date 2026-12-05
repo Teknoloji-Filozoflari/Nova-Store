@@ -1,0 +1,15 @@
+id = "mmv"
+name = "mmv"
+description = "Dosyaları editörde düzenleyerek toplu yeniden adlandırır."
+category = "files"
+source = "https://github.com/itchyny/mmv"
+license = "MIT"
+executable = "mmv"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır ikili: https://github.com/itchyny/mmv/releases
+Resmî: https://github.com/itchyny/mmv
+"""

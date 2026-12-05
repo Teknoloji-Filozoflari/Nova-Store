@@ -1,0 +1,18 @@
+id = "oxipng"
+name = "oxipng"
+description = "PNG dosyalarını kayıpsız küçültür."
+category = "media"
+source = "https://github.com/shssoichiro/oxipng"
+license = "MIT"
+executable = "oxipng"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "oxipng"]
+install_notes = """
+pacman: sudo pacman -S oxipng
+brew: brew install oxipng
+cargo: cargo install oxipng
+Resmî: https://github.com/shssoichiro/oxipng
+"""

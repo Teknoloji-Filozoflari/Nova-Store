@@ -1,0 +1,16 @@
+id = "musikcube"
+name = "musikcube"
+description = "Terminal müzik çalar ve akış sunucusu."
+category = "media"
+source = "https://musikcube.com/"
+license = "BSD-3-Clause"
+executable = "musikcube"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "musikcube"]
+install_notes = """
+brew: brew install musikcube
+Resmî: https://musikcube.com/
+"""

@@ -1,0 +1,15 @@
+id = "brogue-ce"
+name = "Brogue CE"
+description = "Zarif tasarımlı roguelike zindan oyunu."
+category = "games"
+source = "https://github.com/tmewett/BrogueCE"
+license = "AGPL-3.0-only"
+executable = "brogue"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır ikili: https://github.com/tmewett/BrogueCE/releases
+Resmî: https://github.com/tmewett/BrogueCE
+"""

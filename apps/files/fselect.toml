@@ -1,0 +1,17 @@
+id = "fselect"
+name = "fselect"
+description = "Dosyaları SQL benzeri sorgularla bulur."
+category = "files"
+source = "https://github.com/jhspetersson/fselect"
+license = "Apache-2.0 OR MIT"
+executable = "fselect"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "fselect"]
+install_notes = """
+brew: brew install fselect
+cargo: cargo install fselect
+Resmî: https://github.com/jhspetersson/fselect
+"""

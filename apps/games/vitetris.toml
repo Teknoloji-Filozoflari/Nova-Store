@@ -1,0 +1,16 @@
+id = "vitetris"
+name = "vitetris"
+description = "Klasik terminal Tetris klonu."
+category = "games"
+source = "https://www.victornils.net/tetris/"
+license = "BSD-2-Clause"
+executable = "vitetris"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "vitetris"]
+install_notes = """
+apt: sudo apt install vitetris
+Resmî: https://www.victornils.net/tetris/
+"""

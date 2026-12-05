@@ -1,0 +1,18 @@
+id = "gifsicle"
+name = "gifsicle"
+description = "GIF animasyonlarını düzenler ve küçültür."
+category = "media"
+source = "https://www.lcdf.org/gifsicle/"
+license = "GPL-2.0-only"
+executable = "gifsicle"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "gifsicle"]
+install_notes = """
+pacman: sudo pacman -S gifsicle
+apt: sudo apt install gifsicle
+brew: brew install gifsicle
+Resmî: https://www.lcdf.org/gifsicle/
+"""
