@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S rustscan
 cargo: cargo install rustscan
 brew: brew install rustscan
+nix: nix profile install nixpkgs#rustscan
 Resmî: https://github.com/bee-san/RustScan
 """

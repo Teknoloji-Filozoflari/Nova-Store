@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S elvish
 apt: sudo apt install elvish
 brew: brew install elvish
+nix: nix profile install nixpkgs#elvish
 Resmî: https://elv.sh/
 """

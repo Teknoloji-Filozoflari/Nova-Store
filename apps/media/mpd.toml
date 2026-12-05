@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S mpd
 apt: sudo apt install mpd
 brew: brew install mpd
+nix: nix profile install nixpkgs#mpd
 Resmî: https://www.musicpd.org/
 """

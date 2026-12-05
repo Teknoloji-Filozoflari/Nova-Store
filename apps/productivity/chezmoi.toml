@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S chezmoi
 dnf: sudo dnf install chezmoi
 brew: brew install chezmoi
+nix: nix profile install nixpkgs#chezmoi
 Resmî: https://www.chezmoi.io/install/
 """

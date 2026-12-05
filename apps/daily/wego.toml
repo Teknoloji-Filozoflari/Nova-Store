@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "wego"]
 install_notes = """
 apt: sudo apt install wego
 brew: brew install wego
+nix: nix profile install nixpkgs#wego
 Resmî: https://github.com/schachmat/wego
 """

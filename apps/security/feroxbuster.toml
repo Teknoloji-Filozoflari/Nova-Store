@@ -13,5 +13,6 @@ install_command = ["brew", "install", "feroxbuster"]
 install_notes = """
 brew: brew install feroxbuster
 cargo: cargo install feroxbuster
+nix: nix profile install nixpkgs#feroxbuster
 Resmî: https://github.com/epi052/feroxbuster
 """

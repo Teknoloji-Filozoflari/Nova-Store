@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "marksman"]
 install_notes = """
 brew: brew install marksman
+nix: nix profile install nixpkgs#marksman
 Resmî: https://github.com/artempyanykh/marksman
 """

@@ -11,6 +11,10 @@ privilege = "user"
 trust_class = "B"
 version = "0.9.1"
 
+install_notes = """
+nix: nix profile install nixpkgs#duf
+"""
+
 [[artifacts]]
 arch = "x86_64"
 download_url = "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_linux_x86_64.tar.gz"

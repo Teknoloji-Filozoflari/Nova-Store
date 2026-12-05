@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S tcpdump
 apt: sudo apt install tcpdump
 brew: brew install tcpdump
+nix: nix profile install nixpkgs#tcpdump
 """

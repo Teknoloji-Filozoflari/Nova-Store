@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S rclone
 apt: sudo apt install rclone
 brew: brew install rclone
+nix: nix profile install nixpkgs#rclone
 Resmî: https://rclone.org/install/
 """

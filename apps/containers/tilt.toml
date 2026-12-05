@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "tilt"]
 install_notes = """
 brew: brew install tilt
+nix: nix profile install nixpkgs#tilt
 Resmî: https://tilt.dev/
 """

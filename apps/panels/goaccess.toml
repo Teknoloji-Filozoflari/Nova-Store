@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "goaccess"]
 install_notes = """
 pacman: sudo pacman -S goaccess
 apt: sudo apt install goaccess
+nix: nix profile install nixpkgs#goaccess
 Resmî: https://goaccess.io/
 """

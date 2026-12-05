@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "openbsd-netcat"]
 install_notes = """
 pacman: sudo pacman -S openbsd-netcat
 apt: sudo apt install netcat-openbsd
+nix: nix profile install nixpkgs#netcat
 """

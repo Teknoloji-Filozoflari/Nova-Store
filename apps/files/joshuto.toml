@@ -13,5 +13,6 @@ install_command = ["brew", "install", "joshuto"]
 install_notes = """
 brew: brew install joshuto
 cargo: cargo install --locked joshuto
+nix: nix profile install nixpkgs#joshuto
 Resmî: https://github.com/kamiyaa/joshuto
 """

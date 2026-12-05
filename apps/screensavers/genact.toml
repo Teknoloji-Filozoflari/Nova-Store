@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S genact
 brew: brew install genact
 cargo: cargo install genact
+nix: nix profile install nixpkgs#genact
 Resmî: https://github.com/svenstaro/genact
 """

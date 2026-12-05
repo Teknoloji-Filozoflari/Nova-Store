@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S jujutsu
 cargo: cargo install --locked --bin jj jj-cli
 brew: brew install jj
+nix: nix profile install nixpkgs#jj
 Resmî: https://jj-vcs.github.io/jj/
 """

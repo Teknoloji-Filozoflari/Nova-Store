@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "alpine"]
 install_notes = """
 apt: sudo apt install alpine
 brew: brew install alpine
+nix: nix profile install nixpkgs#alpine
 Resmî: https://alpineapp.email/
 """

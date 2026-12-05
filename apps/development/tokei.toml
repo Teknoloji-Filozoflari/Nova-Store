@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "tokei"]
 install_notes = """
 cargo: cargo install tokei
 brew: brew install tokei
+nix: nix profile install nixpkgs#tokei
 Resmî: https://github.com/XAMPPRocky/tokei#installation
 """

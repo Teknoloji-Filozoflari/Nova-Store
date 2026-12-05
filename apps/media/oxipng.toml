@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S oxipng
 brew: brew install oxipng
 cargo: cargo install oxipng
+nix: nix profile install nixpkgs#oxipng
 Resmî: https://github.com/shssoichiro/oxipng
 """

@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "rbenv"]
 install_notes = """
 apt: sudo apt install rbenv
 brew: brew install rbenv
+nix: nix profile install nixpkgs#rbenv
 Resmî: https://github.com/rbenv/rbenv
 """

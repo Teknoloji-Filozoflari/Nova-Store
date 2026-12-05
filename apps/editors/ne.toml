@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ne"]
 install_notes = """
 pacman: sudo pacman -S ne
 apt: sudo apt install ne
+nix: nix profile install nixpkgs#ne
 Resmî: https://ne.di.unimi.it/
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "tz"]
 install_notes = """
 brew: brew install tz
+nix: nix profile install nixpkgs#tz
 Resmî: https://github.com/oz/tz
 """

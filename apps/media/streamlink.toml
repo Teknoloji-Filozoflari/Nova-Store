@@ -15,5 +15,6 @@ pacman: sudo pacman -S streamlink
 apt: sudo apt install streamlink
 brew: brew install streamlink
 pipx: pipx install streamlink
+nix: nix profile install nixpkgs#streamlink
 Resmî: https://streamlink.github.io/
 """

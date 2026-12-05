@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "amp"]
 install_notes = """
 cargo: cargo install amp
 brew: brew install amp
+nix: nix profile install nixpkgs#amp
 Resmî: https://github.com/jmacdonald/amp
 """

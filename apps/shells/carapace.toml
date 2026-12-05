@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "carapace"]
 install_notes = """
 brew: brew install carapace
+nix: nix profile install nixpkgs#carapace
 Resmî: https://carapace.sh/
 """

@@ -14,5 +14,6 @@ install_notes = """
 brew: brew install gh
 apt: sudo apt install gh
 pacman: sudo pacman -S github-cli
+nix: nix profile install nixpkgs#gh
 Resmî: https://cli.github.com/
 """

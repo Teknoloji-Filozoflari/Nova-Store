@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install calcurse
 brew: brew install calcurse
 pacman: sudo pacman -S calcurse
+nix: nix profile install nixpkgs#calcurse
 Resmî: https://calcurse.org/
 """

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "fortune-mod"]
 install_notes = """
 pacman: sudo pacman -S fortune-mod
 apt: sudo apt install fortune-mod
+nix: nix profile install nixpkgs#fortune
 Resmî: fortune-mod paketi
 """

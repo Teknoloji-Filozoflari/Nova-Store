@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S taplo-cli
 brew: brew install taplo
 cargo: cargo install taplo-cli
+nix: nix profile install nixpkgs#taplo
 Resmî: https://taplo.tamasfe.dev/
 """

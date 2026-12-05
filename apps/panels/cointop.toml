@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cointop"]
 install_notes = """
 pacman: sudo pacman -S cointop
 brew: brew install cointop
+nix: nix profile install nixpkgs#cointop
 Resmî: https://github.com/cointop-sh/cointop
 """

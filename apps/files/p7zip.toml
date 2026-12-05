@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S 7zip
 apt: sudo apt install 7zip
 brew: brew install sevenzip
+nix: nix profile install nixpkgs#p7zip
 Resmî: https://www.7-zip.org/
 """

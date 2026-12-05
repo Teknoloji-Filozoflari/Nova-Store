@@ -15,5 +15,6 @@ pacman: sudo pacman -S khal
 pipx: pipx install khal
 apt: sudo apt install khal
 brew: brew install khal
+nix: nix profile install nixpkgs#khal
 Resmî: https://lostpackets.de/khal/
 """

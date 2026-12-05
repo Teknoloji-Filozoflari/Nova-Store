@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "sequin"]
 install_notes = """
 brew: brew install sequin
+nix: nix profile install nixpkgs#sequin
 Resmî: https://github.com/charmbracelet/sequin
 """
 

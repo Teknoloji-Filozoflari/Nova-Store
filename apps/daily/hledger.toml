@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hledger"]
 install_notes = """
 pacman: sudo pacman -S hledger
 brew: brew install hledger
+nix: nix profile install nixpkgs#hledger
 Resmî: https://hledger.org/
 """

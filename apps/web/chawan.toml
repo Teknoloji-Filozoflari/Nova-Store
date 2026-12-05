@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "chawan"]
 install_notes = """
 pacman: sudo pacman -S chawan
+nix: nix profile install nixpkgs#chawan
 Resmî: https://git.sr.ht/~bptato/chawan
 """

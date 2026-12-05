@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "acpi"]
 install_notes = """
 pacman: sudo pacman -S acpi
 apt: sudo apt install acpi
+nix: nix profile install nixpkgs#acpi
 """

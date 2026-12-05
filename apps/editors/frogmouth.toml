@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "frogmouth"]
 install_notes = """
 pipx: pipx install frogmouth
 uv: uv tool install frogmouth
+nix: nix profile install nixpkgs#frogmouth
 Resmî: https://github.com/Textualize/frogmouth
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "flyctl"]
 install_notes = """
 brew: brew install flyctl
+nix: nix profile install nixpkgs#flyctl
 Resmî: https://fly.io/docs/flyctl/
 """

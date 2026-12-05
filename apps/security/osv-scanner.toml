@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "osv-scanner"]
 install_notes = """
 pacman: sudo pacman -S osv-scanner
 brew: brew install osv-scanner
+nix: nix profile install nixpkgs#osv-scanner
 go: go install github.com/google/osv-scanner/cmd/osv-scanner@latest
 Resmî: https://google.github.io/osv-scanner/
 """

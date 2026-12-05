@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "zk"]
 install_notes = """
 pacman: sudo pacman -S zk
 brew: brew install zk
+nix: nix profile install nixpkgs#zk
 Resmî: https://github.com/zk-org/zk
 """

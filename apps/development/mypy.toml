@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "mypy"]
 install_notes = """
 pacman: sudo pacman -S mypy
 pipx: pipx install mypy
+nix: nix profile install nixpkgs#mypy
 Resmî: https://mypy-lang.org/
 """

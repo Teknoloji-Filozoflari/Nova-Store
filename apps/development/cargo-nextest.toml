@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S cargo-nextest
 brew: brew install cargo-nextest
 cargo: cargo install cargo-nextest
+nix: nix profile install nixpkgs#cargo-nextest
 Resmî: https://nexte.st/
 """

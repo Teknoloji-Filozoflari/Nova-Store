@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S monolith
 brew: brew install monolith
 cargo: cargo install monolith
+nix: nix profile install nixpkgs#monolith
 Resmî: https://github.com/Y2Z/monolith
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "cotp"]
 install_notes = """
 pacman: sudo pacman -S cotp
+nix: nix profile install nixpkgs#cotp
 Resmî: https://github.com/replydev/cotp
 """

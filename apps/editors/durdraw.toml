@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "durdraw"]
 install_notes = """
 brew: brew install durdraw
+nix: nix profile install nixpkgs#durdraw
 Resmî: https://github.com/cmang/durdraw
 """
 

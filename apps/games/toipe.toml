@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "toipe"]
 install_notes = """
 cargo: cargo install toipe
+nix: nix profile install nixpkgs#toipe
 Resmî: https://github.com/Samyak2/toipe
 """

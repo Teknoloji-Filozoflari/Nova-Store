@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install newsboat
 brew: brew install newsboat
 pacman: sudo pacman -S newsboat
+nix: nix profile install nixpkgs#newsboat
 Resmî: https://newsboat.org/
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "oh-my-posh"]
 install_notes = """
 brew: brew install oh-my-posh
+nix: nix profile install nixpkgs#oh-my-posh
 Resmî kurulum: https://ohmyposh.dev/docs/installation/linux
 """

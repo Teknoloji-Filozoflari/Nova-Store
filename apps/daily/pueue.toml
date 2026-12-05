@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S pueue
 brew: brew install pueue
 cargo: cargo install pueue
+nix: nix profile install nixpkgs#pueue
 Resmî: https://github.com/Nukesor/pueue
 """

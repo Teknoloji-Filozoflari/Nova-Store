@@ -15,5 +15,6 @@ pipx: pipx install mitmproxy
 brew: brew install mitmproxy
 apt: sudo apt install mitmproxy
 pacman: sudo pacman -S mitmproxy
+nix: nix profile install nixpkgs#mitmproxy
 Resmî: https://docs.mitmproxy.org/stable/overview-installation/
 """

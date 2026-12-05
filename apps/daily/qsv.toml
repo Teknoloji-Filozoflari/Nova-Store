@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S qsv
 cargo: cargo install qsv
 brew: brew install qsv
+nix: nix profile install nixpkgs#qsv
 Resmî: https://github.com/dathere/qsv
 """

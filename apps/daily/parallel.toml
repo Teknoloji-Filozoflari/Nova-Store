@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "parallel"]
 install_notes = """
 pacman: sudo pacman -S parallel
 brew: brew install parallel
+nix: nix profile install nixpkgs#parallel
 Resmî: https://www.gnu.org/software/parallel/
 """

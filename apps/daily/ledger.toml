@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S ledger
 apt: sudo apt install ledger
 brew: brew install ledger
+nix: nix profile install nixpkgs#ledger
 """

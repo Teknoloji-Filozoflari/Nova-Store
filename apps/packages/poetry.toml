@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S python-poetry
 apt: sudo apt install python3-poetry
 pipx: pipx install poetry
+nix: nix profile install nixpkgs#poetry
 Resmî: https://python-poetry.org/
 """

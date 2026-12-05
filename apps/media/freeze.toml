@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "charmbracelet/tap/freeze"]
 install_notes = """
 brew: brew install charmbracelet/tap/freeze
+nix: nix profile install nixpkgs#freeze
 Resmî: https://github.com/charmbracelet/freeze
 """
 

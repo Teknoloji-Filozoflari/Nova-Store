@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "gitoxide"]
 install_notes = """
 pacman: sudo pacman -S gitoxide
 brew: brew install gitoxide
+nix: nix profile install nixpkgs#gitoxide
 Çalıştırılabilir: gix
 Resmî: https://github.com/Byron/gitoxide
 """

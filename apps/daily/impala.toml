@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "impala"]
 install_notes = """
 pacman: sudo pacman -S impala
+nix: nix profile install nixpkgs#impala
 Resmî: https://github.com/pythops/impala
 """

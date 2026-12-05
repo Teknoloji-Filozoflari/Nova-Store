@@ -13,5 +13,6 @@ install_command = ["brew", "install", "bagels"]
 install_notes = """
 brew: brew install bagels
 pipx: pipx install bagels
+nix: nix profile install nixpkgs#bagels
 Resmî: https://github.com/EnhancedJax/Bagels
 """

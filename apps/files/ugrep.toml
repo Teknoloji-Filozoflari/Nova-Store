@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S ugrep
 apt: sudo apt install ugrep
 brew: brew install ugrep
+nix: nix profile install nixpkgs#ugrep
 Resmî: https://ugrep.com/
 """

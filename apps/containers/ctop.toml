@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "ctop"]
 install_notes = """
 brew: brew install ctop
+nix: nix profile install nixpkgs#ctop
 Resmî: https://github.com/bcicen/ctop#installation
 """

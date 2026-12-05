@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S typos
 brew: brew install typos-cli
 cargo: cargo install typos-cli
+nix: nix profile install nixpkgs#typos
 Resmî: https://github.com/crate-ci/typos
 """

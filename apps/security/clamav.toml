@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S clamav
 apt: sudo apt install clamav
 brew: brew install clamav
+nix: nix profile install nixpkgs#clamav
 Resmî: https://www.clamav.net/
 """

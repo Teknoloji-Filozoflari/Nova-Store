@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "iproute2"]
 install_notes = """
 pacman: sudo pacman -S iproute2
 apt: sudo apt install iproute2
+nix: nix profile install nixpkgs#iproute2
 Resmî: https://wiki.linuxfoundation.org/networking/iproute2
 """

@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S stylua
 brew: brew install stylua
 cargo: cargo install stylua
+nix: nix profile install nixpkgs#stylua
 Resmî: https://github.com/JohnnyMorganz/StyLua
 """

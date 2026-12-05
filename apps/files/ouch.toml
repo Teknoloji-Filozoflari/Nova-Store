@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S ouch
 cargo: cargo install ouch
 brew: brew install ouch
+nix: nix profile install nixpkgs#ouch
 Resmî: https://github.com/ouch-org/ouch
 """

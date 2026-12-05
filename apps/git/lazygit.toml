@@ -11,6 +11,10 @@ privilege = "user"
 trust_class = "B"
 version = "0.66.2"
 
+install_notes = """
+nix: nix profile install nixpkgs#lazygit
+"""
+
 [[artifacts]]
 arch = "x86_64"
 download_url = "https://github.com/jesseduffield/lazygit/releases/download/v0.66.2/lazygit_0.66.2_linux_x86_64.tar.gz"

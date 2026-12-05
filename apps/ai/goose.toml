@@ -9,4 +9,7 @@ install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
-install_notes = "Resmî kurulum: https://block.github.io/goose/docs/getting-started/installation/"
+install_notes = """
+nix: nix profile install nixpkgs#goose-cli
+Resmî kurulum: https://block.github.io/goose/docs/getting-started/installation/
+"""

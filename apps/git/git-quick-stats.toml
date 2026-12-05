@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "git-quick-stats"]
 install_notes = """
 apt: sudo apt install git-quick-stats
 brew: brew install git-quick-stats
+nix: nix profile install nixpkgs#git-quick-stats
 Resmî: https://github.com/arzzen/git-quick-stats
 """

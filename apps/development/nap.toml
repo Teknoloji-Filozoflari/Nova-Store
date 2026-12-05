@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "nap"]
 install_notes = """
 brew: brew install nap
+nix: nix profile install nixpkgs#nap
 Resmî: https://github.com/maaslalani/nap
 """

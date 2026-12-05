@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "below"]
 install_notes = """
 pacman: sudo pacman -S below
+nix: nix profile install nixpkgs#below
 Resmî: https://github.com/facebookincubator/below
 """

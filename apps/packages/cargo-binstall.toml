@@ -13,5 +13,6 @@ install_command = ["brew", "install", "cargo-binstall"]
 install_notes = """
 brew: brew install cargo-binstall
 cargo: cargo install cargo-binstall
+nix: nix profile install nixpkgs#cargo-binstall
 Resmî: https://github.com/cargo-bins/cargo-binstall
 """

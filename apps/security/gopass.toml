@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "gopass"]
 install_notes = """
 pacman: sudo pacman -S gopass
 brew: brew install gopass
+nix: nix profile install nixpkgs#gopass
 Resmî: https://github.com/gopasspw/gopass
 """
 

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "taskwarrior-tui"]
 install_notes = """
 pacman: sudo pacman -S taskwarrior-tui
 brew: brew install taskwarrior-tui
+nix: nix profile install nixpkgs#taskwarrior-tui
 Resmî: https://github.com/kdheepak/taskwarrior-tui
 """
 

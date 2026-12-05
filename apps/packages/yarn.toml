@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S yarn
 brew: brew install yarn
 npm: npm install -g yarn
+nix: nix profile install nixpkgs#yarn
 Resmî: https://yarnpkg.com/
 """

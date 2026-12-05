@@ -10,6 +10,7 @@ supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
 install_notes = """
+nix: nix profile install nixpkgs#dockle
 Hazır paketler (.deb/.rpm): https://github.com/goodwithtech/dockle/releases
 Resmî: https://github.com/goodwithtech/dockle
 """

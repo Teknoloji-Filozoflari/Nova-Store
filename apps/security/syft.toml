@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "syft"]
 install_notes = """
 pacman: sudo pacman -S syft
 brew: brew install syft
+nix: nix profile install nixpkgs#syft
 Resmî: https://github.com/anchore/syft
 """

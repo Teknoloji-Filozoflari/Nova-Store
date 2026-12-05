@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "todoman"]
 install_notes = """
 pacman: sudo pacman -S todoman
+nix: nix profile install nixpkgs#todoman
 Çalıştırılabilir: todo
 Resmî: https://github.com/pimutils/todoman
 """

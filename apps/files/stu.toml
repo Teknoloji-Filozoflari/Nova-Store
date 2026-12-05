@@ -13,5 +13,6 @@ install_command = ["brew", "install", "stu"]
 install_notes = """
 brew: brew install stu
 cargo: cargo install stu
+nix: nix profile install nixpkgs#stu
 Resmî: https://github.com/lusingander/stu
 """

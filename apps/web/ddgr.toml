@@ -15,5 +15,6 @@ pipx: pipx install ddgr
 brew: brew install ddgr
 apt: sudo apt install ddgr
 pacman: sudo pacman -S ddgr
+nix: nix profile install nixpkgs#ddgr
 Resmî: https://github.com/jarun/ddgr#installation
 """

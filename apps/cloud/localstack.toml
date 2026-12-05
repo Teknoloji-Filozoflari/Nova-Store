@@ -13,5 +13,6 @@ install_command = ["brew", "install", "localstack"]
 install_notes = """
 brew: brew install localstack
 pipx: pipx install localstack
+nix: nix profile install nixpkgs#localstack
 Resmî: https://localstack.cloud/
 """

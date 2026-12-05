@@ -13,5 +13,6 @@ install_command = ["brew", "install", "httpstat"]
 install_notes = """
 brew: brew install httpstat
 pipx: pipx install httpstat
+nix: nix profile install nixpkgs#httpstat
 Resmî: https://github.com/reorx/httpstat
 """

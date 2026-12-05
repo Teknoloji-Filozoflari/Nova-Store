@@ -13,5 +13,6 @@ install_command = ["brew", "install", "dprint"]
 install_notes = """
 brew: brew install dprint
 cargo: cargo install dprint
+nix: nix profile install nixpkgs#dprint
 Resmî: https://dprint.dev/
 """

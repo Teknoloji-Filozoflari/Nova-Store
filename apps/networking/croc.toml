@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "croc"]
 install_notes = """
 pacman: sudo pacman -S croc
 brew: brew install croc
+nix: nix profile install nixpkgs#croc
 Resmî: https://github.com/schollz/croc
 """

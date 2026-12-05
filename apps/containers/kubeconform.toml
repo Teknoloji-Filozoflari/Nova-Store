@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "kubeconform"]
 install_notes = """
 brew: brew install kubeconform
+nix: nix profile install nixpkgs#kubeconform
 Resmî: https://github.com/yannh/kubeconform
 """

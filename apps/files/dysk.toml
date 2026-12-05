@@ -13,5 +13,6 @@ install_command = ["brew", "install", "dysk"]
 install_notes = """
 brew: brew install dysk
 cargo: cargo install dysk
+nix: nix profile install nixpkgs#dysk
 Resmî: https://dystroy.org/dysk/
 """

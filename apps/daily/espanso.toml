@@ -10,5 +10,6 @@ supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
 install_notes = """
+nix: nix profile install nixpkgs#espanso
 Resmî: https://espanso.org/install/linux/
 """

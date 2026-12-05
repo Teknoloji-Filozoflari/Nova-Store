@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "gobuster"]
 install_notes = """
 apt: sudo apt install gobuster
 brew: brew install gobuster
+nix: nix profile install nixpkgs#gobuster
 Resmî: https://github.com/OJ/gobuster
 """

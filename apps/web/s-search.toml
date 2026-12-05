@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "s-search"]
 install_notes = """
 brew: brew install s-search
+nix: nix profile install nixpkgs#s-search
 Resmî: https://github.com/zquestz/s
 """

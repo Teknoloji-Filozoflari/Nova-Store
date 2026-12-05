@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S cowsay
 apt: sudo apt install cowsay
 brew: brew install cowsay
+nix: nix profile install nixpkgs#cowsay
 """

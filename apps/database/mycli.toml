@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "mycli"]
 install_notes = """
 pipx: pipx install mycli
 brew: brew install mycli
+nix: nix profile install nixpkgs#mycli
 Resmî: https://www.mycli.net/
 """

@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S whois
 apt: sudo apt install whois
 brew: brew install whois
+nix: nix profile install nixpkgs#whois
 """

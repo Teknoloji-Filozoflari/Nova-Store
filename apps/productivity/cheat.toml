@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cheat"]
 install_notes = """
 pacman: sudo pacman -S cheat
 brew: brew install cheat
+nix: nix profile install nixpkgs#cheat
 Resmî: https://github.com/cheat/cheat
 """

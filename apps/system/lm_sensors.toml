@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "lm_sensors"]
 install_notes = """
 pacman: sudo pacman -S lm_sensors
 apt: sudo apt install lm-sensors
+nix: nix profile install nixpkgs#lm_sensors
 """

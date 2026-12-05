@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hadolint"]
 install_notes = """
 pacman: sudo pacman -S hadolint
 brew: brew install hadolint
+nix: nix profile install nixpkgs#hadolint
 Resmî: https://github.com/hadolint/hadolint
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "vault"]
 install_notes = """
 brew: brew install vault
+nix: nix profile install nixpkgs#vault
 Resmî: https://developer.hashicorp.com/vault/install
 """

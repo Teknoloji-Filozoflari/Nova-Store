@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S entr
 apt: sudo apt install entr
 brew: brew install entr
+nix: nix profile install nixpkgs#entr
 """

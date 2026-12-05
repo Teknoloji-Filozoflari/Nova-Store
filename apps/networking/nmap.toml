@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install nmap
 brew: brew install nmap
 pacman: sudo pacman -S nmap
+nix: nix profile install nixpkgs#nmap
 Resmî: https://nmap.org/download.html
 """

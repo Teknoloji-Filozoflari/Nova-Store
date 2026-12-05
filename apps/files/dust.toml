@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "du-dust"]
 install_notes = """
 cargo: cargo install du-dust
 brew: brew install dust
+nix: nix profile install nixpkgs#dust
 Resmî: https://github.com/bootandy/dust#installation
 """

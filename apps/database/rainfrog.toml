@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "rainfrog"]
 install_notes = """
 cargo: cargo install rainfrog
 brew: brew install rainfrog
+nix: nix profile install nixpkgs#rainfrog
 Resmî: https://github.com/achristmascarl/rainfrog#installation
 """

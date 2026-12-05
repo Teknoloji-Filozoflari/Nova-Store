@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "fasd"]
 install_notes = """
 pacman: sudo pacman -S fasd
 brew: brew install fasd
+nix: nix profile install nixpkgs#fasd
 """

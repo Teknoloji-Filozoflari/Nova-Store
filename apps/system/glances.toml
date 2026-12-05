@@ -15,5 +15,6 @@ pipx: pipx install glances
 apt: sudo apt install glances
 brew: brew install glances
 pacman: sudo pacman -S glances
+nix: nix profile install nixpkgs#glances
 Resmî: https://glances.readthedocs.io/en/latest/install.html
 """

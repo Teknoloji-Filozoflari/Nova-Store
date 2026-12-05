@@ -4,7 +4,7 @@ description = "Modern tree + disk kullanımı."
 category = "daily"
 source = "https://github.com/solidiquis/erdtree"
 license = "MIT"
-executable = "et"
+executable = "erd"
 install_method = "pacman"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "erdtree"]
 install_notes = """
 pacman: sudo pacman -S erdtree
 cargo: cargo install erdtree
+nix: nix profile install nixpkgs#erdtree
 Resmî: https://github.com/solidiquis/erdtree
 """

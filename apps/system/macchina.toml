@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "macchina"]
 install_notes = """
 pacman: sudo pacman -S macchina
 cargo: cargo install macchina
+nix: nix profile install nixpkgs#macchina
 Resmî: https://github.com/Macchina-CLI/macchina
 """

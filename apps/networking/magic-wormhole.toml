@@ -15,5 +15,6 @@ pacman: sudo pacman -S magic-wormhole
 apt: sudo apt install magic-wormhole
 brew: brew install magic-wormhole
 pipx: pipx install magic-wormhole
+nix: nix profile install nixpkgs#magic-wormhole
 Resmî: https://magic-wormhole.readthedocs.io/
 """

@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "gpg-tui"]
 install_notes = """
 cargo: cargo install gpg-tui
 brew: brew install gpg-tui
+nix: nix profile install nixpkgs#gpg-tui
 Resmî: https://github.com/orhun/gpg-tui#installation
 """

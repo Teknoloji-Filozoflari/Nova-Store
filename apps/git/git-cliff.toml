@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S git-cliff
 cargo: cargo install git-cliff
 brew: brew install git-cliff
+nix: nix profile install nixpkgs#git-cliff
 """

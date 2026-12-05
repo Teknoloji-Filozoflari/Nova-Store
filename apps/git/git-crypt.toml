@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S git-crypt
 apt: sudo apt install git-crypt
 brew: brew install git-crypt
+nix: nix profile install nixpkgs#git-crypt
 Resmî: https://www.agwa.name/projects/git-crypt/
 """

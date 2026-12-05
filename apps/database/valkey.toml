@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S valkey
 apt: sudo apt install valkey-tools
 brew: brew install valkey
+nix: nix profile install nixpkgs#valkey
 Resmî: https://valkey.io/
 """

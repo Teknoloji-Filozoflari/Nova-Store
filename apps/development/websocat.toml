@@ -13,5 +13,6 @@ install_command = ["brew", "install", "websocat"]
 install_notes = """
 brew: brew install websocat
 cargo: cargo install websocat
+nix: nix profile install nixpkgs#websocat
 Resmî: https://github.com/vi/websocat
 """

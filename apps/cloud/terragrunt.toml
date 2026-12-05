@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "terragrunt"]
 install_notes = """
 pacman: sudo pacman -S terragrunt
 brew: brew install terragrunt
+nix: nix profile install nixpkgs#terragrunt
 Resmî: https://terragrunt.gruntwork.io/
 """

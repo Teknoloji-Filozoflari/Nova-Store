@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S mergiraf
 brew: brew install mergiraf
 cargo: cargo install mergiraf
+nix: nix profile install nixpkgs#mergiraf
 Resmî: https://mergiraf.org/
 """

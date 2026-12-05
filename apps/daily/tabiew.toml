@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "tabiew"]
 install_notes = """
 pacman: sudo pacman -S tabiew
+nix: nix profile install nixpkgs#tabiew
 Çalıştırılabilir: tw
 Resmî: https://github.com/shshemi/tabiew
 """

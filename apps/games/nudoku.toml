@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "nudoku"]
 install_notes = """
 brew: brew install nudoku
+nix: nix profile install nixpkgs#nudoku
 Resmî: https://github.com/jubalh/nudoku
 """

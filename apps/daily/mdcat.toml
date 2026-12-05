@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S mdcat
 brew: brew install mdcat
 cargo: cargo install mdcat
+nix: nix profile install nixpkgs#mdcat
 Resmî: https://github.com/swsnr/mdcat
 """

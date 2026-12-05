@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "wordgrinder"]
 install_notes = """
 pacman: sudo pacman -S wordgrinder
 apt: sudo apt install wordgrinder
+nix: nix profile install nixpkgs#wordgrinder
 """

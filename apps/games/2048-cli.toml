@@ -11,6 +11,6 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "2048-cli"]
 install_notes = """
-pacman: sudo pacman -S 2048-cli / AUR
+pacman: sudo pacman -S 2048-cli
 manual: https://github.com/tiehuis/2048-cli
 """

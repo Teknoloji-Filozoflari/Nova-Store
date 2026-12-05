@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install neovim
 brew: brew install neovim
 pacman: sudo pacman -S neovim
+nix: nix profile install nixpkgs#neovim
 Resmî: https://github.com/neovim/neovim/blob/master/INSTALL.md
 """

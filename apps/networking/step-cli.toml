@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "step-cli"]
 install_notes = """
 pacman: sudo pacman -S step-cli
 brew: brew install step
+nix: nix profile install nixpkgs#step-cli
 Resmî: https://smallstep.com/cli/
 """

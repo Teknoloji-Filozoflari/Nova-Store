@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "stern"]
 install_notes = """
 pacman: sudo pacman -S stern
 brew: brew install stern
+nix: nix profile install nixpkgs#stern
 Resmî: https://github.com/stern/stern
 """

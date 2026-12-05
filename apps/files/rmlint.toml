@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "rmlint"]
 install_notes = """
 pacman: sudo pacman -S rmlint
 apt: sudo apt install rmlint
+nix: nix profile install nixpkgs#rmlint
 Resmî: https://rmlint.readthedocs.io/
 """

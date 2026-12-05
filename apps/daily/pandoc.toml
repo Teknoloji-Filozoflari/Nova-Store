@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install pandoc
 brew: brew install pandoc
 pacman: sudo pacman -S pandoc
+nix: nix profile install nixpkgs#pandoc
 Resmî: https://pandoc.org/installing.html
 """

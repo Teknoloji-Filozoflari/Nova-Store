@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "typespeed"]
 install_notes = """
 pacman: sudo pacman -S typespeed
 apt: sudo apt install typespeed
+nix: nix profile install nixpkgs#typespeed
 """

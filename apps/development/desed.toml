@@ -13,5 +13,6 @@ install_command = ["brew", "install", "desed"]
 install_notes = """
 brew: brew install desed
 cargo: cargo install desed
+nix: nix profile install nixpkgs#desed
 Resmî: https://github.com/SoptikHa2/desed
 """

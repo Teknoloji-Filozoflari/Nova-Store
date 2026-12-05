@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "sd"]
 install_notes = """
 cargo: cargo install sd
 brew: brew install sd
+nix: nix profile install nixpkgs#sd
 Resmî: https://github.com/chmln/sd#installation
 """

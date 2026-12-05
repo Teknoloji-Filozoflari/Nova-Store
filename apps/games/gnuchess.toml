@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S gnuchess
 apt: sudo apt install gnuchess
 brew: brew install gnu-chess
+nix: nix profile install nixpkgs#gnuchess
 Resmî: https://www.gnu.org/software/chess/
 """

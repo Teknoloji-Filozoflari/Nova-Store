@@ -11,7 +11,8 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "grype"]
 install_notes = """
-pacman: sudo pacman -S grype / AUR
+pacman: sudo pacman -S grype
 brew: brew install grype
+nix: nix profile install nixpkgs#grype
 Resmî: https://github.com/anchore/grype
 """

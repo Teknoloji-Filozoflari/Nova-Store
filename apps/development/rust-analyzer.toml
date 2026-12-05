@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "rust-analyzer"]
 install_notes = """
 pacman: sudo pacman -S rust-analyzer
+nix: nix profile install nixpkgs#rust-analyzer
 rustup: rustup component add rust-analyzer
 Resmî: https://rust-analyzer.github.io/
 """

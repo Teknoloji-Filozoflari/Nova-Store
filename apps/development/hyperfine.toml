@@ -15,5 +15,6 @@ cargo: cargo install hyperfine
 brew: brew install hyperfine
 apt: sudo apt install hyperfine
 pacman: sudo pacman -S hyperfine
+nix: nix profile install nixpkgs#hyperfine
 Resmî: https://github.com/sharkdp/hyperfine#installation
 """

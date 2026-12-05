@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S go
 apt: sudo apt install golang-go
 brew: brew install go
+nix: nix profile install nixpkgs#go
 Resmî: https://go.dev/
 """

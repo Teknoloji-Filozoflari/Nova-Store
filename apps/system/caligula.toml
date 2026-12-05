@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "caligula"]
 install_notes = """
 pacman: sudo pacman -S caligula
+nix: nix profile install nixpkgs#caligula
 Resmî: https://github.com/ifd3f/caligula
 """

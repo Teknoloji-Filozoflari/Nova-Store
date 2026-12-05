@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S atool
 apt: sudo apt install atool
 brew: brew install atool
+nix: nix profile install nixpkgs#atool
 Resmî: https://www.nongnu.org/atool/
 """

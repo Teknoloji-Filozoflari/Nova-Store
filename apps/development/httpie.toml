@@ -15,5 +15,6 @@ brew: brew install httpie
 pipx: pipx install httpie
 apt: sudo apt install httpie
 pacman: sudo pacman -S httpie
+nix: nix profile install nixpkgs#httpie
 Resmî: https://httpie.io/docs/cli/installation
 """

@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "chess-tui"]
 install_notes = """
 cargo: cargo install chess-tui
+nix: nix profile install nixpkgs#chess-tui
 Resmî: https://github.com/thomas-daniels/chess-tui
 """

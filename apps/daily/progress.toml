@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S progress
 apt: sudo apt install progress
 brew: brew install progress
+nix: nix profile install nixpkgs#progress
 """

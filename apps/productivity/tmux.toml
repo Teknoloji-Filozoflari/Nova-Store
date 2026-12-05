@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install tmux
 brew: brew install tmux
 pacman: sudo pacman -S tmux
+nix: nix profile install nixpkgs#tmux
 Resmî: https://github.com/tmux/tmux/wiki/Installing
 """

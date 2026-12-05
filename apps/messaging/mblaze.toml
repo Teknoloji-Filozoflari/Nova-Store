@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "mblaze"]
 install_notes = """
 apt: sudo apt install mblaze
+nix: nix profile install nixpkgs#mblaze
 Resmî: https://github.com/leahneukirchen/mblaze
 """

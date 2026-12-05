@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "cgdb"]
 install_notes = """
 pacman: sudo pacman -S cgdb
+nix: nix profile install nixpkgs#cgdb
 Resmî: https://github.com/cgdb/cgdb
 """

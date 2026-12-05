@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S bash
 apt: sudo apt install bash
 brew: brew install bash
+nix: nix profile install nixpkgs#bash
 Resmî: https://www.gnu.org/software/bash/
 """

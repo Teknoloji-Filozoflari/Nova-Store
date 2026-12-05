@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "orbiton"]
 install_notes = """
 pacman: sudo pacman -S orbiton
+nix: nix profile install nixpkgs#orbiton
 Resmî: https://github.com/xyproto/orbiton
 """

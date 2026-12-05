@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "ducker"]
 install_notes = """
 pacman: sudo pacman -S ducker
+nix: nix profile install nixpkgs#ducker
 Resmî: https://github.com/robertpsoane/ducker
 """

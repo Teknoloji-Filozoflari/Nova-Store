@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["pipx", "install", "isd-tui"]
 install_notes = """
 pipx: pipx install isd-tui
+nix: nix profile install nixpkgs#isd
 Resmî: https://github.com/isd-project/isd
 """

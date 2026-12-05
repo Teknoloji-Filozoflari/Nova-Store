@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "powertop"]
 install_notes = """
 pacman: sudo pacman -S powertop
 apt: sudo apt install powertop
+nix: nix profile install nixpkgs#powertop
 """

@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install kakoune
 brew: brew install kakoune
 pacman: sudo pacman -S kakoune
+nix: nix profile install nixpkgs#kakoune
 Resmî: https://kakoune.org/
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "browsh"]
 install_notes = """
 brew: brew install browsh
+nix: nix profile install nixpkgs#browsh
 Resmî: https://www.brow.sh/
 """

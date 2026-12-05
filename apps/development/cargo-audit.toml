@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S cargo-audit
 brew: brew install cargo-audit
 cargo: cargo install cargo-audit
+nix: nix profile install nixpkgs#cargo-audit
 Resmî: https://rustsec.org/
 """

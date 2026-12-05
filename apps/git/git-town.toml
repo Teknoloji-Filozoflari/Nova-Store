@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-town"]
 install_notes = """
 pacman: sudo pacman -S git-town
 brew: brew install git-town
+nix: nix profile install nixpkgs#git-town
 Debian/Ubuntu: yayınladığı git-town_linux_intel_64.deb dosyasını indirip sudo apt-get install git-town_linux_intel_64.deb
 RedHat: rpm -i git-town_linux_intel_64.rpm
 Komutlar git-town olarak çalışır; git town komutu da aynı ikiliyi çağırır.

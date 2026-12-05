@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "bulletty"]
 install_notes = """
 pacman: sudo pacman -S bulletty
+nix: nix profile install nixpkgs#bulletty
 Resmî: https://github.com/CrociDB/bulletty
 """

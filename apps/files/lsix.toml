@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "lsix"]
 install_notes = """
 apt: sudo apt install lsix
 brew: brew install lsix
+nix: nix profile install nixpkgs#lsix
 Resmî: https://github.com/hackerb9/lsix
 """

@@ -13,5 +13,6 @@ install_command = ["brew", "install", "fselect"]
 install_notes = """
 brew: brew install fselect
 cargo: cargo install fselect
+nix: nix profile install nixpkgs#fselect
 Resmî: https://github.com/jhspetersson/fselect
 """

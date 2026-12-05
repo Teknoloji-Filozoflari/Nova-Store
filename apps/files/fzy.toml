@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S fzy
 apt: sudo apt install fzy
 brew: brew install fzy
+nix: nix profile install nixpkgs#fzy
 Resmî: https://github.com/jhawthorn/fzy
 """

@@ -15,5 +15,6 @@ pipx: pipx install ranger-fm
 apt: sudo apt install ranger
 brew: brew install ranger
 pacman: sudo pacman -S ranger
+nix: nix profile install nixpkgs#ranger
 Resmî: https://ranger.github.io/
 """

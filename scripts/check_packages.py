@@ -16,9 +16,13 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import difflib
+import json
 import re
 import shlex
 import sys
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 try:
@@ -31,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Words in an install line that are not package names.
 SKIP = {
     "sudo", "apt", "apt-get", "dnf", "pacman", "brew", "install", "-S", "-Sy",
-    "-y", "--noconfirm", "--needed", "--cask", "nix", "profile",
+    "-y", "--noconfirm", "--needed", "--cask", "nix", "profile", "/",
 }
 NOTE_LINE = re.compile(r"^\s*(apt|dnf|pacman|brew|nix)\s*:\s*(.+)$", re.I)
 
@@ -74,11 +78,23 @@ def catalog_names(manager: str) -> list[tuple[str, str]]:
     return found
 
 
+def aur_names(names: list[str]) -> set[str]:
+    found: set[str] = set()
+    for i in range(0, len(names), 100):
+        query = urllib.parse.urlencode([("arg[]", n) for n in names[i : i + 100]])
+        with urllib.request.urlopen(f"https://aur.archlinux.org/rpc/v5/info?{query}", timeout=30) as resp:
+            data = json.load(resp)
+        found |= {r["Name"] for r in data.get("results", [])}
+    return found
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--list", metavar="MANAGER", help="print app id and package name pairs")
     parser.add_argument("--manager", choices=["apt", "dnf", "pacman", "brew", "nix"])
     parser.add_argument("--available", type=Path, help="file with existing package names, one per line")
+    parser.add_argument("--suggest", action="store_true", help="print close matches for missing names")
+    parser.add_argument("--aur", action="store_true", help="for pacman: also say whether a missing name is in the AUR")
     args = parser.parse_args()
 
     if args.list:
@@ -91,8 +107,18 @@ def main() -> int:
     available = set(args.available.read_text(encoding="utf-8").split())
     pairs = catalog_names(args.manager)
     missing = [(a, n) for a, n in pairs if n not in available]
+    in_aur: set[str] = set()
+    if args.aur and missing:
+        in_aur = aur_names(sorted({n for _, n in missing}))
     for app_id, name in missing:
-        print(f"::error::{args.manager}: '{name}' not found (app {app_id})")
+        hint = ""
+        if args.suggest:
+            close = difflib.get_close_matches(name, available, n=4, cutoff=0.75)
+            close += sorted(a for a in available if a.startswith(name + "-") or a.endswith("-" + name))[:3]
+            hint = f" · close: {', '.join(dict.fromkeys(close)) or '-'}"
+        if name in in_aur:
+            hint += " · in AUR"
+        print(f"::error::{args.manager}: '{name}' not found (app {app_id}){hint}")
     print(f"{args.manager}: {len(pairs) - len(missing)}/{len(pairs)} package names found")
     return 1 if missing else 0
 

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "skim"]
 install_notes = """
 pacman: sudo pacman -S skim
 cargo: cargo install skim
+nix: nix profile install nixpkgs#skim
 Resmî: https://github.com/skim-rs/skim
 """

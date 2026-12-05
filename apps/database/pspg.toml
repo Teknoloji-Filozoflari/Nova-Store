@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S pspg
 apt: sudo apt install pspg
 brew: brew install pspg
+nix: nix profile install nixpkgs#pspg
 Resmî: https://github.com/okbob/pspg
 """

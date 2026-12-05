@@ -15,5 +15,6 @@ pacman: sudo pacman -S yubikey-manager
 apt: sudo apt install yubikey-manager
 brew: brew install ykman
 pipx: pipx install yubikey-manager
+nix: nix profile install nixpkgs#yubikey-manager
 Resmî: https://github.com/Yubico/yubikey-manager
 """

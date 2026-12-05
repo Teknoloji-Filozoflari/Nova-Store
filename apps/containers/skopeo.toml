@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "skopeo"]
 install_notes = """
 pacman: sudo pacman -S skopeo
 apt: sudo apt install skopeo
+nix: nix profile install nixpkgs#skopeo
 Resmî: https://github.com/containers/skopeo
 """

@@ -13,5 +13,6 @@ install_command = ["brew", "install", "checkov"]
 install_notes = """
 brew: brew install checkov
 pipx: pipx install checkov
+nix: nix profile install nixpkgs#checkov
 Resmî: https://www.checkov.io/
 """

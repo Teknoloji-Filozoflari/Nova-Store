@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "amdgpu_top"]
 install_notes = """
 pacman: sudo pacman -S amdgpu_top
 cargo: cargo install amdgpu_top
+nix: nix profile install nixpkgs#amdgpu_top
 Resmî: https://github.com/Umio-Yasuno/amdgpu_top
 """

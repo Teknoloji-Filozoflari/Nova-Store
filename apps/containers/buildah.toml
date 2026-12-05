@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "buildah"]
 install_notes = """
 pacman: sudo pacman -S buildah
 apt: sudo apt install buildah
+nix: nix profile install nixpkgs#buildah
 Resmî: https://buildah.io/
 """

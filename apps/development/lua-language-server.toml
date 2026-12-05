@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "lua-language-server"]
 install_notes = """
 pacman: sudo pacman -S lua-language-server
 brew: brew install lua-language-server
+nix: nix profile install nixpkgs#lua-language-server
 Resmî: https://luals.github.io/
 """

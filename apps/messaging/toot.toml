@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "toot"]
 install_notes = """
 pacman: sudo pacman -S toot
 pipx: pipx install toot
+nix: nix profile install nixpkgs#toot
 Resmî: https://github.com/ihabunek/toot
 """

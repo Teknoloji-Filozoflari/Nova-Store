@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "dte"]
 install_notes = """
 apt: sudo apt install dte
+nix: nix profile install nixpkgs#dte
 Resmî: https://craigbarnes.gitlab.io/dte/
 """

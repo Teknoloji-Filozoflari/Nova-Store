@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install nvtop
 brew: brew install nvtop
 pacman: sudo pacman -S nvtop
+nix: nix profile install nixpkgs#nvtop
 Resmî: https://github.com/Syllo/nvtop#nvtop-installation
 """

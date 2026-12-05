@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S speedtest-cli
 pipx: pipx install speedtest-cli
 apt: sudo apt install speedtest-cli
+nix: nix profile install nixpkgs#speedtest-cli
 """

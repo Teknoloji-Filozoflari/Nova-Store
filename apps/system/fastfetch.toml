@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install fastfetch
 brew: brew install fastfetch
 pacman: sudo pacman -S fastfetch
+nix: nix profile install nixpkgs#fastfetch
 Resmî: https://github.com/fastfetch-cli/fastfetch#installation
 """

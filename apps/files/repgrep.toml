@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "repgrep"]
 install_notes = """
 pacman: sudo pacman -S repgrep
+nix: nix profile install nixpkgs#repgrep
 Çalıştırılabilir: rgr
 Resmî: https://github.com/acheronfail/repgrep
 """

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "k6"]
 install_notes = """
 pacman: sudo pacman -S k6
 brew: brew install k6
+nix: nix profile install nixpkgs#k6
 Resmî: https://k6.io/
 """

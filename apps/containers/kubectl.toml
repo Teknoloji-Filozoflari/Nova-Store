@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "kubectl"]
 install_notes = """
 brew: brew install kubectl
+nix: nix profile install nixpkgs#kubectl
 Resmî: https://kubernetes.io/docs/tasks/tools/
 """

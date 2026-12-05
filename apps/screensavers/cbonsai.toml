@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cbonsai"]
 install_notes = """
 pacman: sudo pacman -S cbonsai
 brew: brew install cbonsai
+nix: nix profile install nixpkgs#cbonsai
 Resmî: https://gitlab.com/jallbrit/cbonsai
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "curlie"]
 install_notes = """
 pacman: sudo pacman -S curlie
 brew: brew install curlie
+nix: nix profile install nixpkgs#curlie
 Resmî: https://github.com/rs/curlie
 """
 

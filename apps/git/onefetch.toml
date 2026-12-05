@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "onefetch"]
 install_notes = """
 pacman: sudo pacman -S onefetch
+nix: nix profile install nixpkgs#onefetch
 Resmî: https://github.com/o2sh/onefetch
 """

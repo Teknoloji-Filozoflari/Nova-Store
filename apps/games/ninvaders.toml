@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ninvaders"]
 install_notes = """
 pacman: sudo pacman -S ninvaders
 apt: sudo apt install ninvaders
+nix: nix profile install nixpkgs#ninvaders
 """

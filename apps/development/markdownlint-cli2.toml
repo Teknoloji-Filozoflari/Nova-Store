@@ -13,5 +13,6 @@ install_command = ["brew", "install", "markdownlint-cli2"]
 install_notes = """
 brew: brew install markdownlint-cli2
 npm: npm install -g markdownlint-cli2
+nix: nix profile install nixpkgs#markdownlint-cli2
 Resmî: https://github.com/DavidAnson/markdownlint-cli2
 """

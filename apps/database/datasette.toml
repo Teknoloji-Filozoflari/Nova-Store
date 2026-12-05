@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "datasette"]
 install_notes = """
 pipx: pipx install datasette
 uv: uv tool install datasette
+nix: nix profile install nixpkgs#datasette
 Resmî: https://datasette.io/
 """

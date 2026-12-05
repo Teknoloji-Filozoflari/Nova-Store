@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install mc
 brew: brew install midnight-commander
 pacman: sudo pacman -S mc
+nix: nix profile install nixpkgs#mc
 Resmî: https://midnight-commander.org/
 """

@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S iperf3
 apt: sudo apt install iperf3
 brew: brew install iperf3
+nix: nix profile install nixpkgs#iperf3
 """

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "crawl"]
 install_notes = """
 pacman: sudo pacman -S crawl
 apt: sudo apt install crawl
+nix: nix profile install nixpkgs#crawl
 Resmî: https://crawl.develz.org/
 """

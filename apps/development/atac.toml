@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "atac"]
 install_notes = """
 cargo: cargo install atac
 brew: brew install atac
+nix: nix profile install nixpkgs#atac
 Resmî: https://github.com/Julien-cpsn/ATAC#installation
 """

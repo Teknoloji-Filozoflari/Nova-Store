@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "asdf"]
 install_notes = """
 brew: brew install asdf
+nix: nix profile install nixpkgs#asdf-vm
 Resmî: https://asdf-vm.com/
 """

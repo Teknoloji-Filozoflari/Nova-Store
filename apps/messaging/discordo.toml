@@ -11,6 +11,7 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "discordo"]
 install_notes = """
-pacman: sudo pacman -S discordo / AUR
+pacman: sudo pacman -S discordo
+nix: nix profile install nixpkgs#discordo
 Resmî: https://github.com/ayn2op/discordo
 """

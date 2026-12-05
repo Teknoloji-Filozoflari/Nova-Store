@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "viddy"]
 install_notes = """
 pacman: sudo pacman -S viddy
 brew: brew install viddy
+nix: nix profile install nixpkgs#viddy
 Resmî: https://github.com/sachaos/viddy
 """

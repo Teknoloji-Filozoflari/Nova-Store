@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "choose"]
 install_notes = """
 cargo: cargo install choose
 brew: brew install choose-rust
+nix: nix profile install nixpkgs#choose
 Resmî: https://github.com/theryangeary/choose
 """

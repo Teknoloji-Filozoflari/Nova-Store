@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "watchexec-cli"]
 install_notes = """
 cargo: cargo install watchexec-cli
 brew: brew install watchexec
+nix: nix profile install nixpkgs#watchexec
 Resmî: https://github.com/watchexec/watchexec#install
 """

@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S cpufetch
 apt: sudo apt install cpufetch
 brew: brew install cpufetch
+nix: nix profile install nixpkgs#cpufetch
 Resmî: https://github.com/Dr-Noob/cpufetch
 """

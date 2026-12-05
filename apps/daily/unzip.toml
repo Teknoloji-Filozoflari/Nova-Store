@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "unzip"]
 install_notes = """
 apt: sudo apt install unzip
 brew: brew install unzip
+nix: nix profile install nixpkgs#unzip
 Resmî paket yöneticinizden unzip paketini kurun.
 pacman: sudo pacman -S unzip
 """

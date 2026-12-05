@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "harlequin"]
 install_notes = """
 pipx: pipx install harlequin
 uv: uv tool install harlequin
+nix: nix profile install nixpkgs#harlequin
 Resmî: https://harlequin.sh/
 """

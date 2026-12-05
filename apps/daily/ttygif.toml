@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ttygif"]
 install_notes = """
 pacman: sudo pacman -S ttygif
 brew: brew install ttygif
+nix: nix profile install nixpkgs#ttygif
 """

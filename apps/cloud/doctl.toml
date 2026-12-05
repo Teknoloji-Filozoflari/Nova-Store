@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "doctl"]
 install_notes = """
 brew: brew install doctl
+nix: nix profile install nixpkgs#doctl
 Resmî: https://github.com/digitalocean/doctl
 """

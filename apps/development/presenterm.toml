@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "presenterm"]
 install_notes = """
 pacman: sudo pacman -S presenterm
 brew: brew install presenterm
+nix: nix profile install nixpkgs#presenterm
 Resmî: https://github.com/mfontanini/presenterm
 """
 

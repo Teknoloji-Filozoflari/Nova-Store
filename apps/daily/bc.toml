@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S bc
 apt: sudo apt install bc
 brew: brew install bc
+nix: nix profile install nixpkgs#bc
 Resmî: https://www.gnu.org/software/bc/
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "treemd"]
 install_notes = """
 pacman: sudo pacman -S treemd
+nix: nix profile install nixpkgs#treemd
 Resmî: https://github.com/Epistates/treemd
 """

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "bazel"]
 install_notes = """
 pacman: sudo pacman -S bazel
 brew: brew install bazel
+nix: nix profile install nixpkgs#bazel
 Resmî: https://bazel.build/
 """

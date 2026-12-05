@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "python-black"]
 install_notes = """
 pacman: sudo pacman -S python-black
 pipx: pipx install black
+nix: nix profile install nixpkgs#black
 Resmî: https://github.com/psf/black
 """

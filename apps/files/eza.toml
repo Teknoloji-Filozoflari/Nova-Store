@@ -11,6 +11,10 @@ privilege = "user"
 trust_class = "B"
 version = "0.23.5"
 
+install_notes = """
+nix: nix profile install nixpkgs#eza
+"""
+
 [[artifacts]]
 arch = "x86_64"
 download_url = "https://github.com/eza-community/eza/releases/download/v0.23.5/eza_x86_64-unknown-linux-musl.tar.gz"

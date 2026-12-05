@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nyancat"]
 install_notes = """
 pacman: sudo pacman -S nyancat
 apt: sudo apt install nyancat
+nix: nix profile install nixpkgs#nyancat
 Resmî: https://github.com/klange/nyancat
 """

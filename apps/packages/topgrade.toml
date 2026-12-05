@@ -13,5 +13,6 @@ install_command = ["brew", "install", "topgrade"]
 install_notes = """
 brew: brew install topgrade
 cargo: cargo install topgrade
+nix: nix profile install nixpkgs#topgrade
 Resmî: https://github.com/topgrade-rs/topgrade
 """

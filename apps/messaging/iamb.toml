@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "iamb"]
 install_notes = """
 brew: brew install iamb
+nix: nix profile install nixpkgs#iamb
 Resmî: https://github.com/ulyssa/iamb
 """
 

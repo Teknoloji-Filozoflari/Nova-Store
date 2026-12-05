@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "kopia"]
 install_notes = """
 brew: brew install kopia
+nix: nix profile install nixpkgs#kopia
 Resmî depo: https://kopia.io/docs/installation/
 """

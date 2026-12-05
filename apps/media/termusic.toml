@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "termusic"]
 install_notes = """
 cargo: cargo install termusic
+nix: nix profile install nixpkgs#termusic
 Resmî: https://github.com/tramhao/termusic
 """

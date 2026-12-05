@@ -10,6 +10,7 @@ supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
 install_notes = """
+nix: nix profile install nixpkgs#nchat
 Kurulum kılavuzu: https://github.com/d99kris/nchat#installation
 Resmî: https://github.com/d99kris/nchat
 """

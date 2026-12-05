@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nikto"]
 install_notes = """
 pacman: sudo pacman -S nikto
 apt: sudo apt install nikto
+nix: nix profile install nixpkgs#nikto
 """

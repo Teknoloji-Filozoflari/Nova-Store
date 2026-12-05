@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install direnv
 brew: brew install direnv
 pacman: sudo pacman -S direnv
+nix: nix profile install nixpkgs#direnv
 Resmî: https://direnv.net/docs/installation.html
 """

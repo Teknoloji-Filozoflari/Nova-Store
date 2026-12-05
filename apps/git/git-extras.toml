@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S git-extras
 apt: sudo apt install git-extras
 brew: brew install git-extras
+nix: nix profile install nixpkgs#git-extras
 Resmî: https://github.com/tj/git-extras
 """

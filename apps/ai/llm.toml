@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "llm"]
 install_notes = """
 pipx: pipx install llm
 uv: uv tool install llm
+nix: nix profile install nixpkgs#llm
 Resmî: https://llm.datasette.io/en/stable/setup.html
 """

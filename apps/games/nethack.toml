@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install nethack-console
 brew: brew install nethack
 pacman: sudo pacman -S nethack
+nix: nix profile install nixpkgs#nethack
 Resmî: https://www.nethack.org/
 """

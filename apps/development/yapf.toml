@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "yapf"]
 install_notes = """
 pipx: pipx install yapf
 pacman: sudo pacman -S yapf
+nix: nix profile install nixpkgs#yapf
 Resmî: https://github.com/google/yapf
 """

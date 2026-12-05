@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hwinfo"]
 install_notes = """
 pacman: sudo pacman -S hwinfo
 apt: sudo apt install hwinfo
+nix: nix profile install nixpkgs#hwinfo
 Resmî: https://github.com/openSUSE/hwinfo
 """

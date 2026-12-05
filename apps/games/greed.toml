@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "greed"]
 install_notes = """
 pacman: sudo pacman -S greed
 apt: sudo apt install greed
+nix: nix profile install nixpkgs#greed
 """

@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "--locked", "navi"]
 install_notes = """
 brew: brew install navi
 cargo: cargo install --locked navi
+nix: nix profile install nixpkgs#navi
 Resmî: https://github.com/denisidoro/navi#installation
 """

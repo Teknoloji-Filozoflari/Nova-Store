@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "moon-buggy"]
 install_notes = """
 pacman: sudo pacman -S moon-buggy
 apt: sudo apt install moon-buggy
+nix: nix profile install nixpkgs#moon-buggy
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "terraform-docs"]
 install_notes = """
 brew: brew install terraform-docs
+nix: nix profile install nixpkgs#terraform-docs
 Resmî: https://terraform-docs.io/
 """

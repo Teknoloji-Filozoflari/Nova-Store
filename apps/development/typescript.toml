@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "typescript"]
 install_notes = """
 pacman: sudo pacman -S typescript
 npm: npm install -g typescript
+nix: nix profile install nixpkgs#typescript
 Resmî: https://www.typescriptlang.org/
 """

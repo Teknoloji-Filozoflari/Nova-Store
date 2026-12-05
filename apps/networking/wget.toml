@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install wget
 brew: brew install wget
 pacman: sudo pacman -S wget
+nix: nix profile install nixpkgs#wget
 Resmî: https://www.gnu.org/software/wget/
 """

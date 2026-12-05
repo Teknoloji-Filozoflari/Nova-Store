@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install emacs
 brew: brew install emacs
 pacman: sudo pacman -S emacs
+nix: nix profile install nixpkgs#emacs
 Resmî: https://www.gnu.org/software/emacs/download.html
 """

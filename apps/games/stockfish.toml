@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S stockfish
 apt: sudo apt install stockfish
 brew: brew install stockfish
+nix: nix profile install nixpkgs#stockfish
 Resmî: https://stockfishchess.org/
 """

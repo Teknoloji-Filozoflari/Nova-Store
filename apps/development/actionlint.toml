@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "actionlint"]
 install_notes = """
 pacman: sudo pacman -S actionlint
+nix: nix profile install nixpkgs#actionlint
 go: go install github.com/rhysd/actionlint/cmd/actionlint@latest
 brew: brew install actionlint
 Resmî: https://github.com/rhysd/actionlint

@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "television"]
 install_notes = """
 pacman: sudo pacman -S television
+nix: nix profile install nixpkgs#television
 Çalıştırılabilir: tv
 Resmî: https://github.com/alexpasmantier/television
 """

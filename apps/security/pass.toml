@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install pass
 brew: brew install pass
 pacman: sudo pacman -S pass
+nix: nix profile install nixpkgs#pass
 Resmî: https://www.passwordstore.org/
 """

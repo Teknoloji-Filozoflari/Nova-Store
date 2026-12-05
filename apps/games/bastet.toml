@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "bastet"]
 install_notes = """
 apt: sudo apt install bastet
 pacman: sudo pacman -S bastet
+nix: nix profile install nixpkgs#bastet
 Resmî: https://fph.altervista.org/prog/bastet.html
 """

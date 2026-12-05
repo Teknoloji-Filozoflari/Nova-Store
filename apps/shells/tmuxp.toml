@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S tmuxp
 apt: sudo apt install tmuxp
 pipx: pipx install tmuxp
+nix: nix profile install nixpkgs#tmuxp
 Resmî: https://tmuxp.git-pull.com/
 """

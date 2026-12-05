@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "tgpt"]
 install_notes = """
 pacman: sudo pacman -S tgpt
 brew: brew install tgpt
+nix: nix profile install nixpkgs#tgpt
 Resmî: https://github.com/aandrew-me/tgpt
 """

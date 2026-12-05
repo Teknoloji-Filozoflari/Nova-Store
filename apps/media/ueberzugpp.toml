@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "ueberzugpp"]
 install_notes = """
 pacman: sudo pacman -S ueberzugpp
+nix: nix profile install nixpkgs#ueberzugpp
 Resmî: https://github.com/jstkdng/ueberzugpp
 """

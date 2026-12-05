@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "joe"]
 install_notes = """
 pacman: sudo pacman -S joe
 apt: sudo apt install joe
+nix: nix profile install nixpkgs#joe
 Resmî: https://joe-editor.sourceforge.io/
 """

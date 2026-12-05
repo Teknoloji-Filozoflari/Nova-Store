@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "nsnake"]
 install_notes = """
 apt: sudo apt install nsnake
 pacman: sudo pacman -S nsnake
+nix: nix profile install nixpkgs#nsnake
 Resmî: https://github.com/alexdantas/nSnake
 """

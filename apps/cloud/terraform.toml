@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "terraform"]
 install_notes = """
 pacman: sudo pacman -S terraform
+nix: nix profile install nixpkgs#terraform
 Resmî: https://www.terraform.io/
 """

@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "ncpamixer"]
 install_notes = """
 pacman: sudo pacman -S ncpamixer
+nix: nix profile install nixpkgs#ncpamixer
 Resmî: https://github.com/fulhax/ncpamixer
 """

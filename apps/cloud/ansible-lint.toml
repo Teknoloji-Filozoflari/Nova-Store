@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S ansible-lint
 apt: sudo apt install ansible-lint
 pipx: pipx install ansible-lint
+nix: nix profile install nixpkgs#ansible-lint
 Resmî: https://github.com/ansible/ansible-lint
 """

@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S fio
 apt: sudo apt install fio
 brew: brew install fio
+nix: nix profile install nixpkgs#fio
 Resmî: https://github.com/axboe/fio
 """

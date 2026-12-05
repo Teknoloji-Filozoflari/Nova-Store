@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S ipcalc
 apt: sudo apt install ipcalc
 brew: brew install ipcalc
+nix: nix profile install nixpkgs#ipcalc
 Resmî: https://jodies.de/ipcalc
 """

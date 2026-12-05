@@ -13,5 +13,6 @@ install_command = ["brew", "install", "dbmate"]
 install_notes = """
 brew: brew install dbmate
 npm: npm install -g dbmate
+nix: nix profile install nixpkgs#dbmate
 Resmî: https://github.com/amacneil/dbmate
 """

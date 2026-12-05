@@ -13,5 +13,6 @@ install_command = ["brew", "install", "oterm"]
 install_notes = """
 brew: brew install oterm
 pipx: pipx install oterm
+nix: nix profile install nixpkgs#oterm
 Resmî: https://github.com/ggozad/oterm
 """

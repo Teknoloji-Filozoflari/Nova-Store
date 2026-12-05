@@ -15,5 +15,6 @@ pacman: sudo pacman -S yamllint
 apt: sudo apt install yamllint
 brew: brew install yamllint
 pipx: pipx install yamllint
+nix: nix profile install nixpkgs#yamllint
 Resmî: https://github.com/adrienverge/yamllint
 """

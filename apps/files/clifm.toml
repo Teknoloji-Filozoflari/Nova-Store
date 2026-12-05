@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "clifm"]
 install_notes = """
 pacman: sudo pacman -S clifm
+nix: nix profile install nixpkgs#clifm
 Resmî: https://github.com/leo-arch/clifm
 """
