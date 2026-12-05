@@ -1,0 +1,16 @@
+id = "nala"
+name = "Nala"
+description = "apt için daha okunaklı ve paralel indiren arayüz."
+category = "packages"
+source = "https://gitlab.com/volian/nala"
+license = "GPL-3.0-only"
+executable = "nala"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "nala"]
+install_notes = """
+apt: sudo apt install nala
+Resmî: https://gitlab.com/volian/nala
+"""

@@ -1,0 +1,18 @@
+id = "s3cmd"
+name = "s3cmd"
+description = "S3 uyumlu depolamaya dosya yükler, indirir, eşitler."
+category = "cloud"
+source = "https://s3tools.org/s3cmd"
+license = "GPL-2.0-or-later"
+executable = "s3cmd"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "s3cmd"]
+install_notes = """
+pacman: sudo pacman -S s3cmd
+apt: sudo apt install s3cmd
+brew: brew install s3cmd
+Resmî: https://s3tools.org/s3cmd
+"""

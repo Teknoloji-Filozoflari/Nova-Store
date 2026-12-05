@@ -1,0 +1,17 @@
+id = "dash"
+name = "dash"
+description = "Hızlı ve küçük POSIX kabuğu; betik çalıştırmak için ideal."
+category = "shells"
+source = "https://git.kernel.org/pub/scm/utils/dash/dash.git/"
+license = "BSD-3-Clause"
+executable = "dash"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "dash"]
+install_notes = """
+pacman: sudo pacman -S dash
+apt: sudo apt install dash
+Resmî: https://git.kernel.org/pub/scm/utils/dash/dash.git/
+"""

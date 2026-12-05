@@ -1,0 +1,16 @@
+id = "asdf"
+name = "asdf"
+description = "Tek araçla birçok dilin sürümünü yönetir."
+category = "packages"
+source = "https://asdf-vm.com/"
+license = "MIT"
+executable = "asdf"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "asdf"]
+install_notes = """
+brew: brew install asdf
+Resmî: https://asdf-vm.com/
+"""

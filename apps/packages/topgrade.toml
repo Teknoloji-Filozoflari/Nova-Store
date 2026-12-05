@@ -1,0 +1,17 @@
+id = "topgrade"
+name = "Topgrade"
+description = "Sistemdeki tüm paket yöneticilerini tek komutla günceller."
+category = "packages"
+source = "https://github.com/topgrade-rs/topgrade"
+license = "GPL-3.0-only"
+executable = "topgrade"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "topgrade"]
+install_notes = """
+brew: brew install topgrade
+cargo: cargo install topgrade
+Resmî: https://github.com/topgrade-rs/topgrade
+"""

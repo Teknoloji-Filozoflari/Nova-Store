@@ -1,0 +1,18 @@
+id = "yarn"
+name = "Yarn"
+description = "Node.js paket yöneticisi."
+category = "packages"
+source = "https://yarnpkg.com/"
+license = "BSD-2-Clause"
+executable = "yarn"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "yarn"]
+install_notes = """
+pacman: sudo pacman -S yarn
+brew: brew install yarn
+npm: npm install -g yarn
+Resmî: https://yarnpkg.com/
+"""

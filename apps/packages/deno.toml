@@ -1,0 +1,17 @@
+id = "deno"
+name = "Deno"
+description = "Güvenli varsayılanlarla JavaScript/TypeScript çalışma ortamı."
+category = "packages"
+source = "https://deno.com/"
+license = "MIT"
+executable = "deno"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "deno"]
+install_notes = """
+pacman: sudo pacman -S deno
+brew: brew install deno
+Resmî: https://deno.com/
+"""

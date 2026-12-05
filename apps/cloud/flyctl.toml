@@ -1,0 +1,16 @@
+id = "flyctl"
+name = "flyctl"
+description = "Fly.io üzerinde uygulama yayınlama ve yönetme aracı."
+category = "cloud"
+source = "https://fly.io/docs/flyctl/"
+license = "Apache-2.0"
+executable = "fly"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "flyctl"]
+install_notes = """
+brew: brew install flyctl
+Resmî: https://fly.io/docs/flyctl/
+"""

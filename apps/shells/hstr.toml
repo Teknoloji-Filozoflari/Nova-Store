@@ -1,0 +1,17 @@
+id = "hstr"
+name = "HSTR"
+description = "Kabuk geçmişinde kolay arama ve tekrar çalıştırma."
+category = "shells"
+source = "https://github.com/dvorka/hstr"
+license = "Apache-2.0"
+executable = "hstr"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "hstr"]
+install_notes = """
+apt: sudo apt install hstr
+brew: brew install hstr
+Resmî: https://github.com/dvorka/hstr
+"""

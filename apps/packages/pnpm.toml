@@ -1,0 +1,18 @@
+id = "pnpm"
+name = "pnpm"
+description = "Disk dostu ve hızlı Node.js paket yöneticisi."
+category = "packages"
+source = "https://pnpm.io/"
+license = "MIT"
+executable = "pnpm"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "pnpm"]
+install_notes = """
+pacman: sudo pacman -S pnpm
+brew: brew install pnpm
+npm: npm install -g pnpm
+Resmî: https://pnpm.io/
+"""

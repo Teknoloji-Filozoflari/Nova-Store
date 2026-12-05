@@ -91,3 +91,18 @@ description = "Text-mode browsers and web fetch helpers."
 id = "daily"
 nova_label = "Günlük"
 description = "Everyday utilities and general-purpose CLIs."
+
+[[categories]]
+id = "cloud"
+nova_label = "Bulut ve Altyapı"
+description = "Cloud provider CLIs, infrastructure as code, GitOps, and load testing."
+
+[[categories]]
+id = "shells"
+nova_label = "Kabuk ve İstem"
+description = "Shells, prompts, completions, and terminal session launchers."
+
+[[categories]]
+id = "packages"
+nova_label = "Paket ve Sürüm"
+description = "Package manager helpers, language runtimes, and version managers."

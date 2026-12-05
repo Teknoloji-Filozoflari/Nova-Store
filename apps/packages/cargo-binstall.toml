@@ -1,0 +1,17 @@
+id = "cargo-binstall"
+name = "cargo-binstall"
+description = "Rust araçlarını derlemeden hazır ikiliyle kurar."
+category = "packages"
+source = "https://github.com/cargo-bins/cargo-binstall"
+license = "GPL-3.0-only"
+executable = "cargo-binstall"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "cargo-binstall"]
+install_notes = """
+brew: brew install cargo-binstall
+cargo: cargo install cargo-binstall
+Resmî: https://github.com/cargo-bins/cargo-binstall
+"""

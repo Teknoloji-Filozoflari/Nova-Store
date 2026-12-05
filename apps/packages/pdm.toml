@@ -1,0 +1,17 @@
+id = "pdm"
+name = "PDM"
+description = "Modern Python paket ve proje yöneticisi."
+category = "packages"
+source = "https://pdm-project.org/"
+license = "MIT"
+executable = "pdm"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "pdm"]
+install_notes = """
+brew: brew install pdm
+pipx: pipx install pdm
+Resmî: https://pdm-project.org/
+"""

@@ -1,0 +1,16 @@
+id = "flux"
+name = "Flux CLI"
+description = "Kubernetes kümelerini Git deposundan eşitler (GitOps)."
+category = "cloud"
+source = "https://fluxcd.io/"
+license = "Apache-2.0"
+executable = "flux"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "flux"]
+install_notes = """
+brew: brew install flux
+Resmî: https://fluxcd.io/
+"""

@@ -10,7 +10,7 @@ not in the Nova Rust tree.
    `metadata/categories.toml`): `ai`, `git`, `files`, `development`,
    `editors`, `system`, `panels`, `networking`, `containers`, `database`,
    `security`, `media`, `messaging`, `productivity`, `games`,
-   `screensavers`, `web`, `daily`.
+   `screensavers`, `web`, `daily`, `cloud`, `shells`, `packages`.
 2. Create `apps/<category>/<id>.toml` (filename stem **must** equal `id`).
 3. Fill required fields (see `schema/app.schema.json`).
 4. Run validation locally:

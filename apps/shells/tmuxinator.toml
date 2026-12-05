@@ -1,0 +1,17 @@
+id = "tmuxinator"
+name = "tmuxinator"
+description = "Hazır tmux oturum düzenlerini tek komutla açar."
+category = "shells"
+source = "https://github.com/tmuxinator/tmuxinator"
+license = "MIT"
+executable = "tmuxinator"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "tmuxinator"]
+install_notes = """
+apt: sudo apt install tmuxinator
+brew: brew install tmuxinator
+Resmî: https://github.com/tmuxinator/tmuxinator
+"""

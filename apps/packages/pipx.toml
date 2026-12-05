@@ -1,0 +1,18 @@
+id = "pipx"
+name = "pipx"
+description = "Python komut satırı araçlarını yalıtılmış ortamlara kurar."
+category = "packages"
+source = "https://pipx.pypa.io/"
+license = "MIT"
+executable = "pipx"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "python-pipx"]
+install_notes = """
+pacman: sudo pacman -S python-pipx
+apt: sudo apt install pipx
+brew: brew install pipx
+Resmî: https://pipx.pypa.io/
+"""

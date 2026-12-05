@@ -1,0 +1,17 @@
+id = "oils"
+name = "Oils (OSH/YSH)"
+description = "Bash uyumlu OSH ve yeni YSH dilini sunan kabuk."
+category = "shells"
+source = "https://oils.pub/"
+license = "Apache-2.0"
+executable = "osh"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "oils-for-unix"]
+install_notes = """
+brew: brew install oils-for-unix
+Kaynak: https://oils.pub/release/latest/
+Resmî: https://oils.pub/
+"""

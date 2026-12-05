@@ -6,7 +6,7 @@ Signed, PR-reviewed application catalog for
 Contributors add apps here; Nova fetches **signed** release artifacts only and
 falls back to the last trusted catalog if verification fails.
 
-**506 apps** across 18 categories · Trust A 395 · B 7 · C 83 · D 21
+**583 apps** across 21 categories · Trust A 460 · B 7 · C 88 · D 28
 
 > Catalog entries below are generated from `apps/**/*.toml` (name, short
 > description, upstream link). Install methods and trust classes live in those
@@ -61,6 +61,9 @@ Details: [docs/catalog-signing.md](docs/catalog-signing.md) ·
 | [Ekran Koruyucular](#screensavers) | 13 | ASCII / terminal screensaver animations. |
 | [Web](#web) | 11 | Text-mode browsers and web fetch helpers. |
 | [Günlük](#daily) | 59 | Everyday utilities and general-purpose CLIs. |
+| [Bulut ve Altyapı](#cloud) | 32 | Cloud provider CLIs, infrastructure as code, GitOps, and load testing. |
+| [Kabuk ve İstem](#shells) | 16 | Shells, prompts, completions, and terminal session launchers. |
+| [Paket ve Sürüm](#packages) | 29 | Package manager helpers, language runtimes, and version managers. |
 
 ## Trust classes
 
@@ -742,3 +745,107 @@ Everyday utilities and general-purpose CLIs.
 | [xsv](https://github.com/BurntSushi/xsv) | Hızlı CSV komut satırı araç seti. | C | `cargo` |
 | [yq](https://github.com/mikefarah/yq) | YAML, JSON ve TOML sorgulama ve dönüştürme aracı. | A | `brew` |
 | [zk](https://github.com/zk-org/zk) | Zettelkasten not CLI. | A | `pacman` |
+
+<a id="cloud"></a>
+
+### Bulut ve Altyapı
+
+Cloud provider CLIs, infrastructure as code, GitOps, and load testing.
+
+| App | Description | Trust | Install |
+|-----|-------------|:-----:|---------|
+| [Ansible](https://www.ansible.com/) | SSH üzerinden çok sayıda sunucuyu otomatik yapılandırır. | A | `pacman` |
+| [ansible-lint](https://github.com/ansible/ansible-lint) | Ansible playbook'larını kontrol edip hataları gösterir. | A | `pacman` |
+| [Argo CD CLI](https://argo-cd.readthedocs.io/) | Kubernetes için GitOps yayınlarını yönetir. | A | `pacman` |
+| [AWS CLI](https://aws.amazon.com/cli/) | Amazon Web Services hizmetlerini terminalden yönetir. | A | `pacman` |
+| [aws-vault](https://github.com/99designs/aws-vault) | AWS kimlik bilgilerini işletim sistemi anahtarlığında saklar. | A | `brew` |
+| [Azure CLI](https://learn.microsoft.com/cli/azure/) | Microsoft Azure kaynaklarını terminalden yönetir. | A | `pacman` |
+| [cloudflared](https://github.com/cloudflare/cloudflared) | Cloudflare Tunnel ile yerel servisi internete güvenle açar. | A | `pacman` |
+| [doctl](https://github.com/digitalocean/doctl) | DigitalOcean sunucu ve servislerini yöneten resmî CLI. | A | `brew` |
+| [eksctl](https://eksctl.io/) | Amazon EKS Kubernetes kümelerini tek komutla kurar. | A | `brew` |
+| [Flux CLI](https://fluxcd.io/) | Kubernetes kümelerini Git deposundan eşitler (GitOps). | A | `brew` |
+| [flyctl](https://fly.io/docs/flyctl/) | Fly.io üzerinde uygulama yayınlama ve yönetme aracı. | A | `brew` |
+| [Google Cloud CLI](https://cloud.google.com/sdk/docs/install) | Google Cloud kaynaklarını terminalden yönetir. | D | `manual` |
+| [hcloud](https://github.com/hetznercloud/cli) | Hetzner Cloud sunucularını terminalden yönetir. | A | `brew` |
+| [Infracost](https://www.infracost.io/) | Terraform değişikliklerinin bulut maliyetini önceden hesaplar. | A | `brew` |
+| [k6](https://k6.io/) | JavaScript ile yazılan yük ve performans testleri çalıştırır. | A | `pacman` |
+| [kubeseal](https://github.com/bitnami-labs/sealed-secrets) | Kubernetes gizli bilgilerini Git'e güvenle koyulacak şekilde şifreler. | A | `brew` |
+| [Linode CLI](https://github.com/linode/linode-cli) | Akamai / Linode bulut kaynaklarını yöneten resmî CLI. | C | `pipx` |
+| [LocalStack](https://localstack.cloud/) | AWS servislerini yerelde taklit ederek test etmeyi sağlar. | A | `brew` |
+| [Netlify CLI](https://docs.netlify.com/cli/get-started/) | Netlify sitelerini terminalden oluşturur ve yayınlar. | C | `npm` |
+| [OpenTofu](https://opentofu.org/) | Terraform'un açık kaynak devamı; altyapıyı kodla yönetir. | A | `pacman` |
+| [Packer](https://www.packer.io/) | Aynı yapılandırmadan sanal makine ve bulut imajları üretir. | A | `pacman` |
+| [Pulumi](https://www.pulumi.com/) | Altyapıyı gerçek programlama dilleriyle tanımlar. | A | `pacman` |
+| [s3cmd](https://s3tools.org/s3cmd) | S3 uyumlu depolamaya dosya yükler, indirir, eşitler. | A | `pacman` |
+| [Terraform](https://www.terraform.io/) | Altyapıyı kodla tanımlayıp kurar (IaC). | A | `pacman` |
+| [terraform-docs](https://terraform-docs.io/) | Terraform modüllerinden otomatik belge üretir. | A | `brew` |
+| [Terragrunt](https://terragrunt.gruntwork.io/) | Terraform/OpenTofu yapılandırmalarını tekrar etmeden düzenler. | A | `pacman` |
+| [TFLint](https://github.com/terraform-linters/tflint) | Terraform dosyalarındaki hataları ve kötü kullanımları bulur. | D | `manual` |
+| [Vagrant](https://www.vagrantup.com/) | Geliştirme için tekrarlanabilir sanal makineler kurar. | A | `pacman` |
+| [Vegeta](https://github.com/tsenart/vegeta) | Sabit hızda HTTP yük testi yapar. | A | `brew` |
+| [Velero](https://velero.io/) | Kubernetes kümelerini yedekler ve geri yükler. | A | `brew` |
+| [Vercel CLI](https://vercel.com/docs/cli) | Web projelerini Vercel'e terminalden yayınlar. | C | `npm` |
+| [Wrangler](https://developers.cloudflare.com/workers/wrangler/) | Cloudflare Workers projelerini geliştirme ve yayınlama aracı. | C | `npm` |
+
+<a id="shells"></a>
+
+### Kabuk ve İstem
+
+Shells, prompts, completions, and terminal session launchers.
+
+| App | Description | Trust | Install |
+|-----|-------------|:-----:|---------|
+| [Bash](https://www.gnu.org/software/bash/) | Çoğu Linux dağıtımında varsayılan kabuk. | A | `pacman` |
+| [carapace](https://carapace.sh/) | Yüzlerce komut için kabuklar arası otomatik tamamlama. | A | `brew` |
+| [dash](https://git.kernel.org/pub/scm/utils/dash/dash.git/) | Hızlı ve küçük POSIX kabuğu; betik çalıştırmak için ideal. | A | `pacman` |
+| [Elvish](https://elv.sh/) | Yapısal veri boruları olan ifade gücü yüksek kabuk. | A | `pacman` |
+| [fish](https://fishshell.com/) | Kutudan çıktığı gibi öneri ve renk sunan kullanıcı dostu kabuk. | A | `pacman` |
+| [HSTR](https://github.com/dvorka/hstr) | Kabuk geçmişinde kolay arama ve tekrar çalıştırma. | A | `apt` |
+| [Nushell](https://www.nushell.sh/) | Çıktıları tablo olarak işleyen modern kabuk. | A | `pacman` |
+| [Oh My Posh](https://ohmyposh.dev/) | Her kabuk için temalı, bilgi dolu istem (prompt). | A | `brew` |
+| [Oils (OSH/YSH)](https://oils.pub/) | Bash uyumlu OSH ve yeni YSH dilini sunan kabuk. | A | `brew` |
+| [sesh](https://github.com/joshmedeski/sesh) | tmux oturumları arasında akıllıca geçiş yapar. | A | `brew` |
+| [tcsh](https://www.tcsh.org/) | C kabuğunun geliştirilmiş sürümü. | A | `pacman` |
+| [tmuxinator](https://github.com/tmuxinator/tmuxinator) | Hazır tmux oturum düzenlerini tek komutla açar. | A | `apt` |
+| [tmuxp](https://tmuxp.git-pull.com/) | tmux oturumlarını YAML/JSON dosyalarından kurar. | A | `pacman` |
+| [xonsh](https://xon.sh/) | Python ile kabuk komutlarını birleştiren kabuk. | A | `pacman` |
+| [yash](https://magicant.github.io/yash/) | POSIX'e sıkı uyan, satır düzenlemeli kabuk. | A | `apt` |
+| [Zsh](https://www.zsh.org/) | Gelişmiş tamamlama ve eklentileriyle güçlü etkileşimli kabuk. | A | `pacman` |
+
+<a id="packages"></a>
+
+### Paket ve Sürüm
+
+Package manager helpers, language runtimes, and version managers.
+
+| App | Description | Trust | Install |
+|-----|-------------|:-----:|---------|
+| [asdf](https://asdf-vm.com/) | Tek araçla birçok dilin sürümünü yönetir. | A | `brew` |
+| [Bun](https://bun.sh/) | Hızlı JavaScript çalışma ortamı, paket yöneticisi ve test aracı. | C | `npm` |
+| [cargo-binstall](https://github.com/cargo-bins/cargo-binstall) | Rust araçlarını derlemeden hazır ikiliyle kurar. | A | `brew` |
+| [Deno](https://deno.com/) | Güvenli varsayılanlarla JavaScript/TypeScript çalışma ortamı. | A | `pacman` |
+| [Devbox](https://www.jetify.com/devbox) | Nix tabanlı, proje başına yalıtılmış geliştirme ortamı. | D | `manual` |
+| [eget](https://github.com/zyedidia/eget) | GitHub sürümlerinden hazır ikili dosyaları kolayca indirir. | A | `brew` |
+| [Flatpak](https://flatpak.org/) | Dağıtımdan bağımsız, yalıtılmış uygulama kurulumu. | A | `pacman` |
+| [fnm](https://github.com/Schniz/fnm) | Hızlı Node.js sürüm yöneticisi. | A | `brew` |
+| [Go](https://go.dev/) | Go programlama dili derleyicisi ve araçları. | A | `pacman` |
+| [Hatch](https://hatch.pypa.io/) | Python projeleri için ortam ve yayın yöneticisi. | A | `brew` |
+| [Home Manager](https://github.com/nix-community/home-manager) | Kullanıcı ortamını Nix ile tanımlayıp yönetir. | D | `manual` |
+| [Nala](https://gitlab.com/volian/nala) | apt için daha okunaklı ve paralel indiren arayüz. | A | `apt` |
+| [Nix](https://nixos.org/) | Tekrarlanabilir, geri alınabilir paket yöneticisi. | A | `pacman` |
+| [Node.js](https://nodejs.org/) | JavaScript çalışma ortamı (node ve npm). | A | `pacman` |
+| [pacseek](https://github.com/moson-mo/pacseek) | Arch ve AUR paketlerini arayıp kuran TUI. | D | `manual` |
+| [paru](https://github.com/Morganamilo/paru) | AUR yardımcısı; AUR ve resmî paketleri birlikte kurar (Arch). | D | `manual` |
+| [PDM](https://pdm-project.org/) | Modern Python paket ve proje yöneticisi. | A | `brew` |
+| [pipx](https://pipx.pypa.io/) | Python komut satırı araçlarını yalıtılmış ortamlara kurar. | A | `pacman` |
+| [pkgx](https://pkgx.sh/) | Araçları kurmadan anında çalıştıran paket yöneticisi. | A | `brew` |
+| [pnpm](https://pnpm.io/) | Disk dostu ve hızlı Node.js paket yöneticisi. | A | `pacman` |
+| [Poetry](https://python-poetry.org/) | Python projelerinde bağımlılık ve paketleme yönetimi. | A | `pacman` |
+| [pyenv](https://github.com/pyenv/pyenv) | Birden çok Python sürümünü yan yana kurar. | A | `pacman` |
+| [rbenv](https://github.com/rbenv/rbenv) | Ruby sürümlerini proje başına yönetir. | A | `apt` |
+| [rustup](https://rustup.rs/) | Rust derleyici sürümlerini kurar ve yönetir. | A | `pacman` |
+| [snap](https://snapcraft.io/) | Canonical'ın Snap paketlerini kuran sistem servisi. | A | `apt` |
+| [Topgrade](https://github.com/topgrade-rs/topgrade) | Sistemdeki tüm paket yöneticilerini tek komutla günceller. | A | `brew` |
+| [Volta](https://volta.sh/) | Proje başına Node.js ve araç sürümlerini sabitler. | A | `brew` |
+| [Yarn](https://yarnpkg.com/) | Node.js paket yöneticisi. | A | `pacman` |
+| [yay](https://github.com/Jguer/yay) | Popüler AUR yardımcısı (Arch). | D | `manual` |

@@ -1,0 +1,16 @@
+id = "terraform-docs"
+name = "terraform-docs"
+description = "Terraform modüllerinden otomatik belge üretir."
+category = "cloud"
+source = "https://terraform-docs.io/"
+license = "MIT"
+executable = "terraform-docs"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "terraform-docs"]
+install_notes = """
+brew: brew install terraform-docs
+Resmî: https://terraform-docs.io/
+"""

@@ -1,0 +1,15 @@
+id = "pacseek"
+name = "pacseek"
+description = "Arch ve AUR paketlerini arayıp kuran TUI."
+category = "packages"
+source = "https://github.com/moson-mo/pacseek"
+license = "MIT"
+executable = "pacseek"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+AUR: paru -S pacseek veya yay -S pacseek
+Resmî: https://github.com/moson-mo/pacseek
+"""

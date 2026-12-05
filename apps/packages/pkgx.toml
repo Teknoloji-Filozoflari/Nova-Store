@@ -1,0 +1,16 @@
+id = "pkgx"
+name = "pkgx"
+description = "Araçları kurmadan anında çalıştıran paket yöneticisi."
+category = "packages"
+source = "https://pkgx.sh/"
+license = "Apache-2.0"
+executable = "pkgx"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "pkgx"]
+install_notes = """
+brew: brew install pkgx
+Resmî: https://pkgx.sh/
+"""

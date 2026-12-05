@@ -1,0 +1,16 @@
+id = "vagrant"
+name = "Vagrant"
+description = "Geliştirme için tekrarlanabilir sanal makineler kurar."
+category = "cloud"
+source = "https://www.vagrantup.com/"
+license = "BUSL-1.1"
+executable = "vagrant"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "vagrant"]
+install_notes = """
+pacman: sudo pacman -S vagrant
+Resmî: https://www.vagrantup.com/
+"""

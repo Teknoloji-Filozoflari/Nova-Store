@@ -1,0 +1,18 @@
+id = "elvish"
+name = "Elvish"
+description = "Yapısal veri boruları olan ifade gücü yüksek kabuk."
+category = "shells"
+source = "https://elv.sh/"
+license = "BSD-2-Clause"
+executable = "elvish"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "elvish"]
+install_notes = """
+pacman: sudo pacman -S elvish
+apt: sudo apt install elvish
+brew: brew install elvish
+Resmî: https://elv.sh/
+"""

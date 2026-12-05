@@ -1,0 +1,18 @@
+id = "ansible-lint"
+name = "ansible-lint"
+description = "Ansible playbook'larını kontrol edip hataları gösterir."
+category = "cloud"
+source = "https://github.com/ansible/ansible-lint"
+license = "GPL-3.0-only"
+executable = "ansible-lint"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "ansible-lint"]
+install_notes = """
+pacman: sudo pacman -S ansible-lint
+apt: sudo apt install ansible-lint
+pipx: pipx install ansible-lint
+Resmî: https://github.com/ansible/ansible-lint
+"""

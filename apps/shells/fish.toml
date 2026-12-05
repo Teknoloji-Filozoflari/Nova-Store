@@ -1,0 +1,18 @@
+id = "fish"
+name = "fish"
+description = "Kutudan çıktığı gibi öneri ve renk sunan kullanıcı dostu kabuk."
+category = "shells"
+source = "https://fishshell.com/"
+license = "GPL-2.0-only"
+executable = "fish"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "fish"]
+install_notes = """
+pacman: sudo pacman -S fish
+apt: sudo apt install fish
+brew: brew install fish
+Resmî: https://fishshell.com/
+"""

@@ -1,0 +1,17 @@
+id = "pulumi"
+name = "Pulumi"
+description = "Altyapıyı gerçek programlama dilleriyle tanımlar."
+category = "cloud"
+source = "https://www.pulumi.com/"
+license = "Apache-2.0"
+executable = "pulumi"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "pulumi"]
+install_notes = """
+pacman: sudo pacman -S pulumi
+brew: brew install pulumi
+Resmî: https://www.pulumi.com/
+"""

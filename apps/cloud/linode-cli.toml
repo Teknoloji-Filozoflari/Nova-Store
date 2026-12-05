@@ -1,0 +1,19 @@
+id = "linode-cli"
+name = "Linode CLI"
+description = "Akamai / Linode bulut kaynaklarını yöneten resmî CLI."
+category = "cloud"
+source = "https://github.com/linode/linode-cli"
+license = "BSD-3-Clause"
+executable = "linode-cli"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "linode-cli"]
+install_notes = """
+pipx: pipx install linode-cli
+Resmî: https://github.com/linode/linode-cli
+"""

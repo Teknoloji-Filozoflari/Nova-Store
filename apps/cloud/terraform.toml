@@ -1,0 +1,16 @@
+id = "terraform"
+name = "Terraform"
+description = "Altyapıyı kodla tanımlayıp kurar (IaC)."
+category = "cloud"
+source = "https://www.terraform.io/"
+license = "BUSL-1.1"
+executable = "terraform"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "terraform"]
+install_notes = """
+pacman: sudo pacman -S terraform
+Resmî: https://www.terraform.io/
+"""

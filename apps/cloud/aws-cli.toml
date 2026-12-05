@@ -1,0 +1,17 @@
+id = "aws-cli"
+name = "AWS CLI"
+description = "Amazon Web Services hizmetlerini terminalden yönetir."
+category = "cloud"
+source = "https://aws.amazon.com/cli/"
+license = "Apache-2.0"
+executable = "aws"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "aws-cli-v2"]
+install_notes = """
+pacman: sudo pacman -S aws-cli-v2
+brew: brew install awscli
+Resmî: https://aws.amazon.com/cli/
+"""

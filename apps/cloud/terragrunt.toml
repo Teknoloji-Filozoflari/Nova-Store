@@ -1,0 +1,17 @@
+id = "terragrunt"
+name = "Terragrunt"
+description = "Terraform/OpenTofu yapılandırmalarını tekrar etmeden düzenler."
+category = "cloud"
+source = "https://terragrunt.gruntwork.io/"
+license = "MIT"
+executable = "terragrunt"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "terragrunt"]
+install_notes = """
+pacman: sudo pacman -S terragrunt
+brew: brew install terragrunt
+Resmî: https://terragrunt.gruntwork.io/
+"""

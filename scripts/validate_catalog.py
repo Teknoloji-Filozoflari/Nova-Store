@@ -48,6 +48,9 @@ CATEGORIES = (
     "screensavers",
     "web",
     "daily",
+    "cloud",
+    "shells",
+    "packages",
 )
 
 INSTALL_METHODS = {
