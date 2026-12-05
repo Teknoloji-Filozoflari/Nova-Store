@@ -1,0 +1,18 @@
+id = "rustup"
+name = "rustup"
+description = "Rust derleyici sürümlerini kurar ve yönetir."
+category = "packages"
+source = "https://rustup.rs/"
+license = "MIT OR Apache-2.0"
+executable = "rustup"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "rustup"]
+install_notes = """
+pacman: sudo pacman -S rustup
+apt: sudo apt install rustup
+brew: brew install rustup
+Resmî: https://rustup.rs/
+"""

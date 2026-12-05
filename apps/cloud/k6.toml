@@ -1,0 +1,17 @@
+id = "k6"
+name = "k6"
+description = "JavaScript ile yazılan yük ve performans testleri çalıştırır."
+category = "cloud"
+source = "https://k6.io/"
+license = "AGPL-3.0-only"
+executable = "k6"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "k6"]
+install_notes = """
+pacman: sudo pacman -S k6
+brew: brew install k6
+Resmî: https://k6.io/
+"""

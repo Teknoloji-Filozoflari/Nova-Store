@@ -55,7 +55,10 @@
         "games",
         "screensavers",
         "web",
-        "daily"
+        "daily",
+        "cloud",
+        "shells",
+        "packages"
       ]
     },
     "source": {

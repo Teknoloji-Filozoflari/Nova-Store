@@ -1,0 +1,15 @@
+id = "yay"
+name = "yay"
+description = "Popüler AUR yardımcısı (Arch)."
+category = "packages"
+source = "https://github.com/Jguer/yay"
+license = "GPL-3.0-only"
+executable = "yay"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+AUR: git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
+Resmî: https://github.com/Jguer/yay
+"""

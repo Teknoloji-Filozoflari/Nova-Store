@@ -1,0 +1,14 @@
+id = "gcloud"
+name = "Google Cloud CLI"
+description = "Google Cloud kaynaklarını terminalden yönetir."
+category = "cloud"
+source = "https://cloud.google.com/sdk/docs/install"
+license = "Apache-2.0"
+executable = "gcloud"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Resmî depo: https://cloud.google.com/sdk/docs/install#linux
+"""

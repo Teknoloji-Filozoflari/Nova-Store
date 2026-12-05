@@ -37,6 +37,9 @@ CATEGORIES = (
     "screensavers",
     "web",
     "daily",
+    "cloud",
+    "shells",
+    "packages",
 )
 
 

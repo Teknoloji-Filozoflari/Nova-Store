@@ -1,0 +1,16 @@
+id = "infracost"
+name = "Infracost"
+description = "Terraform değişikliklerinin bulut maliyetini önceden hesaplar."
+category = "cloud"
+source = "https://www.infracost.io/"
+license = "Apache-2.0"
+executable = "infracost"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "infracost"]
+install_notes = """
+brew: brew install infracost
+Resmî: https://www.infracost.io/
+"""

@@ -1,0 +1,18 @@
+id = "zsh"
+name = "Zsh"
+description = "Gelişmiş tamamlama ve eklentileriyle güçlü etkileşimli kabuk."
+category = "shells"
+source = "https://www.zsh.org/"
+license = "MIT"
+executable = "zsh"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "zsh"]
+install_notes = """
+pacman: sudo pacman -S zsh
+apt: sudo apt install zsh
+brew: brew install zsh
+Resmî: https://www.zsh.org/
+"""

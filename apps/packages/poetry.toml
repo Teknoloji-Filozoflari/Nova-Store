@@ -1,0 +1,18 @@
+id = "poetry"
+name = "Poetry"
+description = "Python projelerinde bağımlılık ve paketleme yönetimi."
+category = "packages"
+source = "https://python-poetry.org/"
+license = "MIT"
+executable = "poetry"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "python-poetry"]
+install_notes = """
+pacman: sudo pacman -S python-poetry
+apt: sudo apt install python3-poetry
+pipx: pipx install poetry
+Resmî: https://python-poetry.org/
+"""

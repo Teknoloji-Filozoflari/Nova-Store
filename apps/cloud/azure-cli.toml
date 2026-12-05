@@ -1,0 +1,16 @@
+id = "azure-cli"
+name = "Azure CLI"
+description = "Microsoft Azure kaynaklarını terminalden yönetir."
+category = "cloud"
+source = "https://learn.microsoft.com/cli/azure/"
+license = "MIT"
+executable = "az"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "azure-cli"]
+install_notes = """
+pacman: sudo pacman -S azure-cli
+Resmî: https://learn.microsoft.com/cli/azure/
+"""

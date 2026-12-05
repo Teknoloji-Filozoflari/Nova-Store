@@ -1,0 +1,15 @@
+id = "home-manager"
+name = "Home Manager"
+description = "Kullanıcı ortamını Nix ile tanımlayıp yönetir."
+category = "packages"
+source = "https://github.com/nix-community/home-manager"
+license = "MIT"
+executable = "home-manager"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Kılavuz: https://nix-community.github.io/home-manager/
+Resmî: https://github.com/nix-community/home-manager
+"""

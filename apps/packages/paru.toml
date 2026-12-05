@@ -1,0 +1,15 @@
+id = "paru"
+name = "paru"
+description = "AUR yardımcısı; AUR ve resmî paketleri birlikte kurar (Arch)."
+category = "packages"
+source = "https://github.com/Morganamilo/paru"
+license = "GPL-3.0-only"
+executable = "paru"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+AUR: git clone https://aur.archlinux.org/paru.git && cd paru && makepkg -si
+Resmî: https://github.com/Morganamilo/paru
+"""

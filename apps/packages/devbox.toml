@@ -1,0 +1,14 @@
+id = "devbox"
+name = "Devbox"
+description = "Nix tabanlı, proje başına yalıtılmış geliştirme ortamı."
+category = "packages"
+source = "https://www.jetify.com/devbox"
+license = "Apache-2.0"
+executable = "devbox"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Resmî: https://www.jetify.com/docs/devbox/installing_devbox/
+"""

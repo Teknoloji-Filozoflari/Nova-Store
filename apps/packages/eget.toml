@@ -1,0 +1,16 @@
+id = "eget"
+name = "eget"
+description = "GitHub sürümlerinden hazır ikili dosyaları kolayca indirir."
+category = "packages"
+source = "https://github.com/zyedidia/eget"
+license = "MIT"
+executable = "eget"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "eget"]
+install_notes = """
+brew: brew install eget
+Resmî: https://github.com/zyedidia/eget
+"""

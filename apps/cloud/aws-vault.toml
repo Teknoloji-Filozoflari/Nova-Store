@@ -1,0 +1,16 @@
+id = "aws-vault"
+name = "aws-vault"
+description = "AWS kimlik bilgilerini işletim sistemi anahtarlığında saklar."
+category = "cloud"
+source = "https://github.com/99designs/aws-vault"
+license = "MIT"
+executable = "aws-vault"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "aws-vault"]
+install_notes = """
+brew: brew install aws-vault
+Resmî: https://github.com/99designs/aws-vault
+"""

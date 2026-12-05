@@ -1,0 +1,19 @@
+id = "netlify-cli"
+name = "Netlify CLI"
+description = "Netlify sitelerini terminalden oluşturur ve yayınlar."
+category = "cloud"
+source = "https://docs.netlify.com/cli/get-started/"
+license = "MIT"
+executable = "netlify"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "netlify-cli"]
+install_notes = """
+npm: npm install -g netlify-cli
+Resmî: https://docs.netlify.com/cli/get-started/
+"""

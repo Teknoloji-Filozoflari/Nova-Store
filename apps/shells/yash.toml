@@ -1,0 +1,17 @@
+id = "yash"
+name = "yash"
+description = "POSIX'e sıkı uyan, satır düzenlemeli kabuk."
+category = "shells"
+source = "https://magicant.github.io/yash/"
+license = "GPL-2.0-only"
+executable = "yash"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "yash"]
+install_notes = """
+apt: sudo apt install yash
+brew: brew install yash
+Resmî: https://magicant.github.io/yash/
+"""

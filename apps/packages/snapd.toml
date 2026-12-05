@@ -1,0 +1,16 @@
+id = "snapd"
+name = "snap"
+description = "Canonical'ın Snap paketlerini kuran sistem servisi."
+category = "packages"
+source = "https://snapcraft.io/"
+license = "GPL-3.0-only"
+executable = "snap"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "snapd"]
+install_notes = """
+apt: sudo apt install snapd
+Resmî: https://snapcraft.io/
+"""

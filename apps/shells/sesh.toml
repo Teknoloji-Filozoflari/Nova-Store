@@ -1,0 +1,16 @@
+id = "sesh"
+name = "sesh"
+description = "tmux oturumları arasında akıllıca geçiş yapar."
+category = "shells"
+source = "https://github.com/joshmedeski/sesh"
+license = "MIT"
+executable = "sesh"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sesh"]
+install_notes = """
+brew: brew install sesh
+Resmî: https://github.com/joshmedeski/sesh
+"""

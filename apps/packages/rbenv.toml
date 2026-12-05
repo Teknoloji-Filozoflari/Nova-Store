@@ -1,0 +1,17 @@
+id = "rbenv"
+name = "rbenv"
+description = "Ruby sürümlerini proje başına yönetir."
+category = "packages"
+source = "https://github.com/rbenv/rbenv"
+license = "MIT"
+executable = "rbenv"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "rbenv"]
+install_notes = """
+apt: sudo apt install rbenv
+brew: brew install rbenv
+Resmî: https://github.com/rbenv/rbenv
+"""

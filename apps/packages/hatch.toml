@@ -1,0 +1,17 @@
+id = "hatch"
+name = "Hatch"
+description = "Python projeleri için ortam ve yayın yöneticisi."
+category = "packages"
+source = "https://hatch.pypa.io/"
+license = "MIT"
+executable = "hatch"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "hatch"]
+install_notes = """
+brew: brew install hatch
+pipx: pipx install hatch
+Resmî: https://hatch.pypa.io/
+"""

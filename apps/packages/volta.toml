@@ -1,0 +1,16 @@
+id = "volta"
+name = "Volta"
+description = "Proje başına Node.js ve araç sürümlerini sabitler."
+category = "packages"
+source = "https://volta.sh/"
+license = "BSD-2-Clause"
+executable = "volta"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "volta"]
+install_notes = """
+brew: brew install volta
+Resmî: https://docs.volta.sh/guide/getting-started
+"""

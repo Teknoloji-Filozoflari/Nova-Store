@@ -1,0 +1,18 @@
+id = "ansible"
+name = "Ansible"
+description = "SSH üzerinden çok sayıda sunucuyu otomatik yapılandırır."
+category = "cloud"
+source = "https://www.ansible.com/"
+license = "GPL-3.0-or-later"
+executable = "ansible"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "ansible"]
+install_notes = """
+pacman: sudo pacman -S ansible
+apt: sudo apt install ansible
+brew: brew install ansible
+Resmî: https://www.ansible.com/
+"""

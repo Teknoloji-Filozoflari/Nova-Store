@@ -1,0 +1,16 @@
+id = "packer"
+name = "Packer"
+description = "Aynı yapılandırmadan sanal makine ve bulut imajları üretir."
+category = "cloud"
+source = "https://www.packer.io/"
+license = "BUSL-1.1"
+executable = "packer"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "packer"]
+install_notes = """
+pacman: sudo pacman -S packer
+Resmî: https://www.packer.io/
+"""

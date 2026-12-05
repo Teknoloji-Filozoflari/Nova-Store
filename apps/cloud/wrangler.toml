@@ -1,0 +1,19 @@
+id = "wrangler"
+name = "Wrangler"
+description = "Cloudflare Workers projelerini geliştirme ve yayınlama aracı."
+category = "cloud"
+source = "https://developers.cloudflare.com/workers/wrangler/"
+license = "MIT OR Apache-2.0"
+executable = "wrangler"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "wrangler"]
+install_notes = """
+npm: npm install -g wrangler
+Resmî: https://developers.cloudflare.com/workers/wrangler/
+"""

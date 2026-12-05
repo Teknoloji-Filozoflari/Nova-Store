@@ -1,0 +1,16 @@
+id = "carapace"
+name = "carapace"
+description = "Yüzlerce komut için kabuklar arası otomatik tamamlama."
+category = "shells"
+source = "https://carapace.sh/"
+license = "MIT"
+executable = "carapace"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "carapace"]
+install_notes = """
+brew: brew install carapace
+Resmî: https://carapace.sh/
+"""

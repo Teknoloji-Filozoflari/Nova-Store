@@ -1,0 +1,18 @@
+id = "nodejs"
+name = "Node.js"
+description = "JavaScript çalışma ortamı (node ve npm)."
+category = "packages"
+source = "https://nodejs.org/"
+license = "MIT"
+executable = "node"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "nodejs", "npm"]
+install_notes = """
+pacman: sudo pacman -S nodejs npm
+apt: sudo apt install nodejs npm
+brew: brew install node
+Resmî: https://nodejs.org/
+"""

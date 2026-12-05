@@ -1,0 +1,16 @@
+id = "velero"
+name = "Velero"
+description = "Kubernetes kümelerini yedekler ve geri yükler."
+category = "cloud"
+source = "https://velero.io/"
+license = "Apache-2.0"
+executable = "velero"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "velero"]
+install_notes = """
+brew: brew install velero
+Resmî: https://velero.io/
+"""

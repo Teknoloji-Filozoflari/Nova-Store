@@ -1,0 +1,17 @@
+id = "pyenv"
+name = "pyenv"
+description = "Birden çok Python sürümünü yan yana kurar."
+category = "packages"
+source = "https://github.com/pyenv/pyenv"
+license = "MIT"
+executable = "pyenv"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "pyenv"]
+install_notes = """
+pacman: sudo pacman -S pyenv
+brew: brew install pyenv
+Resmî: https://github.com/pyenv/pyenv
+"""

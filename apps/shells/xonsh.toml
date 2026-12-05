@@ -1,0 +1,18 @@
+id = "xonsh"
+name = "xonsh"
+description = "Python ile kabuk komutlarını birleştiren kabuk."
+category = "shells"
+source = "https://xon.sh/"
+license = "BSD-2-Clause"
+executable = "xonsh"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "xonsh"]
+install_notes = """
+pacman: sudo pacman -S xonsh
+apt: sudo apt install xonsh
+pipx: pipx install xonsh
+Resmî: https://xon.sh/
+"""

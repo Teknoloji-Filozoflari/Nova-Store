@@ -1,0 +1,17 @@
+id = "localstack"
+name = "LocalStack"
+description = "AWS servislerini yerelde taklit ederek test etmeyi sağlar."
+category = "cloud"
+source = "https://localstack.cloud/"
+license = "Apache-2.0"
+executable = "localstack"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "localstack"]
+install_notes = """
+brew: brew install localstack
+pipx: pipx install localstack
+Resmî: https://localstack.cloud/
+"""

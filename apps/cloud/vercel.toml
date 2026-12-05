@@ -1,0 +1,19 @@
+id = "vercel"
+name = "Vercel CLI"
+description = "Web projelerini Vercel'e terminalden yayınlar."
+category = "cloud"
+source = "https://vercel.com/docs/cli"
+license = "Apache-2.0"
+executable = "vercel"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "vercel"]
+install_notes = """
+npm: npm install -g vercel
+Resmî: https://vercel.com/docs/cli
+"""

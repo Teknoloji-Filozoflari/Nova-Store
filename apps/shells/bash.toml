@@ -1,0 +1,18 @@
+id = "bash"
+name = "Bash"
+description = "Çoğu Linux dağıtımında varsayılan kabuk."
+category = "shells"
+source = "https://www.gnu.org/software/bash/"
+license = "GPL-3.0-or-later"
+executable = "bash"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "bash"]
+install_notes = """
+pacman: sudo pacman -S bash
+apt: sudo apt install bash
+brew: brew install bash
+Resmî: https://www.gnu.org/software/bash/
+"""

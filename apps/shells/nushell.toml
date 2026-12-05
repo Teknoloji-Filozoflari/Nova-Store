@@ -1,0 +1,18 @@
+id = "nushell"
+name = "Nushell"
+description = "Çıktıları tablo olarak işleyen modern kabuk."
+category = "shells"
+source = "https://www.nushell.sh/"
+license = "MIT"
+executable = "nu"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "nushell"]
+install_notes = """
+pacman: sudo pacman -S nushell
+brew: brew install nushell
+cargo: cargo install nu
+Resmî: https://www.nushell.sh/
+"""

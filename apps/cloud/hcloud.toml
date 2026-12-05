@@ -1,0 +1,16 @@
+id = "hcloud"
+name = "hcloud"
+description = "Hetzner Cloud sunucularını terminalden yönetir."
+category = "cloud"
+source = "https://github.com/hetznercloud/cli"
+license = "MIT"
+executable = "hcloud"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "hcloud"]
+install_notes = """
+brew: brew install hcloud
+Resmî: https://github.com/hetznercloud/cli
+"""

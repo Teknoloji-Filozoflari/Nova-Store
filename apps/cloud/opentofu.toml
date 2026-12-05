@@ -1,0 +1,17 @@
+id = "opentofu"
+name = "OpenTofu"
+description = "Terraform'un açık kaynak devamı; altyapıyı kodla yönetir."
+category = "cloud"
+source = "https://opentofu.org/"
+license = "MPL-2.0"
+executable = "tofu"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "opentofu"]
+install_notes = """
+pacman: sudo pacman -S opentofu
+brew: brew install opentofu
+Resmî: https://opentofu.org/
+"""

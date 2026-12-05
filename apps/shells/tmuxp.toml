@@ -1,0 +1,18 @@
+id = "tmuxp"
+name = "tmuxp"
+description = "tmux oturumlarını YAML/JSON dosyalarından kurar."
+category = "shells"
+source = "https://tmuxp.git-pull.com/"
+license = "MIT"
+executable = "tmuxp"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "tmuxp"]
+install_notes = """
+pacman: sudo pacman -S tmuxp
+apt: sudo apt install tmuxp
+pipx: pipx install tmuxp
+Resmî: https://tmuxp.git-pull.com/
+"""
