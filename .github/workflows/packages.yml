@@ -1,0 +1,112 @@
+name: Package names
+
+# Checks every apt / pacman / dnf / brew / nix package name in the catalog
+# against the real package lists. Runs on PRs that touch apps/, weekly, and
+# on demand. Each job also uploads the full list of available names so
+# maintainers can look names up offline.
+
+on:
+  pull_request:
+    paths:
+      - "apps/**"
+      - "scripts/check_packages.py"
+      - ".github/workflows/packages.yml"
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pacman:
+    name: Arch (pacman)
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List Arch packages
+        run: |
+          pacman -Sy --noconfirm python >/dev/null
+          pacman -Slq core extra multilib | sort -u > pacman.txt
+          wc -l pacman.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pacman-names
+          path: pacman.txt
+      - name: Check catalog
+        run: python3 scripts/check_packages.py --manager pacman --available pacman.txt
+
+  apt:
+    name: Ubuntu (apt)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: List Ubuntu packages
+        run: |
+          sudo add-apt-repository -y universe >/dev/null
+          sudo add-apt-repository -y multiverse >/dev/null
+          sudo apt-get update -qq
+          apt-cache pkgnames | sort -u > apt.txt
+          wc -l apt.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apt-names
+          path: apt.txt
+      - name: Check catalog
+        run: python3 scripts/check_packages.py --manager apt --available apt.txt
+
+  dnf:
+    name: Fedora (dnf)
+    runs-on: ubuntu-latest
+    container: fedora:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List Fedora packages
+        run: |
+          dnf -q -y install python3 >/dev/null
+          dnf -q repoquery --available --qf '%{name}\n' | sort -u > dnf.txt
+          wc -l dnf.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dnf-names
+          path: dnf.txt
+      - name: Check catalog
+        run: python3 scripts/check_packages.py --manager dnf --available dnf.txt
+
+  brew:
+    name: Homebrew (brew)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List homebrew-core formulae
+        run: |
+          curl -fsSL https://formulae.brew.sh/api/formula.json \
+            | python3 -c 'import json,sys; [print(n) for f in json.load(sys.stdin) for n in [f["name"], *f.get("aliases", []), *f.get("oldnames", [])]]' \
+            | sort -u > brew.txt
+          wc -l brew.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brew-names
+          path: brew.txt
+      - name: Check catalog
+        run: python3 scripts/check_packages.py --manager brew --available brew.txt
+
+  nix:
+    name: Nix (nixpkgs)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List nixpkgs attributes
+        run: |
+          curl -fsSL https://channels.nixos.org/nixos-unstable/packages.json.br \
+            | brotli -d \
+            | python3 -c 'import json,sys; [print(a) for a in json.load(sys.stdin)["packages"]]' \
+            | sort -u > nix.txt
+          wc -l nix.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nix-names
+          path: nix.txt
+      - name: Check catalog
+        run: python3 scripts/check_packages.py --manager nix --available nix.txt
