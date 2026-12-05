@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "xh"]
 install_notes = """
 cargo: cargo install xh
 brew: brew install xh
+nix: nix profile install nixpkgs#xh
 Resmî: https://github.com/ducaale/xh#installation
 """

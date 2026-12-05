@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "sqlmap"]
 install_notes = """
 pacman: sudo pacman -S sqlmap
 apt: sudo apt install sqlmap
+nix: nix profile install nixpkgs#sqlmap
 Resmî: https://sqlmap.org/
 """

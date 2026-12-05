@@ -5,13 +5,13 @@ category = "files"
 source = "https://github.com/hackerb9/lsix"
 license = "GPL-3.0-only"
 executable = "lsix"
-install_method = "apt"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "apt", "install", "-y", "lsix"]
+install_command = ["brew", "install", "lsix"]
 install_notes = """
-apt: sudo apt install lsix
 brew: brew install lsix
+nix: nix profile install nixpkgs#lsix
 Resmî: https://github.com/hackerb9/lsix
 """

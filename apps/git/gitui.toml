@@ -14,5 +14,6 @@ install_notes = """
 cargo: cargo install gitui
 brew: brew install gitui
 pacman: sudo pacman -S gitui
+nix: nix profile install nixpkgs#gitui
 Resmî: https://github.com/extrawurst/gitui#installation
 """

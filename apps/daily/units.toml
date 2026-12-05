@@ -5,14 +5,14 @@ category = "daily"
 source = "https://www.gnu.org/software/units/"
 license = "GPL-3.0-or-later"
 executable = "units"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "units"]
+install_command = ["sudo", "apt", "install", "-y", "units"]
 install_notes = """
-pacman: sudo pacman -S units
 apt: sudo apt install units
 brew: brew install gnu-units
+nix: nix profile install nixpkgs#units
 Resmî: https://www.gnu.org/software/units/
 """

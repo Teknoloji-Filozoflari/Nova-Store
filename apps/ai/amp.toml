@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["npm", "install", "-g", "@sourcegraph/amp"]
 install_notes = """
 npm: npm install -g @sourcegraph/amp
+nix: nix profile install nixpkgs#amp-cli
 Resmî: https://ampcode.com/
 """

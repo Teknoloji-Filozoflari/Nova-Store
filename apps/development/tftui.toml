@@ -17,6 +17,7 @@ install_notes = """
 pipx: pipx install tftui
 uv: uv tool install tftui
 brew: brew install idoavrah/homebrew/tftui
+nix: nix profile install nixpkgs#tftui
 Resmî: https://github.com/idoavrah/terraform-tui
 """
 

@@ -15,5 +15,6 @@ cargo: cargo install zoxide --locked
 brew: brew install zoxide
 apt: sudo apt install zoxide
 pacman: sudo pacman -S zoxide
+nix: nix profile install nixpkgs#zoxide
 Resmî: https://github.com/ajeetdsouza/zoxide#installation
 """

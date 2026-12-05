@@ -13,8 +13,8 @@ install_command = ["sudo", "apt", "install", "-y", "tldr"]
 install_notes = """
 npm: npm install -g tldr
 pipx: pipx install tldr
-brew: brew install tldr
 apt: sudo apt install tldr
 pacman: sudo pacman -S tldr
+nix: nix profile install nixpkgs#tldr
 Resmî: https://github.com/tldr-pages/tldr#install
 """

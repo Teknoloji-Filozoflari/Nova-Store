@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "scc"]
 install_notes = """
 brew: brew install scc
+nix: nix profile install nixpkgs#scc
 go: go install github.com/boyter/scc/v4@latest
 Resmî: https://github.com/boyter/scc
 """

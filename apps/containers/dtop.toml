@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "dtop"]
 install_notes = """
 brew: brew install dtop
+nix: nix profile install nixpkgs#dtop
 Resmî: https://github.com/amir20/dtop
 """
 

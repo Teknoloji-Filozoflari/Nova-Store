@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S httrack
 apt: sudo apt install httrack
 brew: brew install httrack
+nix: nix profile install nixpkgs#httrack
 Resmî: https://www.httrack.com/
 """

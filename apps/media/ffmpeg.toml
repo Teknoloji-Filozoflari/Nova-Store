@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install ffmpeg
 brew: brew install ffmpeg
 pacman: sudo pacman -S ffmpeg
+nix: nix profile install nixpkgs#ffmpeg
 Resmî: https://ffmpeg.org/download.html
 """

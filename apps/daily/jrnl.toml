@@ -15,6 +15,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["pipx", "install", "jrnl"]
 install_notes = """
 pipx: pipx install jrnl
-pacman: AUR jrnl
+pacman: sudo pacman -S jrnl
+nix: nix profile install nixpkgs#jrnl
 Resmî: https://jrnl.sh/
 """

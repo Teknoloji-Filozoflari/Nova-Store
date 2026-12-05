@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S bind
 apt: sudo apt install dnsutils
 brew: brew install bind
+nix: nix profile install nixpkgs#dig
 """

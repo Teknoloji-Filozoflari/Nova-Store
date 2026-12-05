@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "pandoc"]
 install_notes = """
 apt: sudo apt install pandoc
 brew: brew install pandoc
-pacman: sudo pacman -S pandoc
+pacman: sudo pacman -S pandoc-cli
+nix: nix profile install nixpkgs#pandoc
 Resmî: https://pandoc.org/installing.html
 """

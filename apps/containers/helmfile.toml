@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "helmfile"]
 install_notes = """
 pacman: sudo pacman -S helmfile
 brew: brew install helmfile
+nix: nix profile install nixpkgs#helmfile
 Resmî: https://github.com/helmfile/helmfile
 """

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nvme-cli"]
 install_notes = """
 pacman: sudo pacman -S nvme-cli
 apt: sudo apt install nvme-cli
+nix: nix profile install nixpkgs#nvme-cli
 Resmî: https://github.com/linux-nvme/nvme-cli
 """

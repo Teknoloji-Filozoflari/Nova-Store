@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S binwalk
 apt: sudo apt install binwalk
 brew: brew install binwalk
+nix: nix profile install nixpkgs#binwalk
 Resmî: https://github.com/ReFirmLabs/binwalk
 """

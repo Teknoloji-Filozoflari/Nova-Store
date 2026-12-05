@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "gtrash"]
 install_notes = """
 brew: brew install gtrash
+nix: nix profile install nixpkgs#gtrash
 Resmî: https://github.com/umlx5h/gtrash
 """
 

@@ -13,5 +13,6 @@ install_command = ["brew", "install", "hatch"]
 install_notes = """
 brew: brew install hatch
 pipx: pipx install hatch
+nix: nix profile install nixpkgs#hatch
 Resmî: https://hatch.pypa.io/
 """

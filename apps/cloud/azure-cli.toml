@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "azure-cli"]
 install_notes = """
 pacman: sudo pacman -S azure-cli
+nix: nix profile install nixpkgs#azure-cli
 Resmî: https://learn.microsoft.com/cli/azure/
 """

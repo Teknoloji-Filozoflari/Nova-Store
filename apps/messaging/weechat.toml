@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install weechat
 brew: brew install weechat
 pacman: sudo pacman -S weechat
+nix: nix profile install nixpkgs#weechat
 Resmî: https://weechat.org/download/
 """

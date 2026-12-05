@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install vim
 brew: brew install vim
 pacman: sudo pacman -S vim
+nix: nix profile install nixpkgs#vim
 Resmî: https://www.vim.org/download.php
 """

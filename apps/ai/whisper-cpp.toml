@@ -10,6 +10,7 @@ supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
 install_notes = """
+nix: nix profile install nixpkgs#whisper-cpp
 Kaynaktan derleme: https://github.com/ggml-org/whisper.cpp#quick-start
 Resmî: https://github.com/ggml-org/whisper.cpp
 """

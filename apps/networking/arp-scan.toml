@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S arp-scan
 apt: sudo apt install arp-scan
 brew: brew install arp-scan
+nix: nix profile install nixpkgs#arp-scan
 Resmî: https://github.com/royhills/arp-scan
 """

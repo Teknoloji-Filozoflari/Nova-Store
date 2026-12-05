@@ -5,12 +5,12 @@ category = "panels"
 source = "https://github.com/facebookincubator/below"
 license = "Apache-2.0"
 executable = "below"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "below"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S below
+AUR: paru -S below
+nix: nix profile install nixpkgs#below
 Resmî: https://github.com/facebookincubator/below
 """

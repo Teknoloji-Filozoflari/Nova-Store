@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "rdfind"]
 install_notes = """
 pacman: sudo pacman -S rdfind
 apt: sudo apt install rdfind
+nix: nix profile install nixpkgs#rdfind
 Resmî: https://github.com/pauldreik/rdfind
 """

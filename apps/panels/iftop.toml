@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "iftop"]
 install_notes = """
 pacman: sudo pacman -S iftop
 apt: sudo apt install iftop
+nix: nix profile install nixpkgs#iftop
 Resmî: https://www.ex-parrot.com/pdw/iftop/
 """

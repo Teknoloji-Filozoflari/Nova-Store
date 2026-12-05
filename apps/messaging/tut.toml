@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "tut"]
 install_notes = """
+nix: nix profile install nixpkgs#tut
 go: go install github.com/RasmusLindroth/tut@latest
 brew: brew install tut
 Resmî: https://github.com/RasmusLindroth/tut#installing

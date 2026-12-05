@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S pv
 apt: sudo apt install pv
 brew: brew install pv
+nix: nix profile install nixpkgs#pv
 """

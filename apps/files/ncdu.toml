@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install ncdu
 brew: brew install ncdu
 pacman: sudo pacman -S ncdu
+nix: nix profile install nixpkgs#ncdu
 Resmî: https://dev.yorhel.nl/ncdu/
 """

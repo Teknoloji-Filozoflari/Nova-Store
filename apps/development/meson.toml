@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S meson
 apt: sudo apt install meson
 brew: brew install meson
+nix: nix profile install nixpkgs#meson
 """

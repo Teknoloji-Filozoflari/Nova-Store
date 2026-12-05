@@ -15,5 +15,6 @@ pacman: sudo pacman -S ssh-audit
 apt: sudo apt install ssh-audit
 brew: brew install ssh-audit
 pipx: pipx install ssh-audit
+nix: nix profile install nixpkgs#ssh-audit
 Resmî: https://github.com/jtesta/ssh-audit
 """

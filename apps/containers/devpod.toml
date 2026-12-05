@@ -10,6 +10,7 @@ supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
 install_notes = """
+nix: nix profile install nixpkgs#devpod
 Hazır ikili: https://github.com/loft-sh/devpod/releases
 Resmî: https://devpod.sh/
 """

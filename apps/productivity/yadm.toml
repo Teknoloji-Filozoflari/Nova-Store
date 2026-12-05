@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "yadm"]
 install_notes = """
 pacman: sudo pacman -S yadm
 brew: brew install yadm
+nix: nix profile install nixpkgs#yadm
 Resmî: https://github.com/yadm-dev/yadm
 """
 

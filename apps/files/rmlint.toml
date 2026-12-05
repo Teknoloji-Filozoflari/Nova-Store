@@ -5,13 +5,14 @@ category = "files"
 source = "https://github.com/sahib/rmlint"
 license = "GPL-3.0"
 executable = "rmlint"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "rmlint"]
+install_command = ["sudo", "apt", "install", "-y", "rmlint"]
 install_notes = """
-pacman: sudo pacman -S rmlint
+AUR: paru -S rmlint
 apt: sudo apt install rmlint
+nix: nix profile install nixpkgs#rmlint
 Resmî: https://rmlint.readthedocs.io/
 """

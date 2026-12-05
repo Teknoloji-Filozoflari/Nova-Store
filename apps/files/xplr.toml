@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "xplr"]
 install_notes = """
 pacman: sudo pacman -S xplr
 cargo: cargo install xplr
+nix: nix profile install nixpkgs#xplr
 Resmî: https://xplr.dev/
 """

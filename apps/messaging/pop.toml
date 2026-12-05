@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "pop"]
 install_notes = """
 brew: brew install pop
+nix: nix profile install nixpkgs#pop
 Resmî: https://github.com/charmbracelet/pop
 """
 

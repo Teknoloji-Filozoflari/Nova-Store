@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "systemctl-tui"]
 install_notes = """
 pacman: sudo pacman -S systemctl-tui
 cargo: cargo install systemctl-tui
+nix: nix profile install nixpkgs#systemctl-tui
 GitHub yayınları x64 ve ARM64 ikilileri sunar.
 Yalnızca systemd üzerinde çalışır; WSL kullanıcıları systemd etkin olmalıdır.
 Servis/zamanlayıcı başlatma, durdurma ve enable/disable işlemleri için sudo yetkisi gerekir.

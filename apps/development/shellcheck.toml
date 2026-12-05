@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install shellcheck
 brew: brew install shellcheck
 pacman: sudo pacman -S shellcheck
+nix: nix profile install nixpkgs#shellcheck
 Resmî: https://github.com/koalaman/shellcheck#installing
 """

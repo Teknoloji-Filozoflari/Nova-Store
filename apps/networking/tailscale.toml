@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "tailscale"]
 install_notes = """
 pacman: sudo pacman -S tailscale
+nix: nix profile install nixpkgs#tailscale
 Servis: tailscaled systemd servisi (tailscaled.service) arka planda çalışır; systemctl status tailscaled ile izlenir.
 Yönetici izni: tailscale up, tailscale set ve tailscale down komutları sudo gerektirir.
 İlk bağlantı: sudo tailscale up komutu kimlik doğrulama URL'sini yazdırır; tarayıcıda açıp tailnet'e giriş yapın ve cihazın admin konsolundaki Machines sayfasında göründüğünü doğrulayın.

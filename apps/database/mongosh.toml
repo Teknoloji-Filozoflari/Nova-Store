@@ -5,13 +5,17 @@ category = "database"
 source = "https://www.mongodb.com/docs/mongodb-shell/"
 license = "Apache-2.0"
 executable = "mongosh"
-install_method = "pacman"
+install_method = "npm"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "mongosh"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "mongosh"]
 install_notes = """
-pacman: sudo pacman -S mongosh / AUR
+AUR: paru -S mongosh
 npm: npm install -g mongosh
+nix: nix profile install nixpkgs#mongosh
 Resmî: https://www.mongodb.com/docs/mongodb-shell/
 """

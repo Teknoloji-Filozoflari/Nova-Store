@@ -16,5 +16,6 @@ install_command = ["npm", "install", "-g", "fx"]
 install_notes = """
 npm: npm install -g fx
 brew: brew install fx
+nix: nix profile install nixpkgs#fx
 Resmî: https://fx.wtf/
 """

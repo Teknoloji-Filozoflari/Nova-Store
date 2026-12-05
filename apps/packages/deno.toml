@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "deno"]
 install_notes = """
 pacman: sudo pacman -S deno
 brew: brew install deno
+nix: nix profile install nixpkgs#deno
 Resmî: https://deno.com/
 """

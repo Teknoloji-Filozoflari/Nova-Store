@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install jq
 brew: brew install jq
 pacman: sudo pacman -S jq
+nix: nix profile install nixpkgs#jq
 Resmî: https://jqlang.github.io/jq/download/
 """

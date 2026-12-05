@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S oha
 cargo: cargo install oha
 brew: brew install oha
+nix: nix profile install nixpkgs#oha
 Resmî: https://github.com/hatoo/oha
 """

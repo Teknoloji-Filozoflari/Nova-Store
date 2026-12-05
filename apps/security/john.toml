@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "john"]
 install_notes = """
 pacman: sudo pacman -S john
 apt: sudo apt install john
+nix: nix profile install nixpkgs#john
 Resmî: https://www.openwall.com/john/
 """

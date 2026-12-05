@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "rbw"]
 install_notes = """
 pacman: sudo pacman -S rbw
 brew: brew install rbw
+nix: nix profile install nixpkgs#rbw
 Resmî: https://github.com/doy/rbw
 """
 

@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "tmuxinator"]
 install_notes = """
 apt: sudo apt install tmuxinator
 brew: brew install tmuxinator
+nix: nix profile install nixpkgs#tmuxinator
 Resmî: https://github.com/tmuxinator/tmuxinator
 """

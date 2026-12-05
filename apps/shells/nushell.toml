@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S nushell
 brew: brew install nushell
 cargo: cargo install nu
+nix: nix profile install nixpkgs#nushell
 Resmî: https://www.nushell.sh/
 """

@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "lolcat"]
 install_notes = """
 pacman: sudo pacman -S lolcat
+nix: nix profile install nixpkgs#lolcat
 gem: gem install lolcat
 apt: sudo apt install lolcat
 """

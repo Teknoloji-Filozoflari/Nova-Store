@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "minikube"]
 install_notes = """
 pacman: sudo pacman -S minikube
 brew: brew install minikube
+nix: nix profile install nixpkgs#minikube
 Resmî: https://minikube.sigs.k8s.io/
 """

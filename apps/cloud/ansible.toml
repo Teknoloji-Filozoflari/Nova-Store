@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S ansible
 apt: sudo apt install ansible
 brew: brew install ansible
+nix: nix profile install nixpkgs#ansible
 Resmî: https://www.ansible.com/
 """

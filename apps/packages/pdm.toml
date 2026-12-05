@@ -13,5 +13,6 @@ install_command = ["brew", "install", "pdm"]
 install_notes = """
 brew: brew install pdm
 pipx: pipx install pdm
+nix: nix profile install nixpkgs#pdm
 Resmî: https://pdm-project.org/
 """

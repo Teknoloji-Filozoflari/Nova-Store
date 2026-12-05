@@ -5,13 +5,12 @@ category = "git"
 source = "https://github.com/charmbracelet/soft-serve"
 license = "MIT"
 executable = "soft"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "soft-serve"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S soft-serve
+nix: nix profile install nixpkgs#soft-serve
 Çalıştırılabilir: soft
 Resmî: https://github.com/charmbracelet/soft-serve
 """

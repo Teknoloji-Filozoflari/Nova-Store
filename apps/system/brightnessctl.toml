@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "brightnessctl"]
 install_notes = """
 pacman: sudo pacman -S brightnessctl
 apt: sudo apt install brightnessctl
+nix: nix profile install nixpkgs#brightnessctl
 """

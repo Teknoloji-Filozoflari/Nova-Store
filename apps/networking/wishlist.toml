@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "wishlist"]
 install_notes = """
 pacman: sudo pacman -S wishlist
 brew: brew install wishlist
+nix: nix profile install nixpkgs#wishlist
 Resmî: https://github.com/charmbracelet/wishlist
 """
 

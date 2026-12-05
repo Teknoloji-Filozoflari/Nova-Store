@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "--locked", "yazi-fm", "yazi-cli"]
 install_notes = """
 cargo: cargo install --locked yazi-fm yazi-cli
 brew: brew install yazi
+nix: nix profile install nixpkgs#yazi
 Resmî: https://yazi-rs.github.io/docs/installation
 """

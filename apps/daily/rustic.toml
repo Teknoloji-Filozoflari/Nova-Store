@@ -13,5 +13,6 @@ install_command = ["brew", "install", "rustic"]
 install_notes = """
 brew: brew install rustic
 cargo: cargo install rustic-rs
+nix: nix profile install nixpkgs#rustic
 Resmî: https://rustic.cli.rs/
 """

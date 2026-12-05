@@ -15,5 +15,6 @@ pacman: sudo pacman -S codespell
 apt: sudo apt install codespell
 brew: brew install codespell
 pipx: pipx install codespell
+nix: nix profile install nixpkgs#codespell
 Resmî: https://github.com/codespell-project/codespell
 """

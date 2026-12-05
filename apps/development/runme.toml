@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "runme"]
 install_notes = """
 brew: brew install runme
+nix: nix profile install nixpkgs#runme
 Resmî: https://runme.dev/
 """
 

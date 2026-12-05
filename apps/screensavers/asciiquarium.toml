@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "asciiquarium"]
 install_notes = """
 brew: brew install asciiquarium
 pacman: sudo pacman -S asciiquarium
+nix: nix profile install nixpkgs#asciiquarium
 Resmî: https://robobunny.com/projects/asciiquarium/html/
 """

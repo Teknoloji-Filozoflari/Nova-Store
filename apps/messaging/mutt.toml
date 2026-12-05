@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "mutt"]
 install_notes = """
 pacman: sudo pacman -S mutt
+nix: nix profile install nixpkgs#mutt
 Resmî: https://www.mutt.org/
 """

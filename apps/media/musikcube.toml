@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "musikcube"]
 install_notes = """
 brew: brew install musikcube
+nix: nix profile install nixpkgs#musikcube
 Resmî: https://musikcube.com/
 """

@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["pipx", "install", "spotdl"]
 install_notes = """
 pipx: pipx install spotdl
+nix: nix profile install nixpkgs#spotdl
 Resmî: https://github.com/spotDL/spotify-downloader
 """

@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "lfk"]
 install_notes = """
 brew: brew install lfk
+nix: nix profile install nixpkgs#lfk
 Resmî: https://github.com/janosmiko/lfk
 """
 

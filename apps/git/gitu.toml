@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "gitu"]
 install_notes = """
 pacman: sudo pacman -S gitu
+nix: nix profile install nixpkgs#gitu
 Resmî: https://github.com/altsem/gitu
 """

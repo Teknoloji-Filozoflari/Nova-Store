@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S zsh
 apt: sudo apt install zsh
 brew: brew install zsh
+nix: nix profile install nixpkgs#zsh
 Resmî: https://www.zsh.org/
 """

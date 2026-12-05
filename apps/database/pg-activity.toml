@@ -16,6 +16,7 @@ install_command = ["pipx", "install", "pg_activity[psycopg]"]
 install_notes = """
 pipx: pipx install "pg_activity[psycopg]"
 apt: sudo apt install pg-activity
+nix: nix profile install nixpkgs#pg_activity
 psycopg extra'sı PostgreSQL sürücüsünü birlikte kurar; ek olarak PostgreSQL sunucusu çalışıyor olmalıdır.
 Sistem bilgisi için postgres kullanıcısıyla çalıştırın: sudo -u postgres pg_activity -U postgres
 Resmî: https://github.com/dalibo/pg_activity

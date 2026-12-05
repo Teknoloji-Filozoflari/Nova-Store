@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S borg
 apt: sudo apt install borgbackup
 brew: brew install borgbackup
+nix: nix profile install nixpkgs#borgbackup
 Resmî: https://borgbackup.readthedocs.io/
 """

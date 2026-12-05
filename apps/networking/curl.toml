@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install curl
 brew: brew install curl
 pacman: sudo pacman -S curl
+nix: nix profile install nixpkgs#curl
 Resmî: https://curl.se/docs/install.html
 """

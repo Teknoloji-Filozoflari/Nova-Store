@@ -16,5 +16,6 @@ install_command = ["npm", "install", "-g", "@fresh-editor/fresh-editor"]
 install_notes = """
 cargo: cargo install fresh-editor
 npm: npm install -g @fresh-editor/fresh-editor
+nix: nix profile install nixpkgs#fresh-editor
 Resmî: https://github.com/sinelaw/fresh
 """

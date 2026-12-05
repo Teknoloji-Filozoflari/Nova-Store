@@ -5,13 +5,12 @@ category = "panels"
 source = "https://github.com/cointop-sh/cointop"
 license = "Apache-2.0"
 executable = "cointop"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "cointop"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S cointop
-brew: brew install cointop
+AUR: paru -S cointop
+nix: nix profile install nixpkgs#cointop
 Resmî: https://github.com/cointop-sh/cointop
 """

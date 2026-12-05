@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install cmus
 brew: brew install cmus
 pacman: sudo pacman -S cmus
+nix: nix profile install nixpkgs#cmus
 Resmî: https://github.com/cmus/cmus
 """

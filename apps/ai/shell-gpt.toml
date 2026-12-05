@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "shell-gpt"]
 install_notes = """
 pipx: pipx install shell-gpt
 uv: uv tool install shell-gpt
+nix: nix profile install nixpkgs#shell-gpt
 Resmî: https://github.com/TheR1D/shell_gpt
 """

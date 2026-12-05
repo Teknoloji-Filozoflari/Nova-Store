@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S restic
 apt: sudo apt install restic
 brew: brew install restic
+nix: nix profile install nixpkgs#restic
 Resmî: https://restic.readthedocs.io/en/stable/020_installation.html
 """

@@ -15,6 +15,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "adguardian"]
 install_notes = """
 cargo: cargo install adguardian
+nix: nix profile install nixpkgs#adguardian
 Resmî: https://github.com/lissy93/AdGuardian-Term
 """
 

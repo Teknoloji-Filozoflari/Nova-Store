@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S lldb
 apt: sudo apt install lldb
 brew: brew install llvm
+nix: nix profile install nixpkgs#lldb
 """

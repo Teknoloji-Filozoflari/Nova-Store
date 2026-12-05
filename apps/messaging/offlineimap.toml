@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "offlineimap"]
 install_notes = """
 pacman: sudo pacman -S offlineimap
+nix: nix profile install nixpkgs#offlineimap
 Resmî: https://github.com/OfflineIMAP/offlineimap3
 """

@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S spotify-player
 brew: brew install spotify_player
 cargo: cargo install spotify_player
+nix: nix profile install nixpkgs#spotify-player
 Resmî: https://github.com/aome510/spotify-player
 """

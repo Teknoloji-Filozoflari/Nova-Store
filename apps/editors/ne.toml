@@ -5,13 +5,13 @@ category = "editors"
 source = "https://ne.di.unimi.it/"
 license = "GPL-3.0"
 executable = "ne"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "ne"]
+install_command = ["sudo", "apt", "install", "-y", "ne"]
 install_notes = """
-pacman: sudo pacman -S ne
 apt: sudo apt install ne
+nix: nix profile install nixpkgs#ne
 Resmî: https://ne.di.unimi.it/
 """

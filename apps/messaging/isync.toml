@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "isync"]
 install_notes = """
 pacman: sudo pacman -S isync
+nix: nix profile install nixpkgs#isync
 Çalıştırılabilir: mbsync
 Resmî: https://isync.sourceforge.io/
 """

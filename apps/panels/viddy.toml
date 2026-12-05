@@ -5,13 +5,14 @@ category = "panels"
 source = "https://github.com/sachaos/viddy"
 license = "MIT"
 executable = "viddy"
-install_method = "pacman"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "viddy"]
+install_command = ["brew", "install", "viddy"]
 install_notes = """
-pacman: sudo pacman -S viddy
+AUR: paru -S viddy
 brew: brew install viddy
+nix: nix profile install nixpkgs#viddy
 Resmî: https://github.com/sachaos/viddy
 """

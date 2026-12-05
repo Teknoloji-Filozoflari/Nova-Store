@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S bacon
 brew: brew install bacon
 cargo: cargo install bacon
+nix: nix profile install nixpkgs#bacon
 Resmî: https://dystroy.org/bacon/
 """

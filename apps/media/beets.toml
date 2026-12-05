@@ -15,5 +15,6 @@ pacman: sudo pacman -S beets
 apt: sudo apt install beets
 brew: brew install beets
 pipx: pipx install beets
+nix: nix profile install nixpkgs#beets
 Resmî: https://beets.io/
 """

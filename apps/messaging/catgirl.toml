@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "catgirl"]
 install_notes = """
 apt: sudo apt install catgirl
 brew: brew install catgirl
+nix: nix profile install nixpkgs#catgirl
 Resmî: https://git.causal.agency/catgirl/about/
 """

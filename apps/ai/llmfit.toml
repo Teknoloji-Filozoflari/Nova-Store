@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S llmfit
 uv: uv tool install -U llmfit
 brew: brew install llmfit
+nix: nix profile install nixpkgs#llmfit
 Resmî: https://www.llmfit.org/
 """

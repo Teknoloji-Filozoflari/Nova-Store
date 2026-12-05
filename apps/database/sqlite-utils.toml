@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "sqlite-utils"]
 install_notes = """
 pipx: pipx install sqlite-utils
 uv: uv tool install sqlite-utils
+nix: nix profile install nixpkgs#sqlite-utils
 Resmî: https://sqlite-utils.datasette.io/
 """

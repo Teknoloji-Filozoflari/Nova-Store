@@ -11,6 +11,10 @@ privilege = "user"
 trust_class = "B"
 version = "0.25.2"
 
+install_notes = """
+nix: nix profile install nixpkgs#lazydocker
+"""
+
 [[artifacts]]
 arch = "x86_64"
 download_url = "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86_64.tar.gz"

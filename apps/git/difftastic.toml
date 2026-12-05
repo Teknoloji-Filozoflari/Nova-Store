@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S difftastic
 cargo: cargo install difftastic
 brew: brew install difftastic
+nix: nix profile install nixpkgs#difftastic
 Resmî: https://difftastic.wilfred.me.uk/
 """

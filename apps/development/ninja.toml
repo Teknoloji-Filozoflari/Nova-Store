@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S ninja
 apt: sudo apt install ninja-build
 brew: brew install ninja
+nix: nix profile install nixpkgs#ninja
 """

@@ -5,14 +5,15 @@ category = "daily"
 source = "https://github.com/swsnr/mdcat"
 license = "MPL-2.0"
 executable = "mdcat"
-install_method = "pacman"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "mdcat"]
+install_command = ["brew", "install", "mdcat"]
 install_notes = """
-pacman: sudo pacman -S mdcat
+AUR: paru -S mdcat
 brew: brew install mdcat
 cargo: cargo install mdcat
+nix: nix profile install nixpkgs#mdcat
 Resmî: https://github.com/swsnr/mdcat
 """

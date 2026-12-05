@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "pgcli"]
 install_notes = """
 pipx: pipx install pgcli
 brew: brew install pgcli
+nix: nix profile install nixpkgs#pgcli
 Resmî: https://www.pgcli.com/
 """

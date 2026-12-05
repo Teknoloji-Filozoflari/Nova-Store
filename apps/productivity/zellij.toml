@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "--locked", "zellij"]
 install_notes = """
 cargo: cargo install --locked zellij
 brew: brew install zellij
+nix: nix profile install nixpkgs#zellij
 Resmî: https://zellij.dev/documentation/installation
 """

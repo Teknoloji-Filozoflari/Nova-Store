@@ -5,12 +5,13 @@ category = "games"
 source = "https://typespeed.sourceforge.net/"
 license = "GPL-2.0"
 executable = "typespeed"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "typespeed"]
+install_command = ["sudo", "apt", "install", "-y", "typespeed"]
 install_notes = """
-pacman: sudo pacman -S typespeed
+AUR: paru -S typespeed
 apt: sudo apt install typespeed
+nix: nix profile install nixpkgs#typespeed
 """

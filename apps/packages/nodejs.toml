@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S nodejs npm
 apt: sudo apt install nodejs npm
 brew: brew install node
+nix: nix profile install nixpkgs#nodejs
 Resmî: https://nodejs.org/
 """

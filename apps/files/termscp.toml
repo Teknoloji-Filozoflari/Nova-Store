@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "termscp"]
 install_notes = """
 pacman: sudo pacman -S termscp
+nix: nix profile install nixpkgs#termscp
 Resmî: https://github.com/veeso/termscp
 """

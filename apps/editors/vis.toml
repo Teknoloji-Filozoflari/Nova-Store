@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "vis"]
 install_notes = """
 pacman: sudo pacman -S vis
 apt: sudo apt install vis
+nix: nix profile install nixpkgs#vis
 Resmî: https://github.com/martanne/vis
 """

@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S pnpm
 brew: brew install pnpm
 npm: npm install -g pnpm
+nix: nix profile install nixpkgs#pnpm
 Resmî: https://pnpm.io/
 """

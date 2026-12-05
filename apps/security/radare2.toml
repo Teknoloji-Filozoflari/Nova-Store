@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S radare2
 apt: sudo apt install radare2
 brew: brew install radare2
+nix: nix profile install nixpkgs#radare2
 Resmî: https://www.radare.org/
 """

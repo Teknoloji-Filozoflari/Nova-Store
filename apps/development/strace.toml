@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "strace"]
 install_notes = """
 pacman: sudo pacman -S strace
 apt: sudo apt install strace
+nix: nix profile install nixpkgs#strace
 """

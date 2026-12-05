@@ -13,6 +13,10 @@ privilege = "user"
 trust_class = "B"
 version = "0.74.5"
 
+install_notes = """
+nix: nix profile install nixpkgs#fzf
+"""
+
 [[artifacts]]
 arch = "x86_64"
 download_url = "https://github.com/junegunn/fzf/releases/download/v0.74.5/fzf-0.74.5-linux_amd64.tar.gz"

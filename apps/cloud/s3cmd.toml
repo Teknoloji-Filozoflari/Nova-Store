@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S s3cmd
 apt: sudo apt install s3cmd
 brew: brew install s3cmd
+nix: nix profile install nixpkgs#s3cmd
 Resmî: https://s3tools.org/s3cmd
 """

@@ -13,5 +13,6 @@ install_command = ["brew", "install", "kubie"]
 install_notes = """
 brew: brew install kubie
 cargo: cargo install kubie
+nix: nix profile install nixpkgs#kubie
 Resmî: https://github.com/sbstp/kubie
 """

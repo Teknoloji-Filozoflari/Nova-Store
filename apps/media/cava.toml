@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install cava
 brew: brew install cava
 pacman: sudo pacman -S cava
+nix: nix profile install nixpkgs#cava
 Resmî: https://github.com/karlstav/cava#installing
 """

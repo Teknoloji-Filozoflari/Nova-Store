@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "tree"]
 install_notes = """
 apt: sudo apt install tree
 brew: brew install tree
+nix: nix profile install nixpkgs#tree
 Resmî paket yöneticinizden tree paketini kurun.
 pacman: sudo pacman -S tree
 """

@@ -5,13 +5,14 @@ category = "productivity"
 source = "https://github.com/wting/autojump"
 license = "GPL-3.0"
 executable = "autojump"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "autojump"]
+install_command = ["sudo", "apt", "install", "-y", "autojump"]
 install_notes = """
-pacman: sudo pacman -S autojump
+AUR: paru -S autojump
 apt: sudo apt install autojump
 brew: brew install autojump
+nix: nix profile install nixpkgs#autojump
 """

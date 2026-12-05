@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "aws-cli-v2"]
 install_notes = """
 pacman: sudo pacman -S aws-cli-v2
 brew: brew install awscli
+nix: nix profile install nixpkgs#awscli2
 Resmî: https://aws.amazon.com/cli/
 """

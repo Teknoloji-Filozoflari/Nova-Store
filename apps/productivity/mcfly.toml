@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "mcfly"]
 install_notes = """
 pacman: sudo pacman -S mcfly
 brew: brew install mcfly
+nix: nix profile install nixpkgs#mcfly
 Resmî: https://github.com/cantino/mcfly
 """

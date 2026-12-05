@@ -13,5 +13,6 @@ install_command = ["brew", "install", "sqlfluff"]
 install_notes = """
 brew: brew install sqlfluff
 pipx: pipx install sqlfluff
+nix: nix profile install nixpkgs#sqlfluff
 Resmî: https://sqlfluff.com/
 """

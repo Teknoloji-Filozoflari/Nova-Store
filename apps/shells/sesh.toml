@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "sesh"]
 install_notes = """
 brew: brew install sesh
+nix: nix profile install nixpkgs#sesh
 Resmî: https://github.com/joshmedeski/sesh
 """

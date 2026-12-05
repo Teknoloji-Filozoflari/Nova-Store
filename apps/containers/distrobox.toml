@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "distrobox"]
 install_notes = """
 pacman: sudo pacman -S distrobox
 brew: brew install distrobox
+nix: nix profile install nixpkgs#distrobox
 Resmî: https://distrobox.it/
 """
 

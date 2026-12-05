@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "screenfetch"]
 install_notes = """
 pacman: sudo pacman -S screenfetch
 apt: sudo apt install screenfetch
+nix: nix profile install nixpkgs#screenfetch
 """

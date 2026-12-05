@@ -5,13 +5,14 @@ category = "daily"
 source = "https://www.vanheusden.com/multitail/"
 license = "GPL-2.0"
 executable = "multitail"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "multitail"]
+install_command = ["sudo", "apt", "install", "-y", "multitail"]
 install_notes = """
-pacman: sudo pacman -S multitail
+AUR: paru -S multitail
 apt: sudo apt install multitail
 brew: brew install multitail
+nix: nix profile install nixpkgs#multitail
 """

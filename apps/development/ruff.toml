@@ -17,5 +17,6 @@ install_notes = """
 pipx: pipx install ruff
 uv: uv tool install ruff
 brew: brew install ruff
+nix: nix profile install nixpkgs#ruff
 Resmî: https://docs.astral.sh/ruff/installation/
 """

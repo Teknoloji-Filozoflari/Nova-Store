@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S hurl
 brew: brew install hurl
 cargo: cargo install hurl
+nix: nix profile install nixpkgs#hurl
 Resmî: https://hurl.dev/
 """

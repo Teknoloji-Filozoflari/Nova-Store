@@ -5,12 +5,13 @@ category = "games"
 source = "https://github.com/k-takata/moon-buggy"
 license = "GPL-2.0"
 executable = "moon-buggy"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "moon-buggy"]
+install_command = ["sudo", "apt", "install", "-y", "moon-buggy"]
 install_notes = """
-pacman: sudo pacman -S moon-buggy
+AUR: paru -S moon-buggy
 apt: sudo apt install moon-buggy
+nix: nix profile install nixpkgs#moon-buggy
 """

@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "otel-tui"]
 install_notes = """
 brew: brew install otel-tui
+nix: nix profile install nixpkgs#otel-tui
 Resmî: https://github.com/ymtdzzz/otel-tui
 """
 

@@ -17,6 +17,7 @@ install_notes = """
 pipx: pipx install semgrep
 uv: uv tool install semgrep
 brew: brew install semgrep
+nix: nix profile install nixpkgs#semgrep
 Python 3.10 ve üzeri gerekir. Kurulumdan sonra semgrep login ile hesap girişi isteğe bağlıdır; tarama semgrep --config auto ile yapılır.
 Resmî: https://semgrep.dev/docs/
 """

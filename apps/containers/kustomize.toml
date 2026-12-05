@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "kustomize"]
 install_notes = """
 pacman: sudo pacman -S kustomize
 brew: brew install kustomize
+nix: nix profile install nixpkgs#kustomize
 Resmî: https://kustomize.io/
 """

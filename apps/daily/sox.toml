@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S sox
 apt: sudo apt install sox
 brew: brew install sox
+nix: nix profile install nixpkgs#sox
 """

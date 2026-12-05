@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "docker"]
 install_notes = """
 pacman: sudo pacman -S docker
 apt: sudo apt install docker.io
+nix: nix profile install nixpkgs#docker
 Resmî: https://docs.docker.com/engine/install/
 """

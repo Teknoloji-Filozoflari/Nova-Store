@@ -15,5 +15,6 @@ pacman: sudo pacman -S git-filter-repo
 apt: sudo apt install git-filter-repo
 brew: brew install git-filter-repo
 pipx: pipx install git-filter-repo
+nix: nix profile install nixpkgs#git-filter-repo
 Resmî: https://github.com/newren/git-filter-repo
 """

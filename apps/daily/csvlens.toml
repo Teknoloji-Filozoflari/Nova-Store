@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "csvlens"]
 install_notes = """
 cargo: cargo install csvlens
 brew: brew install csvlens
+nix: nix profile install nixpkgs#csvlens
 Resmî: https://github.com/YS-L/csvlens
 """

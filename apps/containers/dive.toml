@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "dive"]
 install_notes = """
 brew: brew install dive
+nix: nix profile install nixpkgs#dive
 Resmî: https://github.com/wagoodman/dive#installation
 """

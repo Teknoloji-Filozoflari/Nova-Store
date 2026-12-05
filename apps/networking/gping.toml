@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "gping"]
 install_notes = """
 brew: brew install gping
 cargo: cargo install gping
+nix: nix profile install nixpkgs#gping
 Resmî: https://github.com/orf/gping#installation
 """

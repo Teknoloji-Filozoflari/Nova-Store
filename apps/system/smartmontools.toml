@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S smartmontools
 apt: sudo apt install smartmontools
 brew: brew install smartmontools
+nix: nix profile install nixpkgs#smartmontools
 Resmî: https://www.smartmontools.org/
 """

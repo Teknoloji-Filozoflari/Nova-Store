@@ -15,5 +15,6 @@ pacman: sudo pacman -S gallery-dl
 apt: sudo apt install gallery-dl
 brew: brew install gallery-dl
 pipx: pipx install gallery-dl
+nix: nix profile install nixpkgs#gallery-dl
 Resmî: https://github.com/mikf/gallery-dl
 """

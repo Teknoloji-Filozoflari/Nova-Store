@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S imagemagick
 apt: sudo apt install imagemagick
 brew: brew install imagemagick
+nix: nix profile install nixpkgs#imagemagick
 """

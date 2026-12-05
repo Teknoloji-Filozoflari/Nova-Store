@@ -9,9 +9,10 @@ install_method = "pacman"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "redis"]
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "valkey"]
 install_notes = """
-pacman: sudo pacman -S redis
+pacman: sudo pacman -S valkey
 apt: sudo apt install redis-tools
 brew: brew install redis
+nix: nix profile install nixpkgs#redis
 """

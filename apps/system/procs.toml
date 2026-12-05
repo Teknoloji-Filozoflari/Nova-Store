@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "procs"]
 install_notes = """
 cargo: cargo install procs
 brew: brew install procs
+nix: nix profile install nixpkgs#procs
 Resmî: https://github.com/dalance/procs#installation
 """

@@ -11,7 +11,8 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "nsnake"]
 install_notes = """
+AUR: paru -S nsnake
 apt: sudo apt install nsnake
-pacman: sudo pacman -S nsnake
+nix: nix profile install nixpkgs#nsnake
 Resmî: https://github.com/alexdantas/nSnake
 """

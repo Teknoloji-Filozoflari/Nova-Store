@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install chafa
 brew: brew install chafa
 pacman: sudo pacman -S chafa
+nix: nix profile install nixpkgs#chafa
 Resmî: https://hpjansson.org/chafa/
 """

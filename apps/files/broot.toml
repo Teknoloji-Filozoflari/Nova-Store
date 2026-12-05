@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "--locked", "broot"]
 install_notes = """
 cargo: cargo install --locked broot
 brew: brew install broot
+nix: nix profile install nixpkgs#broot
 Resmî: https://dystroy.org/broot/install/
 """

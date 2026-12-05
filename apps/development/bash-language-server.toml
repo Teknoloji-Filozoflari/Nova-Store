@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S bash-language-server
 brew: brew install bash-language-server
 npm: npm install -g bash-language-server
+nix: nix profile install nixpkgs#bash-language-server
 Resmî: https://github.com/bash-lsp/bash-language-server
 """

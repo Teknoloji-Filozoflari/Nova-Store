@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S vifm
 apt: sudo apt install vifm
 brew: brew install vifm
+nix: nix profile install nixpkgs#vifm
 Resmî: https://vifm.info/
 """

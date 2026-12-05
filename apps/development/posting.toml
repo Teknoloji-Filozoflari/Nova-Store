@@ -16,5 +16,6 @@ install_command = ["pipx", "install", "posting"]
 install_notes = """
 pipx: pipx install posting
 uv: uv tool install posting
+nix: nix profile install nixpkgs#posting
 Resmî: https://github.com/darrenburns/posting
 """

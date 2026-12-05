@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "circumflex"]
 install_notes = """
 brew: brew install circumflex
+nix: nix profile install nixpkgs#circumflex
 Resmî: https://github.com/bensadeh/circumflex
 """

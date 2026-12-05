@@ -18,5 +18,6 @@ install_command = ["cargo", "install", "bandwhich"]
 install_notes = """
 cargo: cargo install bandwhich
 brew: brew install bandwhich
+nix: nix profile install nixpkgs#bandwhich
 Resmî: https://github.com/imsnif/bandwhich#installation
 """

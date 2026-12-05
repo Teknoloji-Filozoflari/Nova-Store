@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "ttyper"]
 install_notes = """
 cargo: cargo install ttyper
+nix: nix profile install nixpkgs#ttyper
 Resmî: https://github.com/max-niederman/ttyper
 """

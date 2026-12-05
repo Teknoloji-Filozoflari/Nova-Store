@@ -13,5 +13,6 @@ install_command = ["brew", "install", "ramalama"]
 install_notes = """
 brew: brew install ramalama
 pipx: pipx install ramalama
+nix: nix profile install nixpkgs#ramalama
 Resmî: https://github.com/containers/ramalama
 """

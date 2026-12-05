@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "trippy"]
 install_notes = """
 cargo: cargo install trippy
 brew: brew install trippy
+nix: nix profile install nixpkgs#trippy
 Resmî: https://trippy.cli.rs/
 """

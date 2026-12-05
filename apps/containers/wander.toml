@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "robinovitch61/tap/wander"]
 install_notes = """
 brew: brew install robinovitch61/tap/wander
+nix: nix profile install nixpkgs#wander
 Resmî: https://github.com/robinovitch61/wander
 """
 

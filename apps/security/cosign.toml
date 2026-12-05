@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cosign"]
 install_notes = """
 pacman: sudo pacman -S cosign
 brew: brew install cosign
+nix: nix profile install nixpkgs#cosign
 go: go install github.com/sigstore/cosign/v2/cmd/cosign@latest
 Resmî: https://docs.sigstore.dev/cosign/system_config/installation/
 """

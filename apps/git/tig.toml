@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install tig
 brew: brew install tig
 pacman: sudo pacman -S tig
+nix: nix profile install nixpkgs#tig
 Resmî: https://jonas.github.io/tig/INSTALL.html
 """

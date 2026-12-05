@@ -5,12 +5,10 @@ category = "editors"
 source = "https://www.enlightenment.org/"
 license = "BSD-3-Clause"
 executable = "edi"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "edi"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S edi
 Resmî: https://www.enlightenment.org/
 """

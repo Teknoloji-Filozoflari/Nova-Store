@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ltrace"]
 install_notes = """
 pacman: sudo pacman -S ltrace
 apt: sudo apt install ltrace
+nix: nix profile install nixpkgs#ltrace
 """

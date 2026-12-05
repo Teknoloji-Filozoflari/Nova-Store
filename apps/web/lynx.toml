@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install lynx
 brew: brew install lynx
 pacman: sudo pacman -S lynx
+nix: nix profile install nixpkgs#lynx
 Resmî: https://lynx.invisible-island.net/
 """

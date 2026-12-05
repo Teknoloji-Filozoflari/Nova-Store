@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "ncspot"]
 install_notes = """
 cargo: cargo install ncspot
 brew: brew install ncspot
+nix: nix profile install nixpkgs#ncspot
 Resmî: https://github.com/hrkfdn/ncspot#installation
 """

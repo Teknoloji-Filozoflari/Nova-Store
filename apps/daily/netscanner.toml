@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "netscanner"]
 install_notes = """
 cargo: cargo install netscanner
+nix: nix profile install nixpkgs#netscanner
 Resmî: https://github.com/Chleba/netscanner
 """

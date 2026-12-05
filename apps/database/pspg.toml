@@ -5,14 +5,15 @@ category = "database"
 source = "https://github.com/okbob/pspg"
 license = "BSD-2-Clause"
 executable = "pspg"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "pspg"]
+install_command = ["sudo", "apt", "install", "-y", "pspg"]
 install_notes = """
-pacman: sudo pacman -S pspg
+AUR: paru -S pspg
 apt: sudo apt install pspg
 brew: brew install pspg
+nix: nix profile install nixpkgs#pspg
 Resmî: https://github.com/okbob/pspg
 """

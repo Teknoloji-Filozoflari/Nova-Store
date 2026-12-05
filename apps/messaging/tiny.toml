@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "tiny"]
 install_notes = """
 pacman: sudo pacman -S tiny
 cargo: cargo install tiny
+nix: nix profile install nixpkgs#tiny
 Resmî: https://github.com/osa1/tiny
 """

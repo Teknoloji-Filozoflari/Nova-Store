@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "bottom"]
 install_notes = """
 cargo: cargo install bottom
 brew: brew install bottom
+nix: nix profile install nixpkgs#bottom
 Resmî: https://github.com/ClementTsang/bottom#installation
 """

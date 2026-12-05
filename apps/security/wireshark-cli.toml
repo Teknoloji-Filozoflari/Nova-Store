@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "wireshark-cli"]
 install_notes = """
 pacman: sudo pacman -S wireshark-cli
 apt: sudo apt install tshark
+nix: nix profile install nixpkgs#wireshark-cli
 Resmî: https://www.wireshark.org/
 """

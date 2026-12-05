@@ -16,5 +16,6 @@ install_command = ["npm", "install", "-g", "pyright"]
 install_notes = """
 npm: npm install -g pyright
 pipx: pipx install pyright
+nix: nix profile install nixpkgs#pyright
 Resmî: https://github.com/microsoft/pyright
 """

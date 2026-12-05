@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "skate"]
 install_notes = """
 pacman: sudo pacman -S skate
 brew: brew install skate
+nix: nix profile install nixpkgs#skate
 Resmî: https://github.com/charmbracelet/skate
 """
 

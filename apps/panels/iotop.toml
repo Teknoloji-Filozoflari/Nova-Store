@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "iotop"]
 install_notes = """
 pacman: sudo pacman -S iotop
 apt: sudo apt install iotop
+nix: nix profile install nixpkgs#iotop
 Resmî: https://github.com/Tomas-M/iotop
 """

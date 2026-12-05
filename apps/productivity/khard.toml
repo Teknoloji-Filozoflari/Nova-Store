@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "khard"]
 install_notes = """
 pacman: sudo pacman -S khard
+nix: nix profile install nixpkgs#khard
 Resmî: https://github.com/lucc/khard
 """

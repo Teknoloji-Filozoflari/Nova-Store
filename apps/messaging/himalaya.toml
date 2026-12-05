@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "himalaya"]
 install_notes = """
 cargo: cargo install himalaya
 brew: brew install himalaya
+nix: nix profile install nixpkgs#himalaya
 Resmî: https://github.com/pimalaya/himalaya#installation
 """

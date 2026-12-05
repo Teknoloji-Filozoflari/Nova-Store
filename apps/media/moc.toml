@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "moc"]
 install_notes = """
 apt: sudo apt install moc
+nix: nix profile install nixpkgs#moc
 Resmî: https://moc.daper.net/
 """

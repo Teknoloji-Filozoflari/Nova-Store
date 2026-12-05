@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "k3d"]
 install_notes = """
 brew: brew install k3d
+nix: nix profile install nixpkgs#k3d
 Resmî: https://k3d.io/
 """

@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "valgrind"]
 install_notes = """
 pacman: sudo pacman -S valgrind
 apt: sudo apt install valgrind
+nix: nix profile install nixpkgs#valgrind
 """

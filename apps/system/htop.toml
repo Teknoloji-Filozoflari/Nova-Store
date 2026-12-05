@@ -15,5 +15,6 @@ apt: sudo apt install htop
 brew: brew install htop
 dnf: sudo dnf install htop
 pacman: sudo pacman -S htop
+nix: nix profile install nixpkgs#htop
 Resmî: https://htop.dev/
 """

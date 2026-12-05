@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S lynis
 apt: sudo apt install lynis
 brew: brew install lynis
+nix: nix profile install nixpkgs#lynis
 Resmî: https://cisofy.com/lynis/
 """

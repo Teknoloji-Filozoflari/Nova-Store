@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "argocd"]
 install_notes = """
 pacman: sudo pacman -S argocd
 brew: brew install argocd
+nix: nix profile install nixpkgs#argocd
 Resmî: https://argo-cd.readthedocs.io/
 """

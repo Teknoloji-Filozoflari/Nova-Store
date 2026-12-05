@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S jless
 cargo: cargo install jless
 brew: brew install jless
+nix: nix profile install nixpkgs#jless
 Resmî: https://github.com/PaulJuliusMartinez/jless
 """

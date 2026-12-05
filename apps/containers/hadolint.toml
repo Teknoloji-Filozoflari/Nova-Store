@@ -5,13 +5,14 @@ category = "containers"
 source = "https://github.com/hadolint/hadolint"
 license = "GPL-3.0"
 executable = "hadolint"
-install_method = "pacman"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "hadolint"]
+install_command = ["brew", "install", "hadolint"]
 install_notes = """
-pacman: sudo pacman -S hadolint
+AUR: paru -S hadolint
 brew: brew install hadolint
+nix: nix profile install nixpkgs#hadolint
 Resmî: https://github.com/hadolint/hadolint
 """

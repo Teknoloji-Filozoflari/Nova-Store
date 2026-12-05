@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "dblab"]
 install_notes = """
 brew: brew install dblab
+nix: nix profile install nixpkgs#dblab
 Resmî: https://github.com/danvergara/dblab
 """

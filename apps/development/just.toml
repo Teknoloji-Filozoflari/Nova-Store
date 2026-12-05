@@ -15,5 +15,6 @@ cargo: cargo install just
 brew: brew install just
 apt: sudo apt install just
 pacman: sudo pacman -S just
+nix: nix profile install nixpkgs#just
 Resmî: https://github.com/casey/just#installation
 """

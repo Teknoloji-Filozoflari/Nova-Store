@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "infracost"]
 install_notes = """
 brew: brew install infracost
+nix: nix profile install nixpkgs#infracost
 Resmî: https://www.infracost.io/
 """

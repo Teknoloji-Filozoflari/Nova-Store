@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "yash"]
 install_notes = """
 apt: sudo apt install yash
 brew: brew install yash
+nix: nix profile install nixpkgs#yash
 Resmî: https://magicant.github.io/yash/
 """

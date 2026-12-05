@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "hollywood"]
 install_notes = """
 apt: sudo apt install hollywood
+nix: nix profile install nixpkgs#hollywood
 Resmî: https://github.com/dustinkirkland/hollywood
 """

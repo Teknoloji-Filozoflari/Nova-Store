@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S tcsh
 apt: sudo apt install tcsh
 brew: brew install tcsh
+nix: nix profile install nixpkgs#tcsh
 Resmî: https://www.tcsh.org/
 """

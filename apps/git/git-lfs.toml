@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S git-lfs
 apt: sudo apt install git-lfs
 brew: brew install git-lfs
+nix: nix profile install nixpkgs#git-lfs
 """

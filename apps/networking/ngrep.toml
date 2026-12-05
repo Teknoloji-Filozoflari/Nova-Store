@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S ngrep
 apt: sudo apt install ngrep
 brew: brew install ngrep
+nix: nix profile install nixpkgs#ngrep
 Resmî: https://github.com/jpr5/ngrep
 """

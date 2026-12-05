@@ -10,6 +10,7 @@ supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "none"
 trust_class = "D"
 install_notes = """
+nix: nix profile install nixpkgs#bpftop
 Hazır ikili: https://github.com/Netflix/bpftop/releases
 Resmî: https://github.com/Netflix/bpftop
 """

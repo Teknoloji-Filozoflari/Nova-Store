@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "wavemon"]
 install_notes = """
 pacman: sudo pacman -S wavemon
 apt: sudo apt install wavemon
+nix: nix profile install nixpkgs#wavemon
 Resmî: https://github.com/uoaerg/wavemon
 """

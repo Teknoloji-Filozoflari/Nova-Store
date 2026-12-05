@@ -14,5 +14,6 @@ install_notes = """
 apt: sudo apt install neomutt
 brew: brew install neomutt
 pacman: sudo pacman -S neomutt
+nix: nix profile install nixpkgs#neomutt
 Resmî: https://neomutt.org/
 """

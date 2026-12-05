@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "vale"]
 install_notes = """
 brew: brew install vale
+nix: nix profile install nixpkgs#vale
 Resmî: https://vale.sh/
 """

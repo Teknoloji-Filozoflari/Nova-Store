@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cargo-watch"]
 install_notes = """
 pacman: sudo pacman -S cargo-watch
 cargo: cargo install cargo-watch
+nix: nix profile install nixpkgs#cargo-watch
 Resmî: https://github.com/watchexec/cargo-watch
 """

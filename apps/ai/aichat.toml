@@ -16,6 +16,7 @@ install_command = ["cargo", "install", "aichat"]
 install_notes = """
 cargo: cargo install aichat
 brew: brew install aichat
-pacman: AUR aichat
+pacman: sudo pacman -S aichat
+nix: nix profile install nixpkgs#aichat
 Resmî: https://github.com/sigoden/aichat
 """

@@ -15,6 +15,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["pipx", "install", "aider-chat"]
 install_notes = """
 pipx: pipx install aider-chat
+nix: nix profile install nixpkgs#aider-chat
 pip: python3 -m pip install aider-chat
 Resmî: https://aider.chat/
 """

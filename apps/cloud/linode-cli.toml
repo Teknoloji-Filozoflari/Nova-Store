@@ -15,5 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["pipx", "install", "linode-cli"]
 install_notes = """
 pipx: pipx install linode-cli
+nix: nix profile install nixpkgs#linode-cli
 Resmî: https://github.com/linode/linode-cli
 """

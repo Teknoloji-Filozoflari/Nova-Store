@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S socat
 apt: sudo apt install socat
 brew: brew install socat
+nix: nix profile install nixpkgs#socat
 """

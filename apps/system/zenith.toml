@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "--locked", "zenith"]
 install_notes = """
 cargo: cargo install --locked zenith
 brew: brew install zenith
+nix: nix profile install nixpkgs#zenith
 Resmî: https://github.com/bvaisvil/zenith#installation
 """

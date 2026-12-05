@@ -12,5 +12,6 @@ trust_class = "A"
 install_command = ["brew", "install", "wtfutil"]
 install_notes = """
 brew: brew install wtfutil
+nix: nix profile install nixpkgs#wtfutil
 Resmî: https://wtfutil.com/
 """

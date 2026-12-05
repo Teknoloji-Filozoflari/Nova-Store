@@ -15,5 +15,6 @@ pacman: sudo pacman -S hexyl
 apt: sudo apt install hexyl
 brew: brew install hexyl
 cargo: cargo install hexyl
+nix: nix profile install nixpkgs#hexyl
 Resmî: https://github.com/sharkdp/hexyl
 """

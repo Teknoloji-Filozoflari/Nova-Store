@@ -14,4 +14,5 @@ install_notes = """
 pacman: sudo pacman -S perl-image-exiftool
 apt: sudo apt install libimage-exiftool-perl
 brew: brew install exiftool
+nix: nix profile install nixpkgs#exiftool
 """

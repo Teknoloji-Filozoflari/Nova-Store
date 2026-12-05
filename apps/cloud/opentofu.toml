@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "opentofu"]
 install_notes = """
 pacman: sudo pacman -S opentofu
 brew: brew install opentofu
+nix: nix profile install nixpkgs#opentofu
 Resmî: https://opentofu.org/
 """

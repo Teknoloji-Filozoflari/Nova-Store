@@ -16,5 +16,6 @@ install_command = ["cargo", "install", "--locked", "helix-term"]
 install_notes = """
 brew: brew install helix
 cargo: cargo install --locked helix-term
+nix: nix profile install nixpkgs#helix
 Resmî: https://docs.helix-editor.com/install.html
 """
