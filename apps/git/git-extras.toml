@@ -1,0 +1,18 @@
+id = "git-extras"
+name = "git-extras"
+description = "git için 60'tan fazla yardımcı alt komut."
+category = "git"
+source = "https://github.com/tj/git-extras"
+license = "MIT"
+executable = "git-extras"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-extras"]
+install_notes = """
+pacman: sudo pacman -S git-extras
+apt: sudo apt install git-extras
+brew: brew install git-extras
+Resmî: https://github.com/tj/git-extras
+"""

@@ -1,0 +1,16 @@
+id = "s-search"
+name = "s"
+description = "Terminalden 100'den fazla sitede arama başlatır."
+category = "web"
+source = "https://github.com/zquestz/s"
+license = "MIT"
+executable = "s"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "s-search"]
+install_notes = """
+brew: brew install s-search
+Resmî: https://github.com/zquestz/s
+"""

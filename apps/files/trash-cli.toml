@@ -1,0 +1,19 @@
+id = "trash-cli"
+name = "trash-cli"
+description = "Dosyaları silmek yerine çöp kutusuna taşır."
+category = "files"
+source = "https://github.com/andreafrancia/trash-cli"
+license = "GPL-2.0-or-later"
+executable = "trash-put"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "trash-cli"]
+install_notes = """
+pacman: sudo pacman -S trash-cli
+apt: sudo apt install trash-cli
+brew: brew install trash-cli
+pipx: pipx install trash-cli
+Resmî: https://github.com/andreafrancia/trash-cli
+"""

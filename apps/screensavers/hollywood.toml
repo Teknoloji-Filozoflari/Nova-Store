@@ -1,0 +1,16 @@
+id = "hollywood"
+name = "hollywood"
+description = "Terminali film sahnesindeki 'hacker' ekranına çevirir."
+category = "screensavers"
+source = "https://github.com/dustinkirkland/hollywood"
+license = "Apache-2.0"
+executable = "hollywood"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "hollywood"]
+install_notes = """
+apt: sudo apt install hollywood
+Resmî: https://github.com/dustinkirkland/hollywood
+"""

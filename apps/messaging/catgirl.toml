@@ -1,0 +1,17 @@
+id = "catgirl"
+name = "catgirl"
+description = "Sade ve hızlı TLS IRC istemcisi."
+category = "messaging"
+source = "https://git.causal.agency/catgirl/about/"
+license = "GPL-3.0-or-later"
+executable = "catgirl"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "catgirl"]
+install_notes = """
+apt: sudo apt install catgirl
+brew: brew install catgirl
+Resmî: https://git.causal.agency/catgirl/about/
+"""

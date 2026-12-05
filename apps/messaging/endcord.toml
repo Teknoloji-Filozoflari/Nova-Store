@@ -1,0 +1,15 @@
+id = "endcord"
+name = "endcord"
+description = "Discord için hafif terminal istemcisi."
+category = "messaging"
+source = "https://github.com/sparklost/endcord"
+license = "GPL-3.0-only"
+executable = "endcord"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır ikili: https://github.com/sparklost/endcord/releases
+Resmî: https://github.com/sparklost/endcord
+"""

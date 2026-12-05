@@ -1,0 +1,17 @@
+id = "lsix"
+name = "lsix"
+description = "Resimleri terminalde küçük resim olarak listeler."
+category = "files"
+source = "https://github.com/hackerb9/lsix"
+license = "GPL-3.0-only"
+executable = "lsix"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "lsix"]
+install_notes = """
+apt: sudo apt install lsix
+brew: brew install lsix
+Resmî: https://github.com/hackerb9/lsix
+"""

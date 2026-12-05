@@ -1,0 +1,18 @@
+id = "mpd"
+name = "MPD"
+description = "Arka planda çalışan müzik çalar sunucusu."
+category = "media"
+source = "https://www.musicpd.org/"
+license = "GPL-2.0-or-later"
+executable = "mpd"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "mpd"]
+install_notes = """
+pacman: sudo pacman -S mpd
+apt: sudo apt install mpd
+brew: brew install mpd
+Resmî: https://www.musicpd.org/
+"""

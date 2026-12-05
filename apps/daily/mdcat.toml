@@ -1,0 +1,18 @@
+id = "mdcat"
+name = "mdcat"
+description = "Markdown dosyalarını terminalde biçimli gösterir."
+category = "daily"
+source = "https://github.com/swsnr/mdcat"
+license = "MPL-2.0"
+executable = "mdcat"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "mdcat"]
+install_notes = """
+pacman: sudo pacman -S mdcat
+brew: brew install mdcat
+cargo: cargo install mdcat
+Resmî: https://github.com/swsnr/mdcat
+"""

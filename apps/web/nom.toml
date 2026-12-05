@@ -1,0 +1,15 @@
+id = "nom"
+name = "nom"
+description = "Sade RSS akış okuyucu TUI."
+category = "web"
+source = "https://github.com/guyfedwards/nom"
+license = "GPL-3.0-only"
+executable = "nom"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır ikili: https://github.com/guyfedwards/nom/releases
+Resmî: https://github.com/guyfedwards/nom
+"""

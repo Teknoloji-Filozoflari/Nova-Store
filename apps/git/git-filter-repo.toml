@@ -1,0 +1,19 @@
+id = "git-filter-repo"
+name = "git-filter-repo"
+description = "Git geçmişini hızlı ve güvenle yeniden yazar."
+category = "git"
+source = "https://github.com/newren/git-filter-repo"
+license = "MIT"
+executable = "git-filter-repo"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-filter-repo"]
+install_notes = """
+pacman: sudo pacman -S git-filter-repo
+apt: sudo apt install git-filter-repo
+brew: brew install git-filter-repo
+pipx: pipx install git-filter-repo
+Resmî: https://github.com/newren/git-filter-repo
+"""

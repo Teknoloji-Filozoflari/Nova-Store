@@ -1,0 +1,17 @@
+id = "qalc"
+name = "Qalculate! (qalc)"
+description = "Birim ve para birimi dönüşümlü güçlü hesap makinesi."
+category = "daily"
+source = "https://qalculate.github.io/"
+license = "GPL-2.0-or-later"
+executable = "qalc"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "libqalculate"]
+install_notes = """
+pacman: sudo pacman -S libqalculate
+apt: sudo apt install qalc
+Resmî: https://qalculate.github.io/
+"""

@@ -1,0 +1,15 @@
+id = "tmatrix"
+name = "tmatrix"
+description = "Matrix filmindeki kod yağmurunu taklit eder."
+category = "screensavers"
+source = "https://github.com/M4444/TMatrix"
+license = "GPL-3.0-only"
+executable = "tmatrix"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Kaynak: https://github.com/M4444/TMatrix#installation
+Resmî: https://github.com/M4444/TMatrix
+"""

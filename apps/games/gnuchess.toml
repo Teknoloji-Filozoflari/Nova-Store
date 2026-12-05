@@ -1,0 +1,18 @@
+id = "gnuchess"
+name = "GNU Chess"
+description = "Terminalde oynanabilen satranç programı."
+category = "games"
+source = "https://www.gnu.org/software/chess/"
+license = "GPL-3.0-or-later"
+executable = "gnuchess"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "gnuchess"]
+install_notes = """
+pacman: sudo pacman -S gnuchess
+apt: sudo apt install gnuchess
+brew: brew install gnu-chess
+Resmî: https://www.gnu.org/software/chess/
+"""

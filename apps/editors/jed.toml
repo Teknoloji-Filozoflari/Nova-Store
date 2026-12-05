@@ -1,0 +1,16 @@
+id = "jed"
+name = "JED"
+description = "Emacs ve WordStar kısayollu programcı editörü."
+category = "editors"
+source = "https://www.jedsoft.org/jed/"
+license = "GPL-2.0-or-later"
+executable = "jed"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "jed"]
+install_notes = """
+apt: sudo apt install jed
+Resmî: https://www.jedsoft.org/jed/
+"""

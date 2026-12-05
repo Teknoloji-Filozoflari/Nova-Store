@@ -1,0 +1,18 @@
+id = "jpegoptim"
+name = "jpegoptim"
+description = "JPEG dosyalarını optimize eder."
+category = "media"
+source = "https://github.com/tjko/jpegoptim"
+license = "GPL-3.0-or-later"
+executable = "jpegoptim"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "jpegoptim"]
+install_notes = """
+pacman: sudo pacman -S jpegoptim
+apt: sudo apt install jpegoptim
+brew: brew install jpegoptim
+Resmî: https://github.com/tjko/jpegoptim
+"""

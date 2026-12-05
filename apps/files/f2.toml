@@ -1,0 +1,16 @@
+id = "f2"
+name = "F2"
+description = "Toplu dosya yeniden adlandırma, önizlemeli ve geri alınabilir."
+category = "files"
+source = "https://f2.freshman.tech/"
+license = "MIT"
+executable = "f2"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "f2"]
+install_notes = """
+brew: brew install f2
+Resmî: https://f2.freshman.tech/
+"""

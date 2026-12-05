@@ -1,0 +1,17 @@
+id = "handbrake-cli"
+name = "HandBrakeCLI"
+description = "Video dosyalarını farklı biçimlere dönüştürür."
+category = "media"
+source = "https://handbrake.fr/"
+license = "GPL-2.0-only"
+executable = "HandBrakeCLI"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "handbrake-cli"]
+install_notes = """
+pacman: sudo pacman -S handbrake-cli
+apt: sudo apt install handbrake-cli
+Resmî: https://handbrake.fr/
+"""

@@ -1,0 +1,18 @@
+id = "pngquant"
+name = "pngquant"
+description = "PNG dosyalarını kayıplı ama göze fark ettirmeden küçültür."
+category = "media"
+source = "https://pngquant.org/"
+license = "GPL-3.0-or-later"
+executable = "pngquant"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "pngquant"]
+install_notes = """
+pacman: sudo pacman -S pngquant
+apt: sudo apt install pngquant
+brew: brew install pngquant
+Resmî: https://pngquant.org/
+"""

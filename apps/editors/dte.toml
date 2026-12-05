@@ -1,0 +1,16 @@
+id = "dte"
+name = "dte"
+description = "Küçük ve kolay yapılandırılan terminal editörü."
+category = "editors"
+source = "https://craigbarnes.gitlab.io/dte/"
+license = "GPL-2.0-only"
+executable = "dte"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "dte"]
+install_notes = """
+apt: sudo apt install dte
+Resmî: https://craigbarnes.gitlab.io/dte/
+"""

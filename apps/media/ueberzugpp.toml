@@ -1,0 +1,16 @@
+id = "ueberzugpp"
+name = "Ueberzug++"
+description = "Terminalde resim göstermek için yardımcı (dosya yöneticileri için)."
+category = "media"
+source = "https://github.com/jstkdng/ueberzugpp"
+license = "GPL-3.0-only"
+executable = "ueberzugpp"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "ueberzugpp"]
+install_notes = """
+pacman: sudo pacman -S ueberzugpp
+Resmî: https://github.com/jstkdng/ueberzugpp
+"""

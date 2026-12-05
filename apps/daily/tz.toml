@@ -1,0 +1,16 @@
+id = "tz"
+name = "tz"
+description = "Birden çok saat dilimini yan yana gösterir."
+category = "daily"
+source = "https://github.com/oz/tz"
+license = "GPL-3.0-only"
+executable = "tz"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tz"]
+install_notes = """
+brew: brew install tz
+Resmî: https://github.com/oz/tz
+"""

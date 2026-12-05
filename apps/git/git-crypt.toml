@@ -1,0 +1,18 @@
+id = "git-crypt"
+name = "git-crypt"
+description = "Depodaki seçili dosyaları şeffaf biçimde şifreler."
+category = "git"
+source = "https://www.agwa.name/projects/git-crypt/"
+license = "GPL-3.0-or-later"
+executable = "git-crypt"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-crypt"]
+install_notes = """
+pacman: sudo pacman -S git-crypt
+apt: sudo apt install git-crypt
+brew: brew install git-crypt
+Resmî: https://www.agwa.name/projects/git-crypt/
+"""

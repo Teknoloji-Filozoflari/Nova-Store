@@ -87,6 +87,7 @@ SPDX_IDS = {
     "BSD-3-Clause",
     "BSL-1.0",
     "BUSL-1.1",
+    "CC-BY-SA-3.0",
     "CC0-1.0",
     "CDDL-1.0",
     "curl",

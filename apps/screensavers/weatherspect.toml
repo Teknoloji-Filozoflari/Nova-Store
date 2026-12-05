@@ -1,0 +1,15 @@
+id = "weatherspect"
+name = "weatherspect"
+description = "Hava durumunu canlı ASCII sahnesiyle gösterir."
+category = "screensavers"
+source = "https://github.com/AnotherFoxGuy/weatherspect"
+license = "GPL-2.0-only"
+executable = "weatherspect"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Kaynak: https://github.com/AnotherFoxGuy/weatherspect
+Resmî: https://github.com/AnotherFoxGuy/weatherspect
+"""

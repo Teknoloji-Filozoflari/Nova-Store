@@ -1,0 +1,17 @@
+id = "alpine"
+name = "Alpine"
+description = "Kolay kullanımlı klasik terminal e-posta istemcisi."
+category = "messaging"
+source = "https://alpineapp.email/"
+license = "Apache-2.0"
+executable = "alpine"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "alpine"]
+install_notes = """
+apt: sudo apt install alpine
+brew: brew install alpine
+Resmî: https://alpineapp.email/
+"""

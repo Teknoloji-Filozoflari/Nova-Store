@@ -1,0 +1,16 @@
+id = "tty-share"
+name = "tty-share"
+description = "Terminal oturumunu tarayıcı üzerinden paylaşır."
+category = "daily"
+source = "https://tty-share.com/"
+license = "MIT"
+executable = "tty-share"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tty-share"]
+install_notes = """
+brew: brew install tty-share
+Resmî: https://tty-share.com/
+"""

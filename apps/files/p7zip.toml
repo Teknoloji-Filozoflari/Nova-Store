@@ -1,0 +1,18 @@
+id = "p7zip"
+name = "7-Zip"
+description = "7z ve birçok arşiv biçimini sıkıştırır ve açar."
+category = "files"
+source = "https://www.7-zip.org/"
+license = "LGPL-2.1-or-later"
+executable = "7z"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "7zip"]
+install_notes = """
+pacman: sudo pacman -S 7zip
+apt: sudo apt install 7zip
+brew: brew install sevenzip
+Resmî: https://www.7-zip.org/
+"""

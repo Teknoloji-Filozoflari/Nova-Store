@@ -1,0 +1,19 @@
+id = "gallery-dl"
+name = "gallery-dl"
+description = "Görsel galerilerini ve koleksiyonları indirir."
+category = "media"
+source = "https://github.com/mikf/gallery-dl"
+license = "GPL-2.0-only"
+executable = "gallery-dl"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "gallery-dl"]
+install_notes = """
+pacman: sudo pacman -S gallery-dl
+apt: sudo apt install gallery-dl
+brew: brew install gallery-dl
+pipx: pipx install gallery-dl
+Resmî: https://github.com/mikf/gallery-dl
+"""

@@ -1,0 +1,19 @@
+id = "beets"
+name = "beets"
+description = "Müzik arşivini etiketler, düzenler ve yönetir."
+category = "media"
+source = "https://beets.io/"
+license = "MIT"
+executable = "beet"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "beets"]
+install_notes = """
+pacman: sudo pacman -S beets
+apt: sudo apt install beets
+brew: brew install beets
+pipx: pipx install beets
+Resmî: https://beets.io/
+"""

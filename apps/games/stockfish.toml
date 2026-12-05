@@ -1,0 +1,18 @@
+id = "stockfish"
+name = "Stockfish"
+description = "Güçlü açık kaynak satranç motoru."
+category = "games"
+source = "https://stockfishchess.org/"
+license = "GPL-3.0-only"
+executable = "stockfish"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "stockfish"]
+install_notes = """
+pacman: sudo pacman -S stockfish
+apt: sudo apt install stockfish
+brew: brew install stockfish
+Resmî: https://stockfishchess.org/
+"""

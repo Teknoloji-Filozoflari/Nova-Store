@@ -1,0 +1,18 @@
+id = "spotify-player"
+name = "spotify-player"
+description = "Özellikli Spotify terminal oynatıcısı (spotify-tui'nin yerine)."
+category = "media"
+source = "https://github.com/aome510/spotify-player"
+license = "MIT"
+executable = "spotify_player"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "spotify-player"]
+install_notes = """
+pacman: sudo pacman -S spotify-player
+brew: brew install spotify_player
+cargo: cargo install spotify_player
+Resmî: https://github.com/aome510/spotify-player
+"""

@@ -1,0 +1,17 @@
+id = "frotz"
+name = "Frotz"
+description = "Zork gibi klasik metin macera oyunlarını oynatır."
+category = "games"
+source = "https://gitlab.com/DavidGriffith/frotz"
+license = "GPL-2.0-or-later"
+executable = "frotz"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "frotz"]
+install_notes = """
+apt: sudo apt install frotz
+brew: brew install frotz
+Resmî: https://gitlab.com/DavidGriffith/frotz
+"""

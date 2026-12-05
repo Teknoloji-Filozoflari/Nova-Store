@@ -1,0 +1,17 @@
+id = "amfora"
+name = "Amfora"
+description = "Gemini protokolü için terminal tarayıcısı."
+category = "web"
+source = "https://github.com/makew0rld/amfora"
+license = "GPL-3.0-only"
+executable = "amfora"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "amfora"]
+install_notes = """
+apt: sudo apt install amfora
+brew: brew install amfora
+Resmî: https://github.com/makew0rld/amfora
+"""

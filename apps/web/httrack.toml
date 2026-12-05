@@ -1,0 +1,18 @@
+id = "httrack"
+name = "HTTrack"
+description = "Web sitelerini çevrimdışı okumak için indirir."
+category = "web"
+source = "https://www.httrack.com/"
+license = "GPL-3.0-or-later"
+executable = "httrack"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "httrack"]
+install_notes = """
+pacman: sudo pacman -S httrack
+apt: sudo apt install httrack
+brew: brew install httrack
+Resmî: https://www.httrack.com/
+"""
