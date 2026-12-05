@@ -1,0 +1,17 @@
+id = "crictl"
+name = "crictl"
+description = "Kubernetes CRI çalışma zamanları için hata ayıklama CLI'ı."
+category = "containers"
+source = "https://github.com/kubernetes-sigs/cri-tools"
+license = "Apache-2.0"
+executable = "crictl"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "crictl"]
+install_notes = """
+pacman: sudo pacman -S crictl
+brew: brew install cri-tools
+Resmî: https://github.com/kubernetes-sigs/cri-tools
+"""

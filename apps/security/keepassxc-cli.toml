@@ -1,0 +1,17 @@
+id = "keepassxc-cli"
+name = "KeePassXC CLI"
+description = "KeePass veritabanlarını terminalden yönetir."
+category = "security"
+source = "https://keepassxc.org/"
+license = "GPL-3.0-only"
+executable = "keepassxc-cli"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "keepassxc"]
+install_notes = """
+pacman: sudo pacman -S keepassxc
+apt: sudo apt install keepassxc
+Resmî: https://keepassxc.org/
+"""

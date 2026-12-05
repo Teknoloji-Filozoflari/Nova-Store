@@ -112,6 +112,7 @@ SPDX_IDS = {
     "LicenseRef-NGPL",
     "LicenseRef-Proprietary",
     "LicenseRef-w3m",
+    "lsof",
     "MIT",
     "MPL-2.0",
     "NCSA",

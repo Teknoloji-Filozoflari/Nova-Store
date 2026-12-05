@@ -1,0 +1,17 @@
+id = "step-cli"
+name = "step"
+description = "Sertifika ve PKI işlemleri için smallstep CLI."
+category = "networking"
+source = "https://smallstep.com/cli/"
+license = "Apache-2.0"
+executable = "step"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "step-cli"]
+install_notes = """
+pacman: sudo pacman -S step-cli
+brew: brew install step
+Resmî: https://smallstep.com/cli/
+"""

@@ -1,0 +1,17 @@
+id = "biome"
+name = "Biome"
+description = "JavaScript/TypeScript için hızlı biçimlendirici ve linter."
+category = "development"
+source = "https://biomejs.dev/"
+license = "MIT OR Apache-2.0"
+executable = "biome"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "biome"]
+install_notes = """
+brew: brew install biome
+npm: npm install -g @biomejs/biome
+Resmî: https://biomejs.dev/
+"""

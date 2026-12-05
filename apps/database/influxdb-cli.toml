@@ -1,0 +1,16 @@
+id = "influxdb-cli"
+name = "InfluxDB CLI"
+description = "InfluxDB zaman serisi veritabanı istemcisi (influx)."
+category = "database"
+source = "https://docs.influxdata.com/influxdb/"
+license = "MIT"
+executable = "influx"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "influxdb-cli"]
+install_notes = """
+brew: brew install influxdb-cli
+Resmî: https://docs.influxdata.com/influxdb/
+"""

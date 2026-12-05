@@ -1,0 +1,16 @@
+id = "marksman"
+name = "Marksman"
+description = "Markdown için editör dil sunucusu (LSP)."
+category = "development"
+source = "https://github.com/artempyanykh/marksman"
+license = "MIT"
+executable = "marksman"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "marksman"]
+install_notes = """
+brew: brew install marksman
+Resmî: https://github.com/artempyanykh/marksman
+"""

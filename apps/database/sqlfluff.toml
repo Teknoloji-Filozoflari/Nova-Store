@@ -1,0 +1,17 @@
+id = "sqlfluff"
+name = "SQLFluff"
+description = "SQL için linter ve biçimlendirici."
+category = "database"
+source = "https://sqlfluff.com/"
+license = "MIT"
+executable = "sqlfluff"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sqlfluff"]
+install_notes = """
+brew: brew install sqlfluff
+pipx: pipx install sqlfluff
+Resmî: https://sqlfluff.com/
+"""

@@ -1,0 +1,17 @@
+id = "dmidecode"
+name = "dmidecode"
+description = "BIOS/anakart bilgilerini (DMI) okur."
+category = "system"
+source = "https://www.nongnu.org/dmidecode/"
+license = "GPL-2.0-or-later"
+executable = "dmidecode"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "dmidecode"]
+install_notes = """
+pacman: sudo pacman -S dmidecode
+apt: sudo apt install dmidecode
+Resmî: https://www.nongnu.org/dmidecode/
+"""

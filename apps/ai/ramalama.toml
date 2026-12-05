@@ -1,0 +1,17 @@
+id = "ramalama"
+name = "RamaLama"
+description = "Yerel AI modellerini konteyner içinde çalıştırır."
+category = "ai"
+source = "https://github.com/containers/ramalama"
+license = "MIT"
+executable = "ramalama"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ramalama"]
+install_notes = """
+brew: brew install ramalama
+pipx: pipx install ramalama
+Resmî: https://github.com/containers/ramalama
+"""

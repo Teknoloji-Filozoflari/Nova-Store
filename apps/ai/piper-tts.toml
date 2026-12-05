@@ -1,0 +1,19 @@
+id = "piper-tts"
+name = "Piper"
+description = "Hızlı, yerel metinden sese dönüştürücü."
+category = "ai"
+source = "https://github.com/OHF-Voice/piper1-gpl"
+license = "GPL-3.0-only"
+executable = "piper"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "piper-tts"]
+install_notes = """
+pipx: pipx install piper-tts
+Resmî: https://github.com/OHF-Voice/piper1-gpl
+"""

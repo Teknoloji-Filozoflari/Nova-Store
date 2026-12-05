@@ -1,0 +1,16 @@
+id = "kompose"
+name = "Kompose"
+description = "docker-compose dosyalarını Kubernetes kaynaklarına çevirir."
+category = "containers"
+source = "https://kompose.io/"
+license = "Apache-2.0"
+executable = "kompose"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kompose"]
+install_notes = """
+brew: brew install kompose
+Resmî: https://kompose.io/
+"""

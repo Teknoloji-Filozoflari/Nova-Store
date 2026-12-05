@@ -1,0 +1,18 @@
+id = "hurl"
+name = "Hurl"
+description = "Düz metin dosyalarıyla HTTP istekleri çalıştırır ve test eder."
+category = "development"
+source = "https://hurl.dev/"
+license = "Apache-2.0"
+executable = "hurl"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "hurl"]
+install_notes = """
+pacman: sudo pacman -S hurl
+brew: brew install hurl
+cargo: cargo install hurl
+Resmî: https://hurl.dev/
+"""

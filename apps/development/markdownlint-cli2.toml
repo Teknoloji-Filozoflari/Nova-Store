@@ -1,0 +1,17 @@
+id = "markdownlint-cli2"
+name = "markdownlint-cli2"
+description = "Markdown dosyalarını kurallara göre denetler."
+category = "development"
+source = "https://github.com/DavidAnson/markdownlint-cli2"
+license = "MIT"
+executable = "markdownlint-cli2"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "markdownlint-cli2"]
+install_notes = """
+brew: brew install markdownlint-cli2
+npm: npm install -g markdownlint-cli2
+Resmî: https://github.com/DavidAnson/markdownlint-cli2
+"""

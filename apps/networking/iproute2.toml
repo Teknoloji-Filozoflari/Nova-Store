@@ -1,0 +1,17 @@
+id = "iproute2"
+name = "iproute2 (ip, ss)"
+description = "Arayüz, yönlendirme ve soket bilgilerini gösterir."
+category = "networking"
+source = "https://wiki.linuxfoundation.org/networking/iproute2"
+license = "GPL-2.0-or-later"
+executable = "ip"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "iproute2"]
+install_notes = """
+pacman: sudo pacman -S iproute2
+apt: sudo apt install iproute2
+Resmî: https://wiki.linuxfoundation.org/networking/iproute2
+"""

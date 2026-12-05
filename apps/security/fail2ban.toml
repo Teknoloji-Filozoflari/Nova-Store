@@ -1,0 +1,17 @@
+id = "fail2ban"
+name = "Fail2ban"
+description = "Kaba kuvvet denemelerini günlüklerden tespit edip engeller."
+category = "security"
+source = "https://github.com/fail2ban/fail2ban"
+license = "GPL-2.0-only"
+executable = "fail2ban-client"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "fail2ban"]
+install_notes = """
+pacman: sudo pacman -S fail2ban
+apt: sudo apt install fail2ban
+Resmî: https://github.com/fail2ban/fail2ban
+"""

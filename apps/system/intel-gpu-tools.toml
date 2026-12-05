@@ -1,0 +1,17 @@
+id = "intel-gpu-tools"
+name = "intel_gpu_top"
+description = "Intel GPU kullanımını anlık gösterir."
+category = "system"
+source = "https://gitlab.freedesktop.org/drm/igt-gpu-tools"
+license = "MIT"
+executable = "intel_gpu_top"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "igt-gpu-tools"]
+install_notes = """
+pacman: sudo pacman -S igt-gpu-tools
+apt: sudo apt install intel-gpu-tools
+Resmî: https://gitlab.freedesktop.org/drm/igt-gpu-tools
+"""

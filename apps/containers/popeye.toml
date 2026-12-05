@@ -1,0 +1,16 @@
+id = "popeye"
+name = "Popeye"
+description = "Kubernetes kümesindeki yanlış yapılandırmaları raporlar."
+category = "containers"
+source = "https://popeyecli.io/"
+license = "Apache-2.0"
+executable = "popeye"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "popeye"]
+install_notes = """
+brew: brew install popeye
+Resmî: https://popeyecli.io/
+"""

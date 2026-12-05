@@ -1,0 +1,17 @@
+id = "ffuf"
+name = "ffuf"
+description = "Hızlı web fuzzer; dizin ve parametre keşfi."
+category = "security"
+source = "https://github.com/ffuf/ffuf"
+license = "MIT"
+executable = "ffuf"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "ffuf"]
+install_notes = """
+apt: sudo apt install ffuf
+brew: brew install ffuf
+Resmî: https://github.com/ffuf/ffuf
+"""

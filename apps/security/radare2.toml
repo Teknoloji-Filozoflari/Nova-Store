@@ -1,0 +1,18 @@
+id = "radare2"
+name = "radare2"
+description = "Tersine mühendislik ve ikili analiz çatısı."
+category = "security"
+source = "https://www.radare.org/"
+license = "LGPL-3.0-only"
+executable = "r2"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "radare2"]
+install_notes = """
+pacman: sudo pacman -S radare2
+apt: sudo apt install radare2
+brew: brew install radare2
+Resmî: https://www.radare.org/
+"""

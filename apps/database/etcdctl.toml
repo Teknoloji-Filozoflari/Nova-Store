@@ -1,0 +1,17 @@
+id = "etcdctl"
+name = "etcdctl"
+description = "etcd anahtar-değer kümesini yönetir."
+category = "database"
+source = "https://etcd.io/"
+license = "Apache-2.0"
+executable = "etcdctl"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "etcd-client"]
+install_notes = """
+apt: sudo apt install etcd-client
+brew: brew install etcd
+Resmî: https://etcd.io/
+"""

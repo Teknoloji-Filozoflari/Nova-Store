@@ -1,0 +1,17 @@
+id = "gobuster"
+name = "Gobuster"
+description = "Web dizinleri, DNS alt alan adları ve vhost keşfi."
+category = "security"
+source = "https://github.com/OJ/gobuster"
+license = "Apache-2.0"
+executable = "gobuster"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "gobuster"]
+install_notes = """
+apt: sudo apt install gobuster
+brew: brew install gobuster
+Resmî: https://github.com/OJ/gobuster
+"""

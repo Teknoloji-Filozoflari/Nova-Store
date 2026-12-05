@@ -1,0 +1,18 @@
+id = "bash-language-server"
+name = "Bash Language Server"
+description = "Bash betikleri için editör dil sunucusu (LSP)."
+category = "development"
+source = "https://github.com/bash-lsp/bash-language-server"
+license = "MIT"
+executable = "bash-language-server"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "bash-language-server"]
+install_notes = """
+pacman: sudo pacman -S bash-language-server
+brew: brew install bash-language-server
+npm: npm install -g bash-language-server
+Resmî: https://github.com/bash-lsp/bash-language-server
+"""

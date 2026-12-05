@@ -1,0 +1,17 @@
+id = "cargo-watch"
+name = "cargo-watch"
+description = "Dosya değişince cargo komutlarını yeniden çalıştırır."
+category = "development"
+source = "https://github.com/watchexec/cargo-watch"
+license = "CC0-1.0"
+executable = "cargo-watch"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "cargo-watch"]
+install_notes = """
+pacman: sudo pacman -S cargo-watch
+cargo: cargo install cargo-watch
+Resmî: https://github.com/watchexec/cargo-watch
+"""

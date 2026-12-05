@@ -1,0 +1,15 @@
+id = "whisper-cpp"
+name = "whisper.cpp"
+description = "Sesi yerelde yazıya döken konuşma tanıma aracı."
+category = "ai"
+source = "https://github.com/ggml-org/whisper.cpp"
+license = "MIT"
+executable = "whisper-cli"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Kaynaktan derleme: https://github.com/ggml-org/whisper.cpp#quick-start
+Resmî: https://github.com/ggml-org/whisper.cpp
+"""

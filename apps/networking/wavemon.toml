@@ -1,0 +1,17 @@
+id = "wavemon"
+name = "wavemon"
+description = "Kablosuz ağ sinyal ve istatistik izleyici."
+category = "networking"
+source = "https://github.com/uoaerg/wavemon"
+license = "GPL-3.0-or-later"
+executable = "wavemon"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "wavemon"]
+install_notes = """
+pacman: sudo pacman -S wavemon
+apt: sudo apt install wavemon
+Resmî: https://github.com/uoaerg/wavemon
+"""

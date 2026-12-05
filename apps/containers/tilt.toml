@@ -1,0 +1,16 @@
+id = "tilt"
+name = "Tilt"
+description = "Kubernetes için anlık yenilemeli geliştirme ortamı."
+category = "containers"
+source = "https://tilt.dev/"
+license = "Apache-2.0"
+executable = "tilt"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tilt"]
+install_notes = """
+brew: brew install tilt
+Resmî: https://tilt.dev/
+"""

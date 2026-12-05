@@ -1,0 +1,18 @@
+id = "nload"
+name = "nload"
+description = "Ağ trafiğini anlık grafikle gösterir."
+category = "networking"
+source = "https://github.com/rolandriegel/nload"
+license = "GPL-2.0-or-later"
+executable = "nload"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "nload"]
+install_notes = """
+pacman: sudo pacman -S nload
+apt: sudo apt install nload
+brew: brew install nload
+Resmî: https://github.com/rolandriegel/nload
+"""

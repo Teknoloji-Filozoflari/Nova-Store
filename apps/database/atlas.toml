@@ -1,0 +1,16 @@
+id = "atlas"
+name = "Atlas"
+description = "Veritabanı şemasını kodla yöneten göç aracı."
+category = "database"
+source = "https://atlasgo.io/"
+license = "Apache-2.0"
+executable = "atlas"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "atlas"]
+install_notes = """
+brew: brew install atlas
+Resmî: https://atlasgo.io/getting-started
+"""

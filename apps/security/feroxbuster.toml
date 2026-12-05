@@ -1,0 +1,17 @@
+id = "feroxbuster"
+name = "feroxbuster"
+description = "Rust ile yazılmış hızlı içerik keşif aracı."
+category = "security"
+source = "https://github.com/epi052/feroxbuster"
+license = "MIT"
+executable = "feroxbuster"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "feroxbuster"]
+install_notes = """
+brew: brew install feroxbuster
+cargo: cargo install feroxbuster
+Resmî: https://github.com/epi052/feroxbuster
+"""

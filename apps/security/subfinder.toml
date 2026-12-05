@@ -1,0 +1,16 @@
+id = "subfinder"
+name = "subfinder"
+description = "Pasif kaynaklardan alt alan adlarını bulur."
+category = "security"
+source = "https://github.com/projectdiscovery/subfinder"
+license = "MIT"
+executable = "subfinder"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "subfinder"]
+install_notes = """
+brew: brew install subfinder
+Resmî: https://github.com/projectdiscovery/subfinder
+"""

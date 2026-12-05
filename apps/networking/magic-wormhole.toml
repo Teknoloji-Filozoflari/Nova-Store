@@ -1,0 +1,19 @@
+id = "magic-wormhole"
+name = "Magic Wormhole"
+description = "Kısa bir kodla iki bilgisayar arasında güvenli dosya aktarır."
+category = "networking"
+source = "https://magic-wormhole.readthedocs.io/"
+license = "MIT"
+executable = "wormhole"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "magic-wormhole"]
+install_notes = """
+pacman: sudo pacman -S magic-wormhole
+apt: sudo apt install magic-wormhole
+brew: brew install magic-wormhole
+pipx: pipx install magic-wormhole
+Resmî: https://magic-wormhole.readthedocs.io/
+"""

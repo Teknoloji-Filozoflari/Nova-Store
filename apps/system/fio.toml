@@ -1,0 +1,18 @@
+id = "fio"
+name = "fio"
+description = "Disk giriş/çıkış performansını ölçer."
+category = "system"
+source = "https://github.com/axboe/fio"
+license = "GPL-2.0-only"
+executable = "fio"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "fio"]
+install_notes = """
+pacman: sudo pacman -S fio
+apt: sudo apt install fio
+brew: brew install fio
+Resmî: https://github.com/axboe/fio
+"""

@@ -1,0 +1,17 @@
+id = "lshw"
+name = "lshw"
+description = "Donanım bileşenlerinin ayrıntılı listesini verir."
+category = "system"
+source = "https://ezix.org/project/wiki/HardwareLiSter"
+license = "GPL-2.0-only"
+executable = "lshw"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "lshw"]
+install_notes = """
+pacman: sudo pacman -S lshw
+apt: sudo apt install lshw
+Resmî: https://ezix.org/project/wiki/HardwareLiSter
+"""

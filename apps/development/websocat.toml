@@ -1,0 +1,17 @@
+id = "websocat"
+name = "websocat"
+description = "WebSocket bağlantıları için netcat benzeri araç."
+category = "development"
+source = "https://github.com/vi/websocat"
+license = "MIT"
+executable = "websocat"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "websocat"]
+install_notes = """
+brew: brew install websocat
+cargo: cargo install websocat
+Resmî: https://github.com/vi/websocat
+"""

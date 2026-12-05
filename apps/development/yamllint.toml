@@ -1,0 +1,19 @@
+id = "yamllint"
+name = "yamllint"
+description = "YAML dosyalarındaki söz dizimi ve stil hatalarını bulur."
+category = "development"
+source = "https://github.com/adrienverge/yamllint"
+license = "GPL-3.0-only"
+executable = "yamllint"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "yamllint"]
+install_notes = """
+pacman: sudo pacman -S yamllint
+apt: sudo apt install yamllint
+brew: brew install yamllint
+pipx: pipx install yamllint
+Resmî: https://github.com/adrienverge/yamllint
+"""

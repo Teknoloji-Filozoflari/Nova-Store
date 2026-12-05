@@ -1,0 +1,18 @@
+id = "mariadb-client"
+name = "MariaDB istemcisi"
+description = "MariaDB/MySQL sunucularına bağlanan komut satırı istemcisi."
+category = "database"
+source = "https://mariadb.org/"
+license = "GPL-2.0-only"
+executable = "mariadb"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "mariadb-clients"]
+install_notes = """
+pacman: sudo pacman -S mariadb-clients
+apt: sudo apt install mariadb-client
+brew: brew install mariadb
+Resmî: https://mariadb.org/
+"""

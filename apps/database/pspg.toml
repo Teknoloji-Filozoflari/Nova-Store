@@ -1,0 +1,18 @@
+id = "pspg"
+name = "pspg"
+description = "psql ve mysql çıktıları için tablo dostu sayfalayıcı."
+category = "database"
+source = "https://github.com/okbob/pspg"
+license = "BSD-2-Clause"
+executable = "pspg"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "pspg"]
+install_notes = """
+pacman: sudo pacman -S pspg
+apt: sudo apt install pspg
+brew: brew install pspg
+Resmî: https://github.com/okbob/pspg
+"""
