@@ -417,6 +417,25 @@ def main() -> int:
                 Issue(APPS_DIR, f"missing category directory apps/{cat}/")
             )
 
+    # Profiles: unique ids, non-empty, every app id exists.
+    profiles_path = ROOT / "metadata" / "profiles.toml"
+    if profiles_path.exists():
+        prof_ids: set[str] = set()
+        for prof in load_toml(profiles_path).get("profiles", []):
+            pid = prof.get("id", "")
+            if not ID_RE.match(pid or "") or pid in prof_ids:
+                issues.append(Issue(profiles_path, f"invalid or duplicate profile id {pid!r}"))
+            prof_ids.add(pid)
+            for key in ("name", "description"):
+                if not prof.get(key):
+                    issues.append(Issue(profiles_path, f"profile {pid!r} needs {key}"))
+            apps = prof.get("apps") or []
+            if not apps:
+                issues.append(Issue(profiles_path, f"profile {pid!r} has no apps"))
+            for app_id in apps:
+                if app_id not in seen:
+                    issues.append(Issue(profiles_path, f"profile {pid!r}: unknown app {app_id!r}"))
+
     if issues:
         print(f"FAIL: {len(issues)} issue(s) in {len(files)} app file(s)")
         for issue in issues:

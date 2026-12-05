@@ -83,6 +83,15 @@ def main() -> int:
         print("error: no apps to publish", file=sys.stderr)
         return 1
 
+    popularity_path = ROOT / "metadata" / "popularity.json"
+    popularity = json.loads(popularity_path.read_text(encoding="utf-8")) if popularity_path.exists() else {}
+    for app in apps:
+        for key in ("stars", "installs"):
+            value = popularity.get(app["id"], {}).get(key)
+            if value is not None:
+                app[key] = value
+    profiles = tomllib.loads((ROOT / "metadata" / "profiles.toml").read_text(encoding="utf-8")).get("profiles", [])
+
     catalog = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc)
@@ -90,6 +99,7 @@ def main() -> int:
         .isoformat()
         .replace("+00:00", "Z"),
         "apps": apps,
+        "profiles": profiles,
     }
     sha = git_sha()
     if sha:

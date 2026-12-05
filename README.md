@@ -12,6 +12,8 @@ falls back to the last trusted catalog if verification fails.
 > description, upstream link). Install methods and trust classes live in those
 > TOML files — this README is a browsable index, not a second source of truth.
 
+**Kendi aracını eklemek ister misin?** [Kendi aracını ekle](docs/kendi-aracini-ekle.md) rehberine bak ya da [Araç öner](https://github.com/Teknoloji-Filozoflari/Nova-Store/issues/new?template=arac-oner.yml) formunu doldur.
+
 ## How Nova consumes the signed Release
 
 Nova’s Magaza remote client (`src/store/remote.rs`) downloads from
