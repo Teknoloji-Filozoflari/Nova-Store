@@ -1,0 +1,17 @@
+id = "nmcli"
+name = "nmcli (NetworkManager)"
+description = "Wi-Fi ve ağ bağlantılarını terminalden yönetir; nmtui içerir."
+category = "networking"
+source = "https://networkmanager.dev/"
+license = "GPL-2.0-or-later"
+executable = "nmcli"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "networkmanager"]
+install_notes = """
+pacman: sudo pacman -S networkmanager
+apt: sudo apt install network-manager
+Resmî: https://networkmanager.dev/
+"""

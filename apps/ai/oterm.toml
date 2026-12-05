@@ -1,0 +1,17 @@
+id = "oterm"
+name = "oterm"
+description = "Ollama modelleriyle sohbet için terminal arayüzü."
+category = "ai"
+source = "https://github.com/ggozad/oterm"
+license = "MIT"
+executable = "oterm"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "oterm"]
+install_notes = """
+brew: brew install oterm
+pipx: pipx install oterm
+Resmî: https://github.com/ggozad/oterm
+"""

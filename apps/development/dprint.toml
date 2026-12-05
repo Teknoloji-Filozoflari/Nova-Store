@@ -1,0 +1,17 @@
+id = "dprint"
+name = "dprint"
+description = "Birçok dil için eklentili kod biçimlendirici."
+category = "development"
+source = "https://dprint.dev/"
+license = "MIT"
+executable = "dprint"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "dprint"]
+install_notes = """
+brew: brew install dprint
+cargo: cargo install dprint
+Resmî: https://dprint.dev/
+"""

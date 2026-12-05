@@ -1,0 +1,17 @@
+id = "tlp"
+name = "TLP"
+description = "Dizüstü bilgisayarlarda pil ömrünü uzatan güç yönetimi."
+category = "system"
+source = "https://linrunner.de/tlp/"
+license = "GPL-2.0-or-later"
+executable = "tlp"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "tlp"]
+install_notes = """
+pacman: sudo pacman -S tlp
+apt: sudo apt install tlp
+Resmî: https://linrunner.de/tlp/
+"""

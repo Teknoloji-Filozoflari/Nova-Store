@@ -1,0 +1,18 @@
+id = "lynis"
+name = "Lynis"
+description = "Linux sistem güvenliğini denetler ve öneriler verir."
+category = "security"
+source = "https://cisofy.com/lynis/"
+license = "GPL-3.0-only"
+executable = "lynis"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "lynis"]
+install_notes = """
+pacman: sudo pacman -S lynis
+apt: sudo apt install lynis
+brew: brew install lynis
+Resmî: https://cisofy.com/lynis/
+"""

@@ -1,0 +1,18 @@
+id = "cargo-edit"
+name = "cargo-edit"
+description = "Cargo.toml bağımlılıklarını komutla ekler ve yükseltir."
+category = "development"
+source = "https://github.com/killercup/cargo-edit"
+license = "Apache-2.0 OR MIT"
+executable = "cargo-upgrade"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "cargo-edit"]
+install_notes = """
+pacman: sudo pacman -S cargo-edit
+brew: brew install cargo-edit
+cargo: cargo install cargo-edit
+Resmî: https://github.com/killercup/cargo-edit
+"""

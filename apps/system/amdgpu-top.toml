@@ -1,0 +1,17 @@
+id = "amdgpu-top"
+name = "amdgpu_top"
+description = "AMD GPU kullanımını ve süreçlerini gösterir."
+category = "system"
+source = "https://github.com/Umio-Yasuno/amdgpu_top"
+license = "MIT"
+executable = "amdgpu_top"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "amdgpu_top"]
+install_notes = """
+pacman: sudo pacman -S amdgpu_top
+cargo: cargo install amdgpu_top
+Resmî: https://github.com/Umio-Yasuno/amdgpu_top
+"""

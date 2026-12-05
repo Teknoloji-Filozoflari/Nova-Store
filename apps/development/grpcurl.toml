@@ -1,0 +1,16 @@
+id = "grpcurl"
+name = "grpcurl"
+description = "gRPC sunucularıyla curl benzeri konuşma aracı."
+category = "development"
+source = "https://github.com/fullstorydev/grpcurl"
+license = "MIT"
+executable = "grpcurl"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "grpcurl"]
+install_notes = """
+brew: brew install grpcurl
+Resmî: https://github.com/fullstorydev/grpcurl
+"""

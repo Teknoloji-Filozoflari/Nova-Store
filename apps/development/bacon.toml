@@ -1,0 +1,18 @@
+id = "bacon"
+name = "bacon"
+description = "Rust projelerini arka planda derleyip hataları canlı gösterir."
+category = "development"
+source = "https://dystroy.org/bacon/"
+license = "AGPL-3.0-only"
+executable = "bacon"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "bacon"]
+install_notes = """
+pacman: sudo pacman -S bacon
+brew: brew install bacon
+cargo: cargo install bacon
+Resmî: https://dystroy.org/bacon/
+"""

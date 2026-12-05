@@ -1,0 +1,16 @@
+id = "kubeconform"
+name = "kubeconform"
+description = "Kubernetes YAML dosyalarını şemaya göre doğrular."
+category = "containers"
+source = "https://github.com/yannh/kubeconform"
+license = "Apache-2.0"
+executable = "kubeconform"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kubeconform"]
+install_notes = """
+brew: brew install kubeconform
+Resmî: https://github.com/yannh/kubeconform
+"""

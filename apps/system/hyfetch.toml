@@ -1,0 +1,19 @@
+id = "hyfetch"
+name = "hyfetch"
+description = "Renk temalı sistem bilgisi aracı (neofetch çatalı)."
+category = "system"
+source = "https://github.com/hykilpikonna/hyfetch"
+license = "MIT"
+executable = "hyfetch"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "hyfetch"]
+install_notes = """
+pacman: sudo pacman -S hyfetch
+apt: sudo apt install hyfetch
+brew: brew install hyfetch
+pipx: pipx install hyfetch
+Resmî: https://github.com/hykilpikonna/hyfetch
+"""

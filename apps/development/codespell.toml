@@ -1,0 +1,19 @@
+id = "codespell"
+name = "codespell"
+description = "Kod ve belgelerdeki yaygın yazım hatalarını düzeltir."
+category = "development"
+source = "https://github.com/codespell-project/codespell"
+license = "GPL-2.0-only"
+executable = "codespell"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "codespell"]
+install_notes = """
+pacman: sudo pacman -S codespell
+apt: sudo apt install codespell
+brew: brew install codespell
+pipx: pipx install codespell
+Resmî: https://github.com/codespell-project/codespell
+"""

@@ -1,0 +1,17 @@
+id = "golangci-lint"
+name = "golangci-lint"
+description = "Go için hızlı, çok kurallı lint çalıştırıcısı."
+category = "development"
+source = "https://golangci-lint.run/"
+license = "GPL-3.0-only"
+executable = "golangci-lint"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "golangci-lint"]
+install_notes = """
+pacman: sudo pacman -S golangci-lint
+brew: brew install golangci-lint
+Resmî: https://golangci-lint.run/
+"""

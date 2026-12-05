@@ -1,0 +1,18 @@
+id = "valkey"
+name = "Valkey"
+description = "Redis uyumlu anahtar-değer deposu ve valkey-cli."
+category = "database"
+source = "https://valkey.io/"
+license = "BSD-3-Clause"
+executable = "valkey-cli"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "valkey"]
+install_notes = """
+pacman: sudo pacman -S valkey
+apt: sudo apt install valkey-tools
+brew: brew install valkey
+Resmî: https://valkey.io/
+"""

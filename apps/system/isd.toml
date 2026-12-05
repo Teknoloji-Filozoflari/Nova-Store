@@ -1,0 +1,19 @@
+id = "isd"
+name = "isd"
+description = "systemd birimlerini yönetmek için etkileşimli TUI."
+category = "system"
+source = "https://github.com/isd-project/isd"
+license = "GPL-3.0-only"
+executable = "isd"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "isd-tui"]
+install_notes = """
+pipx: pipx install isd-tui
+Resmî: https://github.com/isd-project/isd
+"""

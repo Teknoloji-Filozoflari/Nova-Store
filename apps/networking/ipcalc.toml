@@ -1,0 +1,18 @@
+id = "ipcalc"
+name = "ipcalc"
+description = "IP adresi ve alt ağ hesaplayıcı."
+category = "networking"
+source = "https://jodies.de/ipcalc"
+license = "GPL-2.0-or-later"
+executable = "ipcalc"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "ipcalc"]
+install_notes = """
+pacman: sudo pacman -S ipcalc
+apt: sudo apt install ipcalc
+brew: brew install ipcalc
+Resmî: https://jodies.de/ipcalc
+"""

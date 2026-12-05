@@ -1,0 +1,19 @@
+id = "ssh-audit"
+name = "ssh-audit"
+description = "SSH sunucu ve istemci yapılandırmasını denetler."
+category = "security"
+source = "https://github.com/jtesta/ssh-audit"
+license = "MIT"
+executable = "ssh-audit"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "ssh-audit"]
+install_notes = """
+pacman: sudo pacman -S ssh-audit
+apt: sudo apt install ssh-audit
+brew: brew install ssh-audit
+pipx: pipx install ssh-audit
+Resmî: https://github.com/jtesta/ssh-audit
+"""

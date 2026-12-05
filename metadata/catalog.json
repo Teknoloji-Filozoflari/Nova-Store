@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:08:19Z",
+  "generated_at": "2026-12-05T11:14:20Z",
   "apps": [
     {
       "id": "2048",
@@ -265,6 +265,30 @@
       "install_notes": "pacman: sudo pacman -S alsa-utils\napt: sudo apt install alsa-utils\n"
     },
     {
+      "id": "amdgpu-top",
+      "name": "amdgpu_top",
+      "description": "AMD GPU kullanımını ve süreçlerini gösterir.",
+      "category": "system",
+      "source": "https://github.com/Umio-Yasuno/amdgpu_top",
+      "license": "MIT",
+      "executable": "amdgpu_top",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "amdgpu_top"
+      ],
+      "install_notes": "pacman: sudo pacman -S amdgpu_top\ncargo: cargo install amdgpu_top\nResmî: https://github.com/Umio-Yasuno/amdgpu_top\n"
+    },
+    {
       "id": "amp",
       "name": "Amp",
       "description": "Sourcegraph'in terminal odaklı AI kodlama ajanı.",
@@ -384,6 +408,23 @@
       "install_notes": "pacman: sudo pacman -S ansible-lint\napt: sudo apt install ansible-lint\npipx: pipx install ansible-lint\nResmî: https://github.com/ansible/ansible-lint\n"
     },
     {
+      "id": "apptainer",
+      "name": "Apptainer",
+      "description": "HPC için tek dosyalık konteynerler (Singularity devamı).",
+      "category": "containers",
+      "source": "https://apptainer.org/",
+      "license": "BSD-3-Clause",
+      "executable": "apptainer",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Resmî: https://apptainer.org/docs/admin/main/installation.html\n"
+    },
+    {
       "id": "argocd",
       "name": "Argo CD CLI",
       "description": "Kubernetes için GitOps yayınlarını yönetir.",
@@ -430,6 +471,30 @@
         "aria2"
       ],
       "install_notes": "apt: sudo apt install aria2\nbrew: brew install aria2\npacman: sudo pacman -S aria2\nResmî: https://aria2.github.io/\n"
+    },
+    {
+      "id": "arp-scan",
+      "name": "arp-scan",
+      "description": "Yerel ağdaki cihazları ARP ile bulur.",
+      "category": "networking",
+      "source": "https://github.com/royhills/arp-scan",
+      "license": "GPL-3.0-or-later",
+      "executable": "arp-scan",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "arp-scan"
+      ],
+      "install_notes": "pacman: sudo pacman -S arp-scan\napt: sudo apt install arp-scan\nbrew: brew install arp-scan\nResmî: https://github.com/royhills/arp-scan\n"
     },
     {
       "id": "arttime",
@@ -613,6 +678,28 @@
       "install_notes": "cargo: cargo install atac\nbrew: brew install atac\nResmî: https://github.com/Julien-cpsn/ATAC#installation\n"
     },
     {
+      "id": "atlas",
+      "name": "Atlas",
+      "description": "Veritabanı şemasını kodla yöneten göç aracı.",
+      "category": "database",
+      "source": "https://atlasgo.io/",
+      "license": "Apache-2.0",
+      "executable": "atlas",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "atlas"
+      ],
+      "install_notes": "brew: brew install atlas\nResmî: https://atlasgo.io/getting-started\n"
+    },
+    {
       "id": "atop",
       "name": "atop",
       "description": "Gelişmiş sistem/process izleyici.",
@@ -681,6 +768,23 @@
         "@augmentcode/auggie"
       ],
       "install_notes": "npm: npm install -g @augmentcode/auggie\nResmî: https://www.augmentcode.com/\n"
+    },
+    {
+      "id": "auto-cpufreq",
+      "name": "auto-cpufreq",
+      "description": "CPU hızını ve gücünü otomatik ayarlar.",
+      "category": "system",
+      "source": "https://github.com/AdnanHodzic/auto-cpufreq",
+      "license": "LGPL-3.0-only",
+      "executable": "auto-cpufreq",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Resmî kurulum: https://github.com/AdnanHodzic/auto-cpufreq#installing-auto-cpufreq\n"
     },
     {
       "id": "autojump",
@@ -777,6 +881,30 @@
       "install_notes": "pacman: sudo pacman -S azure-cli\nResmî: https://learn.microsoft.com/cli/azure/\n"
     },
     {
+      "id": "bacon",
+      "name": "bacon",
+      "description": "Rust projelerini arka planda derleyip hataları canlı gösterir.",
+      "category": "development",
+      "source": "https://dystroy.org/bacon/",
+      "license": "AGPL-3.0-only",
+      "executable": "bacon",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "bacon"
+      ],
+      "install_notes": "pacman: sudo pacman -S bacon\nbrew: brew install bacon\ncargo: cargo install bacon\nResmî: https://dystroy.org/bacon/\n"
+    },
+    {
       "id": "bagels",
       "name": "bagels",
       "description": "Terminal gider / bütçe takip TUI'si.",
@@ -846,6 +974,30 @@
         "bash"
       ],
       "install_notes": "pacman: sudo pacman -S bash\napt: sudo apt install bash\nbrew: brew install bash\nResmî: https://www.gnu.org/software/bash/\n"
+    },
+    {
+      "id": "bash-language-server",
+      "name": "Bash Language Server",
+      "description": "Bash betikleri için editör dil sunucusu (LSP).",
+      "category": "development",
+      "source": "https://github.com/bash-lsp/bash-language-server",
+      "license": "MIT",
+      "executable": "bash-language-server",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "bash-language-server"
+      ],
+      "install_notes": "pacman: sudo pacman -S bash-language-server\nbrew: brew install bash-language-server\nnpm: npm install -g bash-language-server\nResmî: https://github.com/bash-lsp/bash-language-server\n"
     },
     {
       "id": "bashtop",
@@ -1015,6 +1167,76 @@
       "install_notes": "cargo: cargo install binsider\nResmî: https://binsider.dev/\n"
     },
     {
+      "id": "binwalk",
+      "name": "binwalk",
+      "description": "Firmware ve ikili dosyalarda gömülü verileri bulur.",
+      "category": "security",
+      "source": "https://github.com/ReFirmLabs/binwalk",
+      "license": "MIT",
+      "executable": "binwalk",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "binwalk"
+      ],
+      "install_notes": "pacman: sudo pacman -S binwalk\napt: sudo apt install binwalk\nbrew: brew install binwalk\nResmî: https://github.com/ReFirmLabs/binwalk\n"
+    },
+    {
+      "id": "biome",
+      "name": "Biome",
+      "description": "JavaScript/TypeScript için hızlı biçimlendirici ve linter.",
+      "category": "development",
+      "source": "https://biomejs.dev/",
+      "license": "MIT OR Apache-2.0",
+      "executable": "biome",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "biome"
+      ],
+      "install_notes": "brew: brew install biome\nnpm: npm install -g @biomejs/biome\nResmî: https://biomejs.dev/\n"
+    },
+    {
+      "id": "bitwarden-cli",
+      "name": "Bitwarden CLI",
+      "description": "Bitwarden parola kasasına terminalden erişim.",
+      "category": "security",
+      "source": "https://bitwarden.com/help/cli/",
+      "license": "GPL-3.0-only",
+      "executable": "bw",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "bitwarden-cli"
+      ],
+      "install_notes": "pacman: sudo pacman -S bitwarden-cli\nbrew: brew install bitwarden-cli\nnpm: npm install -g @bitwarden/cli\nResmî: https://bitwarden.com/help/cli/\n"
+    },
+    {
       "id": "black",
       "name": "black",
       "description": "Kararsız Python biçimlendirici.",
@@ -1156,6 +1378,47 @@
         "bottom"
       ],
       "install_notes": "cargo: cargo install bottom\nbrew: brew install bottom\nResmî: https://github.com/ClementTsang/bottom#installation\n"
+    },
+    {
+      "id": "bpftop",
+      "name": "bpftop",
+      "description": "Çalışan eBPF programlarının performansını izler.",
+      "category": "system",
+      "source": "https://github.com/Netflix/bpftop",
+      "license": "Apache-2.0",
+      "executable": "bpftop",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Hazır ikili: https://github.com/Netflix/bpftop/releases\nResmî: https://github.com/Netflix/bpftop\n"
+    },
+    {
+      "id": "bpftrace",
+      "name": "bpftrace",
+      "description": "eBPF ile çekirdek ve uygulama izleme dili.",
+      "category": "development",
+      "source": "https://bpftrace.org/",
+      "license": "Apache-2.0",
+      "executable": "bpftrace",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "bpftrace"
+      ],
+      "install_notes": "pacman: sudo pacman -S bpftrace\napt: sudo apt install bpftrace\nResmî: https://bpftrace.org/\n"
     },
     {
       "id": "bpytop",
@@ -1490,6 +1753,30 @@
       "install_notes": "brew: brew install carapace\nResmî: https://carapace.sh/\n"
     },
     {
+      "id": "cargo-audit",
+      "name": "cargo-audit",
+      "description": "Rust bağımlılıklarındaki güvenlik açıklarını denetler.",
+      "category": "development",
+      "source": "https://rustsec.org/",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "cargo-audit",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "cargo-audit"
+      ],
+      "install_notes": "pacman: sudo pacman -S cargo-audit\nbrew: brew install cargo-audit\ncargo: cargo install cargo-audit\nResmî: https://rustsec.org/\n"
+    },
+    {
       "id": "cargo-binstall",
       "name": "cargo-binstall",
       "description": "Rust araçlarını derlemeden hazır ikiliyle kurar.",
@@ -1510,6 +1797,78 @@
         "cargo-binstall"
       ],
       "install_notes": "brew: brew install cargo-binstall\ncargo: cargo install cargo-binstall\nResmî: https://github.com/cargo-bins/cargo-binstall\n"
+    },
+    {
+      "id": "cargo-edit",
+      "name": "cargo-edit",
+      "description": "Cargo.toml bağımlılıklarını komutla ekler ve yükseltir.",
+      "category": "development",
+      "source": "https://github.com/killercup/cargo-edit",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "cargo-upgrade",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "cargo-edit"
+      ],
+      "install_notes": "pacman: sudo pacman -S cargo-edit\nbrew: brew install cargo-edit\ncargo: cargo install cargo-edit\nResmî: https://github.com/killercup/cargo-edit\n"
+    },
+    {
+      "id": "cargo-nextest",
+      "name": "cargo-nextest",
+      "description": "Rust testlerini daha hızlı ve okunaklı çalıştırır.",
+      "category": "development",
+      "source": "https://nexte.st/",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "cargo-nextest",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "cargo-nextest"
+      ],
+      "install_notes": "pacman: sudo pacman -S cargo-nextest\nbrew: brew install cargo-nextest\ncargo: cargo install cargo-nextest\nResmî: https://nexte.st/\n"
+    },
+    {
+      "id": "cargo-watch",
+      "name": "cargo-watch",
+      "description": "Dosya değişince cargo komutlarını yeniden çalıştırır.",
+      "category": "development",
+      "source": "https://github.com/watchexec/cargo-watch",
+      "license": "CC0-1.0",
+      "executable": "cargo-watch",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "cargo-watch"
+      ],
+      "install_notes": "pacman: sudo pacman -S cargo-watch\ncargo: cargo install cargo-watch\nResmî: https://github.com/watchexec/cargo-watch\n"
     },
     {
       "id": "catimg",
@@ -1763,6 +2122,28 @@
       "install_notes": "pacman: sudo pacman -S cheat\nbrew: brew install cheat\nResmî: https://github.com/cheat/cheat\n"
     },
     {
+      "id": "checkov",
+      "name": "Checkov",
+      "description": "Terraform, Kubernetes ve Dockerfile güvenlik taraması.",
+      "category": "security",
+      "source": "https://www.checkov.io/",
+      "license": "Apache-2.0",
+      "executable": "checkov",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "checkov"
+      ],
+      "install_notes": "brew: brew install checkov\npipx: pipx install checkov\nResmî: https://www.checkov.io/\n"
+    },
+    {
       "id": "chess-tui",
       "name": "chess-tui",
       "description": "Terminal satranç arayüzü.",
@@ -1833,6 +2214,54 @@
       "install_notes": "cargo: cargo install choose\nbrew: brew install choose-rust\nResmî: https://github.com/theryangeary/choose\n"
     },
     {
+      "id": "clamav",
+      "name": "ClamAV",
+      "description": "Açık kaynak virüs tarayıcı.",
+      "category": "security",
+      "source": "https://www.clamav.net/",
+      "license": "GPL-2.0-only",
+      "executable": "clamscan",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "clamav"
+      ],
+      "install_notes": "pacman: sudo pacman -S clamav\napt: sudo apt install clamav\nbrew: brew install clamav\nResmî: https://www.clamav.net/\n"
+    },
+    {
+      "id": "clang-format",
+      "name": "clang-format",
+      "description": "C/C++/Java/JS kodunu biçimlendirir.",
+      "category": "development",
+      "source": "https://clang.llvm.org/docs/ClangFormat.html",
+      "license": "Apache-2.0",
+      "executable": "clang-format",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "clang"
+      ],
+      "install_notes": "pacman: sudo pacman -S clang\napt: sudo apt install clang-format\nbrew: brew install clang-format\nResmî: https://clang.llvm.org/docs/ClangFormat.html\n"
+    },
+    {
       "id": "clangd",
       "name": "clangd",
       "description": "C/C++ dil sunucusu.",
@@ -1879,6 +2308,23 @@
         "@anthropic-ai/claude-code"
       ],
       "install_notes": "npm: npm install -g @anthropic-ai/claude-code\nResmî: https://code.claude.com/\n"
+    },
+    {
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "description": "Analitik veritabanı ve clickhouse-client istemcisi.",
+      "category": "database",
+      "source": "https://clickhouse.com/",
+      "license": "Apache-2.0",
+      "executable": "clickhouse",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Resmî: https://clickhouse.com/docs/install\n"
     },
     {
       "id": "clifm",
@@ -2025,6 +2471,30 @@
       "install_notes": "apt: sudo apt install cmus\nbrew: brew install cmus\npacman: sudo pacman -S cmus\nResmî: https://github.com/cmus/cmus\n"
     },
     {
+      "id": "codespell",
+      "name": "codespell",
+      "description": "Kod ve belgelerdeki yaygın yazım hatalarını düzeltir.",
+      "category": "development",
+      "source": "https://github.com/codespell-project/codespell",
+      "license": "GPL-2.0-only",
+      "executable": "codespell",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "codespell"
+      ],
+      "install_notes": "pacman: sudo pacman -S codespell\napt: sudo apt install codespell\nbrew: brew install codespell\npipx: pipx install codespell\nResmî: https://github.com/codespell-project/codespell\n"
+    },
+    {
       "id": "codex",
       "name": "Codex",
       "description": "OpenAI'nin terminal tabanlı kodlama ajanı.",
@@ -2095,6 +2565,30 @@
         "@continuedev/cli"
       ],
       "install_notes": "npm: npm i -g @continuedev/cli\nResmî: https://docs.continue.dev/\n"
+    },
+    {
+      "id": "copilot-cli",
+      "name": "GitHub Copilot CLI",
+      "description": "GitHub Copilot'un terminal kodlama ajanı.",
+      "category": "ai",
+      "source": "https://github.com/github/copilot-cli",
+      "license": "LicenseRef-Proprietary",
+      "executable": "copilot",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "@github/copilot"
+      ],
+      "install_notes": "npm: npm install -g @github/copilot\nResmî: https://github.com/github/copilot-cli\n"
     },
     {
       "id": "cosign",
@@ -2169,6 +2663,52 @@
       "install_notes": "pacman: sudo pacman -S cowsay\napt: sudo apt install cowsay\nbrew: brew install cowsay\n"
     },
     {
+      "id": "cpufetch",
+      "name": "cpufetch",
+      "description": "İşlemci bilgisini logolu, güzel bir çıktıyla gösterir.",
+      "category": "system",
+      "source": "https://github.com/Dr-Noob/cpufetch",
+      "license": "GPL-2.0-only",
+      "executable": "cpufetch",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "cpufetch"
+      ],
+      "install_notes": "pacman: sudo pacman -S cpufetch\napt: sudo apt install cpufetch\nbrew: brew install cpufetch\nResmî: https://github.com/Dr-Noob/cpufetch\n"
+    },
+    {
+      "id": "crane",
+      "name": "crane",
+      "description": "Konteyner imajlarını kayıt defterinde inceler ve kopyalar.",
+      "category": "containers",
+      "source": "https://github.com/google/go-containerregistry",
+      "license": "Apache-2.0",
+      "executable": "crane",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "crane"
+      ],
+      "install_notes": "brew: brew install crane\nResmî: https://github.com/google/go-containerregistry\n"
+    },
+    {
       "id": "crawl",
       "name": "Dungeon Crawl Stone Soup",
       "description": "Roguelike macera (crawl).",
@@ -2191,6 +2731,30 @@
         "crawl"
       ],
       "install_notes": "pacman: sudo pacman -S crawl\napt: sudo apt install crawl\nResmî: https://crawl.develz.org/\n"
+    },
+    {
+      "id": "crictl",
+      "name": "crictl",
+      "description": "Kubernetes CRI çalışma zamanları için hata ayıklama CLI'ı.",
+      "category": "containers",
+      "source": "https://github.com/kubernetes-sigs/cri-tools",
+      "license": "Apache-2.0",
+      "executable": "crictl",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "crictl"
+      ],
+      "install_notes": "pacman: sudo pacman -S crictl\nbrew: brew install cri-tools\nResmî: https://github.com/kubernetes-sigs/cri-tools\n"
     },
     {
       "id": "croc",
@@ -2430,6 +2994,28 @@
       "install_notes": "brew: brew install dblab\nResmî: https://github.com/danvergara/dblab\n"
     },
     {
+      "id": "dbmate",
+      "name": "dbmate",
+      "description": "Dilden bağımsız veritabanı göç (migration) aracı.",
+      "category": "database",
+      "source": "https://github.com/amacneil/dbmate",
+      "license": "MIT",
+      "executable": "dbmate",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dbmate"
+      ],
+      "install_notes": "brew: brew install dbmate\nnpm: npm install -g dbmate\nResmî: https://github.com/amacneil/dbmate\n"
+    },
+    {
       "id": "ddgr",
       "name": "ddgr",
       "description": "DuckDuckGo komut satırı arama aracı.",
@@ -2476,6 +3062,30 @@
         "git-delta"
       ],
       "install_notes": "brew: brew install git-delta\ncargo: cargo install git-delta\napt: sudo apt install git-delta\npacman: sudo pacman -S git-delta\nResmî: https://github.com/dandavison/delta#installation\n"
+    },
+    {
+      "id": "delve",
+      "name": "Delve",
+      "description": "Go programları için hata ayıklayıcı (dlv).",
+      "category": "development",
+      "source": "https://github.com/go-delve/delve",
+      "license": "MIT",
+      "executable": "dlv",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "delve"
+      ],
+      "install_notes": "pacman: sudo pacman -S delve\napt: sudo apt install delve\nbrew: brew install delve\nResmî: https://github.com/go-delve/delve\n"
     },
     {
       "id": "deno",
@@ -2541,6 +3151,23 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "Resmî: https://www.jetify.com/docs/devbox/installing_devbox/\n"
+    },
+    {
+      "id": "devpod",
+      "name": "DevPod",
+      "description": "Herhangi bir altyapıda devcontainer geliştirme ortamları.",
+      "category": "containers",
+      "source": "https://devpod.sh/",
+      "license": "MPL-2.0",
+      "executable": "devpod",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Hazır ikili: https://github.com/loft-sh/devpod/releases\nResmî: https://devpod.sh/\n"
     },
     {
       "id": "dhex",
@@ -2760,6 +3387,30 @@
       "install_notes": "brew: brew install dive\nResmî: https://github.com/wagoodman/dive#installation\n"
     },
     {
+      "id": "dmidecode",
+      "name": "dmidecode",
+      "description": "BIOS/anakart bilgilerini (DMI) okur.",
+      "category": "system",
+      "source": "https://www.nongnu.org/dmidecode/",
+      "license": "GPL-2.0-or-later",
+      "executable": "dmidecode",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "dmidecode"
+      ],
+      "install_notes": "pacman: sudo pacman -S dmidecode\napt: sudo apt install dmidecode\nResmî: https://www.nongnu.org/dmidecode/\n"
+    },
+    {
       "id": "docker",
       "name": "docker",
       "description": "Docker Engine CLI istemcisi.",
@@ -2806,6 +3457,23 @@
         "docker-compose"
       ],
       "install_notes": "pacman: sudo pacman -S docker-compose\napt: sudo apt install docker-compose-v2\nResmî: https://docs.docker.com/compose/\n"
+    },
+    {
+      "id": "dockle",
+      "name": "Dockle",
+      "description": "Konteyner imajlarını güvenlik en iyi uygulamalarına göre denetler.",
+      "category": "containers",
+      "source": "https://github.com/goodwithtech/dockle",
+      "license": "Apache-2.0",
+      "executable": "dockle",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Hazır paketler (.deb/.rpm): https://github.com/goodwithtech/dockle/releases\nResmî: https://github.com/goodwithtech/dockle\n"
     },
     {
       "id": "dockly",
@@ -2926,6 +3594,28 @@
       }
     },
     {
+      "id": "dprint",
+      "name": "dprint",
+      "description": "Birçok dil için eklentili kod biçimlendirici.",
+      "category": "development",
+      "source": "https://dprint.dev/",
+      "license": "MIT",
+      "executable": "dprint",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dprint"
+      ],
+      "install_notes": "brew: brew install dprint\ncargo: cargo install dprint\nResmî: https://dprint.dev/\n"
+    },
+    {
       "id": "dry",
       "name": "dry",
       "description": "Docker ve Docker Swarm için terminal yöneticisi.",
@@ -2990,6 +3680,28 @@
         "dua-cli"
       ],
       "install_notes": "pacman: sudo pacman -S dua-cli\ncargo: cargo install dua-cli\nResmî: https://github.com/Byron/dua-cli\n"
+    },
+    {
+      "id": "duckdb",
+      "name": "DuckDB",
+      "description": "Gömülü analitik veritabanı; CSV/Parquet üzerinde SQL.",
+      "category": "database",
+      "source": "https://duckdb.org/",
+      "license": "MIT",
+      "executable": "duckdb",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "duckdb"
+      ],
+      "install_notes": "brew: brew install duckdb\nResmî: https://duckdb.org/\n"
     },
     {
       "id": "ducker",
@@ -3222,6 +3934,29 @@
       "install_notes": "brew: brew install eksctl\nResmî: https://eksctl.io/\n"
     },
     {
+      "id": "elia",
+      "name": "Elia",
+      "description": "Klavye odaklı terminal LLM sohbet uygulaması.",
+      "category": "ai",
+      "source": "https://github.com/darrenburns/elia",
+      "license": "Apache-2.0",
+      "executable": "elia",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "elia-chat"
+      ],
+      "install_notes": "pipx: pipx install elia-chat\nResmî: https://github.com/darrenburns/elia\n"
+    },
+    {
       "id": "elinks",
       "name": "elinks",
       "description": "Gelişmiş metin web tarayıcı.",
@@ -3366,6 +4101,30 @@
       "install_notes": "npm: npm install -g eslint\nResmî: https://eslint.org/\n"
     },
     {
+      "id": "etcdctl",
+      "name": "etcdctl",
+      "description": "etcd anahtar-değer kümesini yönetir.",
+      "category": "database",
+      "source": "https://etcd.io/",
+      "license": "Apache-2.0",
+      "executable": "etcdctl",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "etcd-client"
+      ],
+      "install_notes": "apt: sudo apt install etcd-client\nbrew: brew install etcd\nResmî: https://etcd.io/\n"
+    },
+    {
       "id": "euporie",
       "name": "euporie",
       "description": "Terminalde Jupyter notebook istemcisi.",
@@ -3473,6 +4232,30 @@
         "fabric"
       ],
       "install_notes": "pacman: sudo pacman -S fabric\nResmî: https://github.com/danielmiessler/fabric\n"
+    },
+    {
+      "id": "fail2ban",
+      "name": "Fail2ban",
+      "description": "Kaba kuvvet denemelerini günlüklerden tespit edip engeller.",
+      "category": "security",
+      "source": "https://github.com/fail2ban/fail2ban",
+      "license": "GPL-2.0-only",
+      "executable": "fail2ban-client",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "fail2ban"
+      ],
+      "install_notes": "pacman: sudo pacman -S fail2ban\napt: sudo apt install fail2ban\nResmî: https://github.com/fail2ban/fail2ban\n"
     },
     {
       "id": "far2l",
@@ -3622,6 +4405,28 @@
       }
     },
     {
+      "id": "feroxbuster",
+      "name": "feroxbuster",
+      "description": "Rust ile yazılmış hızlı içerik keşif aracı.",
+      "category": "security",
+      "source": "https://github.com/epi052/feroxbuster",
+      "license": "MIT",
+      "executable": "feroxbuster",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "feroxbuster"
+      ],
+      "install_notes": "brew: brew install feroxbuster\ncargo: cargo install feroxbuster\nResmî: https://github.com/epi052/feroxbuster\n"
+    },
+    {
       "id": "fff",
       "name": "fff",
       "description": "Basit ve hızlı dosya yöneticisi.",
@@ -3670,6 +4475,30 @@
       "install_notes": "apt: sudo apt install ffmpeg\nbrew: brew install ffmpeg\npacman: sudo pacman -S ffmpeg\nResmî: https://ffmpeg.org/download.html\n"
     },
     {
+      "id": "ffuf",
+      "name": "ffuf",
+      "description": "Hızlı web fuzzer; dizin ve parametre keşfi.",
+      "category": "security",
+      "source": "https://github.com/ffuf/ffuf",
+      "license": "MIT",
+      "executable": "ffuf",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "ffuf"
+      ],
+      "install_notes": "apt: sudo apt install ffuf\nbrew: brew install ffuf\nResmî: https://github.com/ffuf/ffuf\n"
+    },
+    {
       "id": "figlet",
       "name": "figlet",
       "description": "ASCII banner üretici.",
@@ -3692,6 +4521,30 @@
         "figlet"
       ],
       "install_notes": "pacman: sudo pacman -S figlet\napt: sudo apt install figlet\nbrew: brew install figlet\n"
+    },
+    {
+      "id": "fio",
+      "name": "fio",
+      "description": "Disk giriş/çıkış performansını ölçer.",
+      "category": "system",
+      "source": "https://github.com/axboe/fio",
+      "license": "GPL-2.0-only",
+      "executable": "fio",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "fio"
+      ],
+      "install_notes": "pacman: sudo pacman -S fio\napt: sudo apt install fio\nbrew: brew install fio\nResmî: https://github.com/axboe/fio\n"
     },
     {
       "id": "fish",
@@ -4483,6 +5336,30 @@
       "install_notes": "cargo: cargo install --locked gobang\nResmî: https://github.com/TaKO8Ki/gobang#installation\n"
     },
     {
+      "id": "gobuster",
+      "name": "Gobuster",
+      "description": "Web dizinleri, DNS alt alan adları ve vhost keşfi.",
+      "category": "security",
+      "source": "https://github.com/OJ/gobuster",
+      "license": "Apache-2.0",
+      "executable": "gobuster",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "gobuster"
+      ],
+      "install_notes": "apt: sudo apt install gobuster\nbrew: brew install gobuster\nResmî: https://github.com/OJ/gobuster\n"
+    },
+    {
       "id": "goful",
       "name": "goful",
       "description": "Go ile yazılmış TUI dosya yöneticisi.",
@@ -4498,6 +5375,30 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "go: go install github.com/anmitsu/goful@latest\nResmî: https://github.com/anmitsu/goful\n"
+    },
+    {
+      "id": "golangci-lint",
+      "name": "golangci-lint",
+      "description": "Go için hızlı, çok kurallı lint çalıştırıcısı.",
+      "category": "development",
+      "source": "https://golangci-lint.run/",
+      "license": "GPL-3.0-only",
+      "executable": "golangci-lint",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "golangci-lint"
+      ],
+      "install_notes": "pacman: sudo pacman -S golangci-lint\nbrew: brew install golangci-lint\nResmî: https://golangci-lint.run/\n"
     },
     {
       "id": "gomuks",
@@ -4679,6 +5580,29 @@
       "install_notes": "brew: brew install gping\ncargo: cargo install gping\nResmî: https://github.com/orf/gping#installation\n"
     },
     {
+      "id": "gptme",
+      "name": "gptme",
+      "description": "Terminalde kod çalıştırabilen kişisel AI asistanı.",
+      "category": "ai",
+      "source": "https://github.com/gptme/gptme",
+      "license": "MIT",
+      "executable": "gptme",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "gptme"
+      ],
+      "install_notes": "pipx: pipx install gptme\nResmî: https://github.com/gptme/gptme\n"
+    },
+    {
       "id": "greed",
       "name": "Greed",
       "description": "Sayı yiyen terminal oyunu.",
@@ -4701,6 +5625,28 @@
         "greed"
       ],
       "install_notes": "pacman: sudo pacman -S greed\napt: sudo apt install greed\n"
+    },
+    {
+      "id": "grpcurl",
+      "name": "grpcurl",
+      "description": "gRPC sunucularıyla curl benzeri konuşma aracı.",
+      "category": "development",
+      "source": "https://github.com/fullstorydev/grpcurl",
+      "license": "MIT",
+      "executable": "grpcurl",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "grpcurl"
+      ],
+      "install_notes": "brew: brew install grpcurl\nResmî: https://github.com/fullstorydev/grpcurl\n"
     },
     {
       "id": "grype",
@@ -5007,6 +5953,30 @@
       "install_notes": "pacman: sudo pacman -S hexedit\napt: sudo apt install hexedit\nResmî: http://rigaux.org/hexedit.html\n"
     },
     {
+      "id": "hexyl",
+      "name": "hexyl",
+      "description": "Renkli hex görüntüleyici.",
+      "category": "development",
+      "source": "https://github.com/sharkdp/hexyl",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "hexyl",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "hexyl"
+      ],
+      "install_notes": "pacman: sudo pacman -S hexyl\napt: sudo apt install hexyl\nbrew: brew install hexyl\ncargo: cargo install hexyl\nResmî: https://github.com/sharkdp/hexyl\n"
+    },
+    {
       "id": "himalaya",
       "name": "himalaya",
       "description": "E-posta için CLI; MUA ile birlikte kullanılabilir.",
@@ -5190,6 +6160,50 @@
       "install_notes": "brew: brew install httpie\npipx: pipx install httpie\napt: sudo apt install httpie\npacman: sudo pacman -S httpie\nResmî: https://httpie.io/docs/cli/installation\n"
     },
     {
+      "id": "httpstat",
+      "name": "httpstat",
+      "description": "curl isteğinin aşamalarını zamanlarıyla gösterir.",
+      "category": "networking",
+      "source": "https://github.com/reorx/httpstat",
+      "license": "MIT",
+      "executable": "httpstat",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "httpstat"
+      ],
+      "install_notes": "brew: brew install httpstat\npipx: pipx install httpstat\nResmî: https://github.com/reorx/httpstat\n"
+    },
+    {
+      "id": "httpx-pd",
+      "name": "httpx (ProjectDiscovery)",
+      "description": "Çok sayıda web sunucusunu hızlıca yoklar.",
+      "category": "security",
+      "source": "https://github.com/projectdiscovery/httpx",
+      "license": "MIT",
+      "executable": "httpx",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "httpx"
+      ],
+      "install_notes": "brew: brew install httpx\nResmî: https://github.com/projectdiscovery/httpx\n"
+    },
+    {
       "id": "hunter",
       "name": "hunter",
       "description": "Rust ile yazılmış hızlı dosya yöneticisi.",
@@ -5211,6 +6225,30 @@
         "hunter"
       ],
       "install_notes": "cargo: cargo install hunter\nResmî: https://github.com/rabite0/hunter\n"
+    },
+    {
+      "id": "hurl",
+      "name": "Hurl",
+      "description": "Düz metin dosyalarıyla HTTP istekleri çalıştırır ve test eder.",
+      "category": "development",
+      "source": "https://hurl.dev/",
+      "license": "Apache-2.0",
+      "executable": "hurl",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "hurl"
+      ],
+      "install_notes": "pacman: sudo pacman -S hurl\nbrew: brew install hurl\ncargo: cargo install hurl\nResmî: https://hurl.dev/\n"
     },
     {
       "id": "hwatch",
@@ -5236,6 +6274,30 @@
       "install_notes": "cargo: cargo install hwatch\nbrew: brew install hwatch\nResmî: https://github.com/black-desk/hwatch\n"
     },
     {
+      "id": "hwinfo",
+      "name": "hwinfo",
+      "description": "Donanım bilgisini ayrıntılı olarak sorgular.",
+      "category": "system",
+      "source": "https://github.com/openSUSE/hwinfo",
+      "license": "GPL-2.0-only",
+      "executable": "hwinfo",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "hwinfo"
+      ],
+      "install_notes": "pacman: sudo pacman -S hwinfo\napt: sudo apt install hwinfo\nResmî: https://github.com/openSUSE/hwinfo\n"
+    },
+    {
       "id": "hydra",
       "name": "hydra",
       "description": "Ağ oturum açma denetleyici.",
@@ -5258,6 +6320,30 @@
         "hydra"
       ],
       "install_notes": "pacman: sudo pacman -S hydra\napt: sudo apt install hydra\n"
+    },
+    {
+      "id": "hyfetch",
+      "name": "hyfetch",
+      "description": "Renk temalı sistem bilgisi aracı (neofetch çatalı).",
+      "category": "system",
+      "source": "https://github.com/hykilpikonna/hyfetch",
+      "license": "MIT",
+      "executable": "hyfetch",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "hyfetch"
+      ],
+      "install_notes": "pacman: sudo pacman -S hyfetch\napt: sudo apt install hyfetch\nbrew: brew install hyfetch\npipx: pipx install hyfetch\nResmî: https://github.com/hykilpikonna/hyfetch\n"
     },
     {
       "id": "hyperfine",
@@ -5429,6 +6515,52 @@
       "install_notes": "pacman: sudo pacman -S impala\nResmî: https://github.com/pythops/impala\n"
     },
     {
+      "id": "incus",
+      "name": "Incus",
+      "description": "Sistem konteynerleri ve sanal makineler yöneticisi (LXD devamı).",
+      "category": "containers",
+      "source": "https://linuxcontainers.org/incus/",
+      "license": "Apache-2.0",
+      "executable": "incus",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "incus"
+      ],
+      "install_notes": "pacman: sudo pacman -S incus\napt: sudo apt install incus\nResmî: https://linuxcontainers.org/incus/\n"
+    },
+    {
+      "id": "influxdb-cli",
+      "name": "InfluxDB CLI",
+      "description": "InfluxDB zaman serisi veritabanı istemcisi (influx).",
+      "category": "database",
+      "source": "https://docs.influxdata.com/influxdb/",
+      "license": "MIT",
+      "executable": "influx",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "influxdb-cli"
+      ],
+      "install_notes": "brew: brew install influxdb-cli\nResmî: https://docs.influxdata.com/influxdb/\n"
+    },
+    {
       "id": "infracost",
       "name": "Infracost",
       "description": "Terraform değişikliklerinin bulut maliyetini önceden hesaplar.",
@@ -5449,6 +6581,30 @@
         "infracost"
       ],
       "install_notes": "brew: brew install infracost\nResmî: https://www.infracost.io/\n"
+    },
+    {
+      "id": "intel-gpu-tools",
+      "name": "intel_gpu_top",
+      "description": "Intel GPU kullanımını anlık gösterir.",
+      "category": "system",
+      "source": "https://gitlab.freedesktop.org/drm/igt-gpu-tools",
+      "license": "MIT",
+      "executable": "intel_gpu_top",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "igt-gpu-tools"
+      ],
+      "install_notes": "pacman: sudo pacman -S igt-gpu-tools\napt: sudo apt install intel-gpu-tools\nResmî: https://gitlab.freedesktop.org/drm/igt-gpu-tools\n"
     },
     {
       "id": "inxi",
@@ -5499,6 +6655,30 @@
       "install_notes": "pacman: sudo pacman -S iotop\napt: sudo apt install iotop\nResmî: https://github.com/Tomas-M/iotop\n"
     },
     {
+      "id": "ipcalc",
+      "name": "ipcalc",
+      "description": "IP adresi ve alt ağ hesaplayıcı.",
+      "category": "networking",
+      "source": "https://jodies.de/ipcalc",
+      "license": "GPL-2.0-or-later",
+      "executable": "ipcalc",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "ipcalc"
+      ],
+      "install_notes": "pacman: sudo pacman -S ipcalc\napt: sudo apt install ipcalc\nbrew: brew install ipcalc\nResmî: https://jodies.de/ipcalc\n"
+    },
+    {
       "id": "iperf3",
       "name": "iperf3",
       "description": "Ağ performans ölçümü.",
@@ -5521,6 +6701,30 @@
         "iperf3"
       ],
       "install_notes": "pacman: sudo pacman -S iperf3\napt: sudo apt install iperf3\nbrew: brew install iperf3\n"
+    },
+    {
+      "id": "iproute2",
+      "name": "iproute2 (ip, ss)",
+      "description": "Arayüz, yönlendirme ve soket bilgilerini gösterir.",
+      "category": "networking",
+      "source": "https://wiki.linuxfoundation.org/networking/iproute2",
+      "license": "GPL-2.0-or-later",
+      "executable": "ip",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "iproute2"
+      ],
+      "install_notes": "pacman: sudo pacman -S iproute2\napt: sudo apt install iproute2\nResmî: https://wiki.linuxfoundation.org/networking/iproute2\n"
     },
     {
       "id": "iredis",
@@ -5568,6 +6772,29 @@
         "irssi"
       ],
       "install_notes": "apt: sudo apt install irssi\nbrew: brew install irssi\npacman: sudo pacman -S irssi\nResmî: https://irssi.org/download/\n"
+    },
+    {
+      "id": "isd",
+      "name": "isd",
+      "description": "systemd birimlerini yönetmek için etkileşimli TUI.",
+      "category": "system",
+      "source": "https://github.com/isd-project/isd",
+      "license": "GPL-3.0-only",
+      "executable": "isd",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "isd-tui"
+      ],
+      "install_notes": "pipx: pipx install isd-tui\nResmî: https://github.com/isd-project/isd\n"
     },
     {
       "id": "isync",
@@ -5831,6 +7058,28 @@
       "install_notes": "cargo: cargo install just\nbrew: brew install just\napt: sudo apt install just\npacman: sudo pacman -S just\nResmî: https://github.com/casey/just#installation\n"
     },
     {
+      "id": "k3d",
+      "name": "k3d",
+      "description": "Docker içinde hafif k3s Kubernetes kümeleri kurar.",
+      "category": "containers",
+      "source": "https://k3d.io/",
+      "license": "MIT",
+      "executable": "k3d",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "k3d"
+      ],
+      "install_notes": "brew: brew install k3d\nResmî: https://k3d.io/\n"
+    },
+    {
       "id": "k6",
       "name": "k6",
       "description": "JavaScript ile yazılan yük ve performans testleri çalıştırır.",
@@ -5949,6 +7198,30 @@
       "install_notes": "cargo: cargo install kdash\nbrew: brew install kdash\nResmî: https://github.com/kdash-rs/kdash\n"
     },
     {
+      "id": "keepassxc-cli",
+      "name": "KeePassXC CLI",
+      "description": "KeePass veritabanlarını terminalden yönetir.",
+      "category": "security",
+      "source": "https://keepassxc.org/",
+      "license": "GPL-3.0-only",
+      "executable": "keepassxc-cli",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "keepassxc"
+      ],
+      "install_notes": "pacman: sudo pacman -S keepassxc\napt: sudo apt install keepassxc\nResmî: https://keepassxc.org/\n"
+    },
+    {
       "id": "khal",
       "name": "khal",
       "description": "CalDAV tabanlı komut satırı takvim uygulaması.",
@@ -6044,6 +7317,28 @@
       "install_notes": "cargo: cargo install kmon\nbrew: brew install kmon\nResmî: https://github.com/orhun/kmon#installation\n"
     },
     {
+      "id": "kompose",
+      "name": "Kompose",
+      "description": "docker-compose dosyalarını Kubernetes kaynaklarına çevirir.",
+      "category": "containers",
+      "source": "https://kompose.io/",
+      "license": "Apache-2.0",
+      "executable": "kompose",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kompose"
+      ],
+      "install_notes": "brew: brew install kompose\nResmî: https://kompose.io/\n"
+    },
+    {
       "id": "ktop",
       "name": "ktop",
       "description": "Kubernetes için top benzeri izleyici.",
@@ -6059,6 +7354,50 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "go: go install github.com/vladimirvivien/ktop@latest\nResmî: https://github.com/vladimirvivien/ktop\n"
+    },
+    {
+      "id": "kubecolor",
+      "name": "kubecolor",
+      "description": "kubectl çıktısını renklendirir.",
+      "category": "containers",
+      "source": "https://github.com/kubecolor/kubecolor",
+      "license": "MIT",
+      "executable": "kubecolor",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kubecolor"
+      ],
+      "install_notes": "brew: brew install kubecolor\nResmî: https://github.com/kubecolor/kubecolor\n"
+    },
+    {
+      "id": "kubeconform",
+      "name": "kubeconform",
+      "description": "Kubernetes YAML dosyalarını şemaya göre doğrular.",
+      "category": "containers",
+      "source": "https://github.com/yannh/kubeconform",
+      "license": "Apache-2.0",
+      "executable": "kubeconform",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kubeconform"
+      ],
+      "install_notes": "brew: brew install kubeconform\nResmî: https://github.com/yannh/kubeconform\n"
     },
     {
       "id": "kubectl",
@@ -6153,6 +7492,28 @@
       "install_notes": "brew: brew install kubeseal\nResmî: https://github.com/bitnami-labs/sealed-secrets\n"
     },
     {
+      "id": "kubeshark",
+      "name": "Kubeshark",
+      "description": "Kubernetes ağ trafiğini canlı izler (Wireshark benzeri).",
+      "category": "containers",
+      "source": "https://kubeshark.co/",
+      "license": "Apache-2.0",
+      "executable": "kubeshark",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kubeshark"
+      ],
+      "install_notes": "brew: brew install kubeshark\nResmî: https://kubeshark.co/\n"
+    },
+    {
       "id": "kubetui",
       "name": "kubetui",
       "description": "Kubernetes kaynakları için TUI.",
@@ -6174,6 +7535,28 @@
         "kubetui"
       ],
       "install_notes": "cargo: cargo install kubetui\nResmî: https://github.com/sarub0b0/kubetui\n"
+    },
+    {
+      "id": "kubie",
+      "name": "kubie",
+      "description": "Kubernetes bağlam ve namespace'leri arasında güvenli geçiş.",
+      "category": "containers",
+      "source": "https://github.com/sbstp/kubie",
+      "license": "Zlib",
+      "executable": "kubie",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kubie"
+      ],
+      "install_notes": "brew: brew install kubie\ncargo: cargo install kubie\nResmî: https://github.com/sbstp/kubie\n"
     },
     {
       "id": "kustomize",
@@ -6498,6 +7881,28 @@
       "install_notes": "pipx: pipx install litecli\nResmî: https://litecli.com/\n"
     },
     {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "description": "Yerel LLM modellerini CPU/GPU üzerinde çalıştırır (llama-cli).",
+      "category": "ai",
+      "source": "https://github.com/ggml-org/llama.cpp",
+      "license": "MIT",
+      "executable": "llama-cli",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "llama.cpp"
+      ],
+      "install_notes": "brew: brew install llama.cpp\nResmî: https://github.com/ggml-org/llama.cpp\n"
+    },
+    {
       "id": "lldb",
       "name": "lldb",
       "description": "LLVM hata ayıklayıcı.",
@@ -6710,6 +8115,54 @@
       "install_notes": "pacman: sudo pacman -S lsd\nResmî: https://github.com/lsd-rs/lsd\n"
     },
     {
+      "id": "lshw",
+      "name": "lshw",
+      "description": "Donanım bileşenlerinin ayrıntılı listesini verir.",
+      "category": "system",
+      "source": "https://ezix.org/project/wiki/HardwareLiSter",
+      "license": "GPL-2.0-only",
+      "executable": "lshw",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "lshw"
+      ],
+      "install_notes": "pacman: sudo pacman -S lshw\napt: sudo apt install lshw\nResmî: https://ezix.org/project/wiki/HardwareLiSter\n"
+    },
+    {
+      "id": "lsof",
+      "name": "lsof",
+      "description": "Hangi sürecin hangi dosya ve portu açtığını listeler.",
+      "category": "system",
+      "source": "https://github.com/lsof-org/lsof",
+      "license": "lsof",
+      "executable": "lsof",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "lsof"
+      ],
+      "install_notes": "pacman: sudo pacman -S lsof\napt: sudo apt install lsof\nbrew: brew install lsof\nResmî: https://github.com/lsof-org/lsof\n"
+    },
+    {
       "id": "ltrace",
       "name": "ltrace",
       "description": "Kütüphane çağrısı izleyici.",
@@ -6732,6 +8185,54 @@
         "ltrace"
       ],
       "install_notes": "pacman: sudo pacman -S ltrace\napt: sudo apt install ltrace\n"
+    },
+    {
+      "id": "lua-language-server",
+      "name": "Lua Language Server",
+      "description": "Lua için editör dil sunucusu (LSP).",
+      "category": "development",
+      "source": "https://luals.github.io/",
+      "license": "MIT",
+      "executable": "lua-language-server",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "lua-language-server"
+      ],
+      "install_notes": "pacman: sudo pacman -S lua-language-server\nbrew: brew install lua-language-server\nResmî: https://luals.github.io/\n"
+    },
+    {
+      "id": "lynis",
+      "name": "Lynis",
+      "description": "Linux sistem güvenliğini denetler ve öneriler verir.",
+      "category": "security",
+      "source": "https://cisofy.com/lynis/",
+      "license": "GPL-3.0-only",
+      "executable": "lynis",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "lynis"
+      ],
+      "install_notes": "pacman: sudo pacman -S lynis\napt: sudo apt install lynis\nbrew: brew install lynis\nResmî: https://cisofy.com/lynis/\n"
     },
     {
       "id": "lynx",
@@ -6780,6 +8281,98 @@
         "macchina"
       ],
       "install_notes": "pacman: sudo pacman -S macchina\ncargo: cargo install macchina\nResmî: https://github.com/Macchina-CLI/macchina\n"
+    },
+    {
+      "id": "magic-wormhole",
+      "name": "Magic Wormhole",
+      "description": "Kısa bir kodla iki bilgisayar arasında güvenli dosya aktarır.",
+      "category": "networking",
+      "source": "https://magic-wormhole.readthedocs.io/",
+      "license": "MIT",
+      "executable": "wormhole",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "magic-wormhole"
+      ],
+      "install_notes": "pacman: sudo pacman -S magic-wormhole\napt: sudo apt install magic-wormhole\nbrew: brew install magic-wormhole\npipx: pipx install magic-wormhole\nResmî: https://magic-wormhole.readthedocs.io/\n"
+    },
+    {
+      "id": "mariadb-client",
+      "name": "MariaDB istemcisi",
+      "description": "MariaDB/MySQL sunucularına bağlanan komut satırı istemcisi.",
+      "category": "database",
+      "source": "https://mariadb.org/",
+      "license": "GPL-2.0-only",
+      "executable": "mariadb",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "mariadb-clients"
+      ],
+      "install_notes": "pacman: sudo pacman -S mariadb-clients\napt: sudo apt install mariadb-client\nbrew: brew install mariadb\nResmî: https://mariadb.org/\n"
+    },
+    {
+      "id": "markdownlint-cli2",
+      "name": "markdownlint-cli2",
+      "description": "Markdown dosyalarını kurallara göre denetler.",
+      "category": "development",
+      "source": "https://github.com/DavidAnson/markdownlint-cli2",
+      "license": "MIT",
+      "executable": "markdownlint-cli2",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "markdownlint-cli2"
+      ],
+      "install_notes": "brew: brew install markdownlint-cli2\nnpm: npm install -g markdownlint-cli2\nResmî: https://github.com/DavidAnson/markdownlint-cli2\n"
+    },
+    {
+      "id": "marksman",
+      "name": "Marksman",
+      "description": "Markdown için editör dil sunucusu (LSP).",
+      "category": "development",
+      "source": "https://github.com/artempyanykh/marksman",
+      "license": "MIT",
+      "executable": "marksman",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "marksman"
+      ],
+      "install_notes": "brew: brew install marksman\nResmî: https://github.com/artempyanykh/marksman\n"
     },
     {
       "id": "masscan",
@@ -7908,6 +9501,30 @@
       "install_notes": "apt: sudo apt install newsboat\nbrew: brew install newsboat\npacman: sudo pacman -S newsboat\nResmî: https://newsboat.org/\n"
     },
     {
+      "id": "ngrep",
+      "name": "ngrep",
+      "description": "Ağ paketlerinde grep benzeri arama.",
+      "category": "networking",
+      "source": "https://github.com/jpr5/ngrep",
+      "license": "BSD-3-Clause",
+      "executable": "ngrep",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "ngrep"
+      ],
+      "install_notes": "pacman: sudo pacman -S ngrep\napt: sudo apt install ngrep\nbrew: brew install ngrep\nResmî: https://github.com/jpr5/ngrep\n"
+    },
+    {
       "id": "nikto",
       "name": "nikto",
       "description": "Web sunucu tarayıcı.",
@@ -8004,6 +9621,30 @@
       "install_notes": "pacman: sudo pacman -S nix\napt: sudo apt install nix-bin\nResmî betik: https://nixos.org/download/\n"
     },
     {
+      "id": "nload",
+      "name": "nload",
+      "description": "Ağ trafiğini anlık grafikle gösterir.",
+      "category": "networking",
+      "source": "https://github.com/rolandriegel/nload",
+      "license": "GPL-2.0-or-later",
+      "executable": "nload",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "nload"
+      ],
+      "install_notes": "pacman: sudo pacman -S nload\napt: sudo apt install nload\nbrew: brew install nload\nResmî: https://github.com/rolandriegel/nload\n"
+    },
+    {
       "id": "nmap",
       "name": "nmap",
       "description": "Ağ keşif ve güvenlik tarama aracı.",
@@ -8050,6 +9691,30 @@
         "nmap"
       ],
       "install_notes": "pacman: sudo pacman -S nmap\napt: sudo apt install ncat\n"
+    },
+    {
+      "id": "nmcli",
+      "name": "nmcli (NetworkManager)",
+      "description": "Wi-Fi ve ağ bağlantılarını terminalden yönetir; nmtui içerir.",
+      "category": "networking",
+      "source": "https://networkmanager.dev/",
+      "license": "GPL-2.0-or-later",
+      "executable": "nmcli",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "networkmanager"
+      ],
+      "install_notes": "pacman: sudo pacman -S networkmanager\napt: sudo apt install network-manager\nResmî: https://networkmanager.dev/\n"
     },
     {
       "id": "nmon",
@@ -8261,6 +9926,53 @@
         "nushell"
       ],
       "install_notes": "pacman: sudo pacman -S nushell\nbrew: brew install nushell\ncargo: cargo install nu\nResmî: https://www.nushell.sh/\n"
+    },
+    {
+      "id": "nvitop",
+      "name": "nvitop",
+      "description": "NVIDIA GPU süreçleri için etkileşimli izleyici.",
+      "category": "system",
+      "source": "https://github.com/XuehaiPan/nvitop",
+      "license": "Apache-2.0",
+      "executable": "nvitop",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "nvitop"
+      ],
+      "install_notes": "pipx: pipx install nvitop\nResmî: https://github.com/XuehaiPan/nvitop\n"
+    },
+    {
+      "id": "nvme-cli",
+      "name": "nvme-cli",
+      "description": "NVMe diskleri yönetir ve sağlık bilgisini gösterir.",
+      "category": "system",
+      "source": "https://github.com/linux-nvme/nvme-cli",
+      "license": "GPL-2.0-only",
+      "executable": "nvme",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "nvme-cli"
+      ],
+      "install_notes": "pacman: sudo pacman -S nvme-cli\napt: sudo apt install nvme-cli\nResmî: https://github.com/linux-nvme/nvme-cli\n"
     },
     {
       "id": "nvtop",
@@ -8663,6 +10375,28 @@
       }
     },
     {
+      "id": "oterm",
+      "name": "oterm",
+      "description": "Ollama modelleriyle sohbet için terminal arayüzü.",
+      "category": "ai",
+      "source": "https://github.com/ggozad/oterm",
+      "license": "MIT",
+      "executable": "oterm",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "oterm"
+      ],
+      "install_notes": "brew: brew install oterm\npipx: pipx install oterm\nResmî: https://github.com/ggozad/oterm\n"
+    },
+    {
       "id": "ouch",
       "name": "ouch",
       "description": "Arşiv sıkıştırma / açma için kullanıcı dostu CLI.",
@@ -8951,6 +10685,23 @@
       "install_notes": "pacman: sudo pacman -S perf\napt: sudo apt install linux-tools-generic\n"
     },
     {
+      "id": "pfetch",
+      "name": "pfetch",
+      "description": "Çok küçük ve hızlı sistem bilgisi betiği.",
+      "category": "system",
+      "source": "https://github.com/dylanaraps/pfetch",
+      "license": "MIT",
+      "executable": "pfetch",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Kaynak: https://github.com/Un1q32/pfetch\nResmî: https://github.com/dylanaraps/pfetch\n"
+    },
+    {
       "id": "pg-activity",
       "name": "pg_activity",
       "description": "PostgreSQL sunucu etkinliğini izleyen etkileşimli terminal aracı (Dalibo). Çalışan, bekleyen ve bloke eden sorguları canlı listeler; CPU/bellek/IO, TPS, kilitler ve geçici dosya boyutunu gösterir. Sorguları iptal veya sonlandırabilir; CSV çıktısı, profiller (narrow/wide/minimal) ve AWS RDS seçenekleri vardır. Yerel veya uzak bağlantı; tam sistem bilgisi için postgres kullanıcısı önerilir.",
@@ -8995,6 +10746,29 @@
         "pgcli"
       ],
       "install_notes": "pipx: pipx install pgcli\nbrew: brew install pgcli\nResmî: https://www.pgcli.com/\n"
+    },
+    {
+      "id": "piper-tts",
+      "name": "Piper",
+      "description": "Hızlı, yerel metinden sese dönüştürücü.",
+      "category": "ai",
+      "source": "https://github.com/OHF-Voice/piper1-gpl",
+      "license": "GPL-3.0-only",
+      "executable": "piper",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "piper-tts"
+      ],
+      "install_notes": "pipx: pipx install piper-tts\nResmî: https://github.com/OHF-Voice/piper1-gpl\n"
     },
     {
       "id": "pipes-sh",
@@ -9242,6 +11016,28 @@
       "release": {
         "repo": "charmbracelet/pop"
       }
+    },
+    {
+      "id": "popeye",
+      "name": "Popeye",
+      "description": "Kubernetes kümesindeki yanlış yapılandırmaları raporlar.",
+      "category": "containers",
+      "source": "https://popeyecli.io/",
+      "license": "Apache-2.0",
+      "executable": "popeye",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "popeye"
+      ],
+      "install_notes": "brew: brew install popeye\nResmî: https://popeyecli.io/\n"
     },
     {
       "id": "poppler",
@@ -9503,6 +11299,30 @@
       }
     },
     {
+      "id": "pspg",
+      "name": "pspg",
+      "description": "psql ve mysql çıktıları için tablo dostu sayfalayıcı.",
+      "category": "database",
+      "source": "https://github.com/okbob/pspg",
+      "license": "BSD-2-Clause",
+      "executable": "pspg",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "pspg"
+      ],
+      "install_notes": "pacman: sudo pacman -S pspg\napt: sudo apt install pspg\nbrew: brew install pspg\nResmî: https://github.com/okbob/pspg\n"
+    },
+    {
       "id": "psql",
       "name": "psql",
       "description": "PostgreSQL etkileşimli terminal.",
@@ -9671,6 +11491,28 @@
       "install_notes": "npm: npm install -g pyright\npipx: pipx install pyright\nResmî: https://github.com/microsoft/pyright\n"
     },
     {
+      "id": "q-dns",
+      "name": "q",
+      "description": "DoH, DoT ve DoQ destekli DNS sorgu aracı.",
+      "category": "networking",
+      "source": "https://github.com/natesales/q",
+      "license": "GPL-3.0-only",
+      "executable": "q",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "q"
+      ],
+      "install_notes": "brew: brew install q\nResmî: https://github.com/natesales/q\n"
+    },
+    {
       "id": "qpdf",
       "name": "qpdf",
       "description": "PDF dönüştürme ve onarım.",
@@ -9743,6 +11585,30 @@
       "install_notes": "npm: npm install -g @qwen-code/qwen-code\nResmî: https://github.com/QwenLM/qwen-code\n"
     },
     {
+      "id": "radare2",
+      "name": "radare2",
+      "description": "Tersine mühendislik ve ikili analiz çatısı.",
+      "category": "security",
+      "source": "https://www.radare.org/",
+      "license": "LGPL-3.0-only",
+      "executable": "r2",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "radare2"
+      ],
+      "install_notes": "pacman: sudo pacman -S radare2\napt: sudo apt install radare2\nbrew: brew install radare2\nResmî: https://www.radare.org/\n"
+    },
+    {
       "id": "rainfrog",
       "name": "rainfrog",
       "description": "Postgres, MySQL ve SQLite için veritabanı TUI.",
@@ -9764,6 +11630,28 @@
         "rainfrog"
       ],
       "install_notes": "cargo: cargo install rainfrog\nbrew: brew install rainfrog\nResmî: https://github.com/achristmascarl/rainfrog#installation\n"
+    },
+    {
+      "id": "ramalama",
+      "name": "RamaLama",
+      "description": "Yerel AI modellerini konteyner içinde çalıştırır.",
+      "category": "ai",
+      "source": "https://github.com/containers/ramalama",
+      "license": "MIT",
+      "executable": "ramalama",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ramalama"
+      ],
+      "install_notes": "brew: brew install ramalama\npipx: pipx install ramalama\nResmî: https://github.com/containers/ramalama\n"
     },
     {
       "id": "ranger",
@@ -10065,6 +11953,30 @@
         "asset_pattern": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz",
         "checksum_asset_pattern": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz.sha256"
       }
+    },
+    {
+      "id": "rkhunter",
+      "name": "rkhunter",
+      "description": "Rootkit ve şüpheli değişiklik tarayıcı.",
+      "category": "security",
+      "source": "https://rkhunter.sourceforge.net/",
+      "license": "GPL-2.0-or-later",
+      "executable": "rkhunter",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "rkhunter"
+      ],
+      "install_notes": "apt: sudo apt install rkhunter\nResmî: https://rkhunter.sourceforge.net/\n"
     },
     {
       "id": "rmlint",
@@ -10750,6 +12662,28 @@
       "install_notes": "Resmî kurulum: https://github.com/AsamK/signal-cli#installation"
     },
     {
+      "id": "skaffold",
+      "name": "Skaffold",
+      "description": "Kubernetes uygulamalarını derle-yayınla döngüsünde otomatikleştirir.",
+      "category": "containers",
+      "source": "https://skaffold.dev/",
+      "license": "Apache-2.0",
+      "executable": "skaffold",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "skaffold"
+      ],
+      "install_notes": "brew: brew install skaffold\nResmî: https://skaffold.dev/\n"
+    },
+    {
       "id": "skate",
       "name": "skate",
       "description": "Kişisel anahtar-değer deposu (Charm).",
@@ -10895,6 +12829,30 @@
       "install_notes": "pacman: sudo pacman -S slumber\nResmî: https://github.com/LucasPickering/slumber\n"
     },
     {
+      "id": "smartmontools",
+      "name": "smartmontools",
+      "description": "Disklerin S.M.A.R.T. sağlık bilgisini okur (smartctl).",
+      "category": "system",
+      "source": "https://www.smartmontools.org/",
+      "license": "GPL-2.0-or-later",
+      "executable": "smartctl",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "smartmontools"
+      ],
+      "install_notes": "pacman: sudo pacman -S smartmontools\napt: sudo apt install smartmontools\nbrew: brew install smartmontools\nResmî: https://www.smartmontools.org/\n"
+    },
+    {
       "id": "snapd",
       "name": "snap",
       "description": "Canonical'ın Snap paketlerini kuran sistem servisi.",
@@ -11037,6 +12995,28 @@
       "install_notes": "pacman: sudo pacman -S speedtest-cli\npipx: pipx install speedtest-cli\napt: sudo apt install speedtest-cli\n"
     },
     {
+      "id": "sqlfluff",
+      "name": "SQLFluff",
+      "description": "SQL için linter ve biçimlendirici.",
+      "category": "database",
+      "source": "https://sqlfluff.com/",
+      "license": "MIT",
+      "executable": "sqlfluff",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sqlfluff"
+      ],
+      "install_notes": "brew: brew install sqlfluff\npipx: pipx install sqlfluff\nResmî: https://sqlfluff.com/\n"
+    },
+    {
       "id": "sqlite-utils",
       "name": "sqlite-utils",
       "description": "SQLite CLI yardımcıları.",
@@ -11108,6 +13088,30 @@
       "install_notes": "pacman: sudo pacman -S sqlmap\napt: sudo apt install sqlmap\nResmî: https://sqlmap.org/\n"
     },
     {
+      "id": "ssh-audit",
+      "name": "ssh-audit",
+      "description": "SSH sunucu ve istemci yapılandırmasını denetler.",
+      "category": "security",
+      "source": "https://github.com/jtesta/ssh-audit",
+      "license": "MIT",
+      "executable": "ssh-audit",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "ssh-audit"
+      ],
+      "install_notes": "pacman: sudo pacman -S ssh-audit\napt: sudo apt install ssh-audit\nbrew: brew install ssh-audit\npipx: pipx install ssh-audit\nResmî: https://github.com/jtesta/ssh-audit\n"
+    },
+    {
       "id": "starship",
       "name": "Starship",
       "description": "Hızlı, özelleştirilebilir kabuk istemi.",
@@ -11128,6 +13132,30 @@
         "starship"
       ],
       "install_notes": "curl: curl -sS https://starship.rs/install.sh | sh\nbrew: brew install starship\nResmî: https://starship.rs/guide/#%F0%9F%9A%80-installation\n"
+    },
+    {
+      "id": "step-cli",
+      "name": "step",
+      "description": "Sertifika ve PKI işlemleri için smallstep CLI.",
+      "category": "networking",
+      "source": "https://smallstep.com/cli/",
+      "license": "Apache-2.0",
+      "executable": "step",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "step-cli"
+      ],
+      "install_notes": "pacman: sudo pacman -S step-cli\nbrew: brew install step\nResmî: https://smallstep.com/cli/\n"
     },
     {
       "id": "stern",
@@ -11178,6 +13206,30 @@
       "install_notes": "pacman: sudo pacman -S strace\napt: sudo apt install strace\n"
     },
     {
+      "id": "stress-ng",
+      "name": "stress-ng",
+      "description": "CPU, bellek ve diskte yük testi yapar.",
+      "category": "system",
+      "source": "https://github.com/ColinIanKing/stress-ng",
+      "license": "GPL-2.0-or-later",
+      "executable": "stress-ng",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "stress-ng"
+      ],
+      "install_notes": "pacman: sudo pacman -S stress-ng\napt: sudo apt install stress-ng\nbrew: brew install stress-ng\nResmî: https://github.com/ColinIanKing/stress-ng\n"
+    },
+    {
       "id": "stu",
       "name": "stu",
       "description": "Amazon S3 tarayıcı TUI'si.",
@@ -11200,6 +13252,52 @@
         "stu"
       ],
       "install_notes": "brew: brew install stu\ncargo: cargo install stu\nResmî: https://github.com/lusingander/stu\n"
+    },
+    {
+      "id": "stylua",
+      "name": "StyLua",
+      "description": "Lua kodunu biçimlendirir.",
+      "category": "development",
+      "source": "https://github.com/JohnnyMorganz/StyLua",
+      "license": "MPL-2.0",
+      "executable": "stylua",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "stylua"
+      ],
+      "install_notes": "pacman: sudo pacman -S stylua\nbrew: brew install stylua\ncargo: cargo install stylua\nResmî: https://github.com/JohnnyMorganz/StyLua\n"
+    },
+    {
+      "id": "subfinder",
+      "name": "subfinder",
+      "description": "Pasif kaynaklardan alt alan adlarını bulur.",
+      "category": "security",
+      "source": "https://github.com/projectdiscovery/subfinder",
+      "license": "MIT",
+      "executable": "subfinder",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "subfinder"
+      ],
+      "install_notes": "brew: brew install subfinder\nResmî: https://github.com/projectdiscovery/subfinder\n"
     },
     {
       "id": "superfile",
@@ -11246,6 +13344,30 @@
         "syft"
       ],
       "install_notes": "pacman: sudo pacman -S syft\nbrew: brew install syft\nResmî: https://github.com/anchore/syft\n"
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "description": "Cihazlar arasında sürekli dosya eşitleme.",
+      "category": "networking",
+      "source": "https://syncthing.net/",
+      "license": "MPL-2.0",
+      "executable": "syncthing",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "syncthing"
+      ],
+      "install_notes": "pacman: sudo pacman -S syncthing\napt: sudo apt install syncthing\nbrew: brew install syncthing\nResmî: https://syncthing.net/\n"
     },
     {
       "id": "sysdig",
@@ -11359,6 +13481,30 @@
         "tailscale"
       ],
       "install_notes": "pacman: sudo pacman -S tailscale\nServis: tailscaled systemd servisi (tailscaled.service) arka planda çalışır; systemctl status tailscaled ile izlenir.\nYönetici izni: tailscale up, tailscale set ve tailscale down komutları sudo gerektirir.\nİlk bağlantı: sudo tailscale up komutu kimlik doğrulama URL'sini yazdırır; tarayıcıda açıp tailnet'e giriş yapın ve cihazın admin konsolundaki Machines sayfasında göründüğünü doğrulayın.\nDurum: tailscale status ve tailscale ip komutlarıyla kontrol edilir.\ntun çekirdek modülü gerekir; eksikse sudo modprobe tun ile yükleyin.\nDebian/Ubuntu ve RHEL: https://pkgs.tailscale.com/stable/#linux (resmî betik: curl -fsSL https://tailscale.com/install.sh | sh)\nResmî: https://tailscale.com/docs/install/linux\n"
+    },
+    {
+      "id": "taplo",
+      "name": "Taplo",
+      "description": "TOML dosyalarını biçimlendirir ve doğrular.",
+      "category": "development",
+      "source": "https://taplo.tamasfe.dev/",
+      "license": "MIT",
+      "executable": "taplo",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "taplo-cli"
+      ],
+      "install_notes": "pacman: sudo pacman -S taplo-cli\nbrew: brew install taplo\ncargo: cargo install taplo-cli\nResmî: https://taplo.tamasfe.dev/\n"
     },
     {
       "id": "task",
@@ -11718,6 +13864,30 @@
       "install_notes": "pacman: sudo pacman -S terragrunt\nbrew: brew install terragrunt\nResmî: https://terragrunt.gruntwork.io/\n"
     },
     {
+      "id": "testssl",
+      "name": "testssl.sh",
+      "description": "Sunucunun TLS/SSL yapılandırmasını test eder.",
+      "category": "security",
+      "source": "https://testssl.sh/",
+      "license": "GPL-2.0-only",
+      "executable": "testssl",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "testssl.sh"
+      ],
+      "install_notes": "pacman: sudo pacman -S testssl.sh\napt: sudo apt install testssl.sh\nbrew: brew install testssl\nResmî: https://testssl.sh/\n"
+    },
+    {
       "id": "tflint",
       "name": "TFLint",
       "description": "Terraform dosyalarındaki hataları ve kötü kullanımları bulur.",
@@ -11905,6 +14075,28 @@
       "install_notes": "pacman: sudo pacman -S tilde\napt: sudo apt install tilde\nResmî: https://os.ghalkes.nl/tilde/\n"
     },
     {
+      "id": "tilt",
+      "name": "Tilt",
+      "description": "Kubernetes için anlık yenilemeli geliştirme ortamı.",
+      "category": "containers",
+      "source": "https://tilt.dev/",
+      "license": "Apache-2.0",
+      "executable": "tilt",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tilt"
+      ],
+      "install_notes": "brew: brew install tilt\nResmî: https://tilt.dev/\n"
+    },
+    {
       "id": "timewarrior",
       "name": "timew",
       "description": "Zaman takibi (Timewarrior).",
@@ -12023,6 +14215,30 @@
         "tldr"
       ],
       "install_notes": "npm: npm install -g tldr\npipx: pipx install tldr\nbrew: brew install tldr\napt: sudo apt install tldr\npacman: sudo pacman -S tldr\nResmî: https://github.com/tldr-pages/tldr#install\n"
+    },
+    {
+      "id": "tlp",
+      "name": "TLP",
+      "description": "Dizüstü bilgisayarlarda pil ömrünü uzatan güç yönetimi.",
+      "category": "system",
+      "source": "https://linrunner.de/tlp/",
+      "license": "GPL-2.0-or-later",
+      "executable": "tlp",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "tlp"
+      ],
+      "install_notes": "pacman: sudo pacman -S tlp\napt: sudo apt install tlp\nResmî: https://linrunner.de/tlp/\n"
     },
     {
       "id": "tmux",
@@ -12355,6 +14571,28 @@
       "install_notes": "brew: brew install trivy\nResmî: https://trivy.dev/latest/getting-started/installation/\n"
     },
     {
+      "id": "trufflehog",
+      "name": "TruffleHog",
+      "description": "Depolarda ve dosyalarda sızmış gizli anahtarları bulur.",
+      "category": "security",
+      "source": "https://github.com/trufflesecurity/trufflehog",
+      "license": "AGPL-3.0-only",
+      "executable": "trufflehog",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "trufflehog"
+      ],
+      "install_notes": "brew: brew install trufflehog\nResmî: https://github.com/trufflesecurity/trufflehog\n"
+    },
+    {
       "id": "tts",
       "name": "tts",
       "description": "Coqui TTS komut satırı ses sentezi.",
@@ -12520,6 +14758,30 @@
       "install_notes": "pacman: sudo pacman -S typespeed\napt: sudo apt install typespeed\n"
     },
     {
+      "id": "typos",
+      "name": "typos",
+      "description": "Kaynak koddaki yazım hatalarını hızlıca bulur.",
+      "category": "development",
+      "source": "https://github.com/crate-ci/typos",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "typos",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "typos"
+      ],
+      "install_notes": "pacman: sudo pacman -S typos\nbrew: brew install typos-cli\ncargo: cargo install typos-cli\nResmî: https://github.com/crate-ci/typos\n"
+    },
+    {
       "id": "unimatrix",
       "name": "unimatrix",
       "description": "Unicode Matrix yağmuru.",
@@ -12678,6 +14940,28 @@
       "install_notes": "pacman: sudo pacman -S vagrant\nResmî: https://www.vagrantup.com/\n"
     },
     {
+      "id": "vale",
+      "name": "Vale",
+      "description": "Yazı stil rehberine göre metin denetleyicisi.",
+      "category": "development",
+      "source": "https://vale.sh/",
+      "license": "MIT",
+      "executable": "vale",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "vale"
+      ],
+      "install_notes": "brew: brew install vale\nResmî: https://vale.sh/\n"
+    },
+    {
       "id": "valgrind",
       "name": "valgrind",
       "description": "Bellek hata dedektörü.",
@@ -12700,6 +14984,30 @@
         "valgrind"
       ],
       "install_notes": "pacman: sudo pacman -S valgrind\napt: sudo apt install valgrind\n"
+    },
+    {
+      "id": "valkey",
+      "name": "Valkey",
+      "description": "Redis uyumlu anahtar-değer deposu ve valkey-cli.",
+      "category": "database",
+      "source": "https://valkey.io/",
+      "license": "BSD-3-Clause",
+      "executable": "valkey-cli",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "valkey"
+      ],
+      "install_notes": "pacman: sudo pacman -S valkey\napt: sudo apt install valkey-tools\nbrew: brew install valkey\nResmî: https://valkey.io/\n"
     },
     {
       "id": "vault",
@@ -13126,6 +15434,52 @@
       "install_notes": "pipx: pipx install watson-time-tracker\npacman: AUR watson\nResmî: https://github.com/TailorDev/Watson\n"
     },
     {
+      "id": "wavemon",
+      "name": "wavemon",
+      "description": "Kablosuz ağ sinyal ve istatistik izleyici.",
+      "category": "networking",
+      "source": "https://github.com/uoaerg/wavemon",
+      "license": "GPL-3.0-or-later",
+      "executable": "wavemon",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "wavemon"
+      ],
+      "install_notes": "pacman: sudo pacman -S wavemon\napt: sudo apt install wavemon\nResmî: https://github.com/uoaerg/wavemon\n"
+    },
+    {
+      "id": "websocat",
+      "name": "websocat",
+      "description": "WebSocket bağlantıları için netcat benzeri araç.",
+      "category": "development",
+      "source": "https://github.com/vi/websocat",
+      "license": "MIT",
+      "executable": "websocat",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "websocat"
+      ],
+      "install_notes": "brew: brew install websocat\ncargo: cargo install websocat\nResmî: https://github.com/vi/websocat\n"
+    },
+    {
       "id": "weechat",
       "name": "WeeChat",
       "description": "Hafif ve genişletilebilir IRC / sohbet istemcisi.",
@@ -13196,6 +15550,23 @@
         "when"
       ],
       "install_notes": "pacman: sudo pacman -S when\nResmî: https://github.com/bcg/when\n"
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "description": "Sesi yerelde yazıya döken konuşma tanıma aracı.",
+      "category": "ai",
+      "source": "https://github.com/ggml-org/whisper.cpp",
+      "license": "MIT",
+      "executable": "whisper-cli",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "Kaynaktan derleme: https://github.com/ggml-org/whisper.cpp#quick-start\nResmî: https://github.com/ggml-org/whisper.cpp\n"
     },
     {
       "id": "whois",
@@ -13488,6 +15859,30 @@
       }
     },
     {
+      "id": "yamllint",
+      "name": "yamllint",
+      "description": "YAML dosyalarındaki söz dizimi ve stil hatalarını bulur.",
+      "category": "development",
+      "source": "https://github.com/adrienverge/yamllint",
+      "license": "GPL-3.0-only",
+      "executable": "yamllint",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "yamllint"
+      ],
+      "install_notes": "pacman: sudo pacman -S yamllint\napt: sudo apt install yamllint\nbrew: brew install yamllint\npipx: pipx install yamllint\nResmî: https://github.com/adrienverge/yamllint\n"
+    },
+    {
       "id": "yapf",
       "name": "yapf",
       "description": "Python biçimlendirici.",
@@ -13599,6 +15994,30 @@
         "yazi-cli"
       ],
       "install_notes": "cargo: cargo install --locked yazi-fm yazi-cli\nbrew: brew install yazi\nResmî: https://yazi-rs.github.io/docs/installation\n"
+    },
+    {
+      "id": "ykman",
+      "name": "YubiKey Manager",
+      "description": "YubiKey cihazlarını yapılandırır.",
+      "category": "security",
+      "source": "https://github.com/Yubico/yubikey-manager",
+      "license": "BSD-2-Clause",
+      "executable": "ykman",
+      "install_method": "pacman",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "pacman",
+        "-S",
+        "--noconfirm",
+        "yubikey-manager"
+      ],
+      "install_notes": "pacman: sudo pacman -S yubikey-manager\napt: sudo apt install yubikey-manager\nbrew: brew install ykman\npipx: pipx install yubikey-manager\nResmî: https://github.com/Yubico/yubikey-manager\n"
     },
     {
       "id": "yozefu",
@@ -13816,5 +16235,5 @@
       "install_notes": "pacman: sudo pacman -S zsh\napt: sudo apt install zsh\nbrew: brew install zsh\nResmî: https://www.zsh.org/\n"
     }
   ],
-  "git_sha": "22413f2cb42c45d3a2975aa27d94217a5b4c91fd"
+  "git_sha": "44699f673a76c20e2c9ae8b52c993b11583dfbac"
 }

@@ -1,0 +1,17 @@
+id = "kubie"
+name = "kubie"
+description = "Kubernetes bağlam ve namespace'leri arasında güvenli geçiş."
+category = "containers"
+source = "https://github.com/sbstp/kubie"
+license = "Zlib"
+executable = "kubie"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kubie"]
+install_notes = """
+brew: brew install kubie
+cargo: cargo install kubie
+Resmî: https://github.com/sbstp/kubie
+"""

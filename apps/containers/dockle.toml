@@ -1,0 +1,15 @@
+id = "dockle"
+name = "Dockle"
+description = "Konteyner imajlarını güvenlik en iyi uygulamalarına göre denetler."
+category = "containers"
+source = "https://github.com/goodwithtech/dockle"
+license = "Apache-2.0"
+executable = "dockle"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır paketler (.deb/.rpm): https://github.com/goodwithtech/dockle/releases
+Resmî: https://github.com/goodwithtech/dockle
+"""

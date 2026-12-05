@@ -1,0 +1,15 @@
+id = "devpod"
+name = "DevPod"
+description = "Herhangi bir altyapıda devcontainer geliştirme ortamları."
+category = "containers"
+source = "https://devpod.sh/"
+license = "MPL-2.0"
+executable = "devpod"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Hazır ikili: https://github.com/loft-sh/devpod/releases
+Resmî: https://devpod.sh/
+"""

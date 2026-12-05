@@ -1,0 +1,16 @@
+id = "kubecolor"
+name = "kubecolor"
+description = "kubectl çıktısını renklendirir."
+category = "containers"
+source = "https://github.com/kubecolor/kubecolor"
+license = "MIT"
+executable = "kubecolor"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kubecolor"]
+install_notes = """
+brew: brew install kubecolor
+Resmî: https://github.com/kubecolor/kubecolor
+"""

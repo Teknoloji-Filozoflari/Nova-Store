@@ -1,0 +1,18 @@
+id = "cargo-nextest"
+name = "cargo-nextest"
+description = "Rust testlerini daha hızlı ve okunaklı çalıştırır."
+category = "development"
+source = "https://nexte.st/"
+license = "Apache-2.0 OR MIT"
+executable = "cargo-nextest"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "cargo-nextest"]
+install_notes = """
+pacman: sudo pacman -S cargo-nextest
+brew: brew install cargo-nextest
+cargo: cargo install cargo-nextest
+Resmî: https://nexte.st/
+"""

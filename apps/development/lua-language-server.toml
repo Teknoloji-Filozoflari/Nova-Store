@@ -1,0 +1,17 @@
+id = "lua-language-server"
+name = "Lua Language Server"
+description = "Lua için editör dil sunucusu (LSP)."
+category = "development"
+source = "https://luals.github.io/"
+license = "MIT"
+executable = "lua-language-server"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "lua-language-server"]
+install_notes = """
+pacman: sudo pacman -S lua-language-server
+brew: brew install lua-language-server
+Resmî: https://luals.github.io/
+"""

@@ -1,0 +1,16 @@
+id = "vale"
+name = "Vale"
+description = "Yazı stil rehberine göre metin denetleyicisi."
+category = "development"
+source = "https://vale.sh/"
+license = "MIT"
+executable = "vale"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "vale"]
+install_notes = """
+brew: brew install vale
+Resmî: https://vale.sh/
+"""

@@ -1,0 +1,16 @@
+id = "llama-cpp"
+name = "llama.cpp"
+description = "Yerel LLM modellerini CPU/GPU üzerinde çalıştırır (llama-cli)."
+category = "ai"
+source = "https://github.com/ggml-org/llama.cpp"
+license = "MIT"
+executable = "llama-cli"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "llama.cpp"]
+install_notes = """
+brew: brew install llama.cpp
+Resmî: https://github.com/ggml-org/llama.cpp
+"""

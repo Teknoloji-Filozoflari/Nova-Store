@@ -1,0 +1,18 @@
+id = "testssl"
+name = "testssl.sh"
+description = "Sunucunun TLS/SSL yapılandırmasını test eder."
+category = "security"
+source = "https://testssl.sh/"
+license = "GPL-2.0-only"
+executable = "testssl"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "testssl.sh"]
+install_notes = """
+pacman: sudo pacman -S testssl.sh
+apt: sudo apt install testssl.sh
+brew: brew install testssl
+Resmî: https://testssl.sh/
+"""

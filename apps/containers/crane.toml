@@ -1,0 +1,16 @@
+id = "crane"
+name = "crane"
+description = "Konteyner imajlarını kayıt defterinde inceler ve kopyalar."
+category = "containers"
+source = "https://github.com/google/go-containerregistry"
+license = "Apache-2.0"
+executable = "crane"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "crane"]
+install_notes = """
+brew: brew install crane
+Resmî: https://github.com/google/go-containerregistry
+"""

@@ -1,0 +1,17 @@
+id = "checkov"
+name = "Checkov"
+description = "Terraform, Kubernetes ve Dockerfile güvenlik taraması."
+category = "security"
+source = "https://www.checkov.io/"
+license = "Apache-2.0"
+executable = "checkov"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "checkov"]
+install_notes = """
+brew: brew install checkov
+pipx: pipx install checkov
+Resmî: https://www.checkov.io/
+"""

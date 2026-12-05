@@ -1,0 +1,18 @@
+id = "smartmontools"
+name = "smartmontools"
+description = "Disklerin S.M.A.R.T. sağlık bilgisini okur (smartctl)."
+category = "system"
+source = "https://www.smartmontools.org/"
+license = "GPL-2.0-or-later"
+executable = "smartctl"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "smartmontools"]
+install_notes = """
+pacman: sudo pacman -S smartmontools
+apt: sudo apt install smartmontools
+brew: brew install smartmontools
+Resmî: https://www.smartmontools.org/
+"""

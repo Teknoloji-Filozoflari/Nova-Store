@@ -1,0 +1,15 @@
+id = "pfetch"
+name = "pfetch"
+description = "Çok küçük ve hızlı sistem bilgisi betiği."
+category = "system"
+source = "https://github.com/dylanaraps/pfetch"
+license = "MIT"
+executable = "pfetch"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Kaynak: https://github.com/Un1q32/pfetch
+Resmî: https://github.com/dylanaraps/pfetch
+"""

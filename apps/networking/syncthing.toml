@@ -1,0 +1,18 @@
+id = "syncthing"
+name = "Syncthing"
+description = "Cihazlar arasında sürekli dosya eşitleme."
+category = "networking"
+source = "https://syncthing.net/"
+license = "MPL-2.0"
+executable = "syncthing"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "syncthing"]
+install_notes = """
+pacman: sudo pacman -S syncthing
+apt: sudo apt install syncthing
+brew: brew install syncthing
+Resmî: https://syncthing.net/
+"""

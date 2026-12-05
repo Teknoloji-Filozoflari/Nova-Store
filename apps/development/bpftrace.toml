@@ -1,0 +1,17 @@
+id = "bpftrace"
+name = "bpftrace"
+description = "eBPF ile çekirdek ve uygulama izleme dili."
+category = "development"
+source = "https://bpftrace.org/"
+license = "Apache-2.0"
+executable = "bpftrace"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "bpftrace"]
+install_notes = """
+pacman: sudo pacman -S bpftrace
+apt: sudo apt install bpftrace
+Resmî: https://bpftrace.org/
+"""

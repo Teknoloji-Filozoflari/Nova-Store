@@ -1,0 +1,17 @@
+id = "httpstat"
+name = "httpstat"
+description = "curl isteğinin aşamalarını zamanlarıyla gösterir."
+category = "networking"
+source = "https://github.com/reorx/httpstat"
+license = "MIT"
+executable = "httpstat"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "httpstat"]
+install_notes = """
+brew: brew install httpstat
+pipx: pipx install httpstat
+Resmî: https://github.com/reorx/httpstat
+"""

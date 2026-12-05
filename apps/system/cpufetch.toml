@@ -1,0 +1,18 @@
+id = "cpufetch"
+name = "cpufetch"
+description = "İşlemci bilgisini logolu, güzel bir çıktıyla gösterir."
+category = "system"
+source = "https://github.com/Dr-Noob/cpufetch"
+license = "GPL-2.0-only"
+executable = "cpufetch"
+install_method = "pacman"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "pacman", "-S", "--noconfirm", "cpufetch"]
+install_notes = """
+pacman: sudo pacman -S cpufetch
+apt: sudo apt install cpufetch
+brew: brew install cpufetch
+Resmî: https://github.com/Dr-Noob/cpufetch
+"""

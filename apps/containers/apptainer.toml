@@ -1,0 +1,14 @@
+id = "apptainer"
+name = "Apptainer"
+description = "HPC için tek dosyalık konteynerler (Singularity devamı)."
+category = "containers"
+source = "https://apptainer.org/"
+license = "BSD-3-Clause"
+executable = "apptainer"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+Resmî: https://apptainer.org/docs/admin/main/installation.html
+"""
