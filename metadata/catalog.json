@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:37:14Z",
+  "generated_at": "2026-12-05T18:49:25Z",
   "apps": [
     {
       "id": "2048",
@@ -17861,5 +17861,208 @@
       "install_notes": "pacman: sudo pacman -S zsh\napt: sudo apt install zsh\nbrew: brew install zsh\nnix: nix profile install nixpkgs#zsh\nResmî: https://www.zsh.org/\n"
     }
   ],
-  "git_sha": "bd993e9561f51fdbdd3665d60bcd950d223ffca2"
+  "profiles": [
+    {
+      "id": "baslangic",
+      "name": "Terminale başlangıç",
+      "description": "Her gün işe yarayan, öğrenmesi kolay temel araçlar.",
+      "apps": [
+        "bat",
+        "eza",
+        "fd",
+        "ripgrep",
+        "fzf",
+        "zoxide",
+        "tealdeer",
+        "btop",
+        "micro",
+        "ncdu"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "Web geliştirici",
+      "description": "JavaScript/TypeScript projeleri, API denemeleri ve Git için.",
+      "apps": [
+        "nodejs",
+        "pnpm",
+        "deno",
+        "bun",
+        "biome",
+        "prettier",
+        "httpie",
+        "xh",
+        "jq",
+        "fx",
+        "lazygit",
+        "gh"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python geliştirici",
+      "description": "Paket yönetimi, biçimlendirme, tip denetimi ve hata ayıklama.",
+      "apps": [
+        "uv",
+        "pipx",
+        "ruff",
+        "black",
+        "mypy",
+        "pyright",
+        "pudb",
+        "hyperfine"
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust geliştirici",
+      "description": "Rust derleyicisi, test, izleme ve bağımlılık araçları.",
+      "apps": [
+        "rustup",
+        "rust-analyzer",
+        "bacon",
+        "cargo-nextest",
+        "cargo-watch",
+        "cargo-edit",
+        "cargo-audit",
+        "sccache",
+        "tokei",
+        "hyperfine"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go geliştirici",
+      "description": "Go derleyicisi, dil sunucusu, linter ve hata ayıklayıcı.",
+      "apps": [
+        "go",
+        "gopls",
+        "golangci-lint",
+        "delve",
+        "hyperfine"
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "description": "Konteyner, Kubernetes ve altyapı otomasyonu.",
+      "apps": [
+        "docker",
+        "docker-compose",
+        "lazydocker",
+        "kubectl",
+        "kubectx",
+        "k9s",
+        "helm",
+        "stern",
+        "opentofu",
+        "ansible"
+      ]
+    },
+    {
+      "id": "bulut",
+      "name": "Bulut",
+      "description": "Büyük bulut sağlayıcılarının komut satırı araçları ve IaC.",
+      "apps": [
+        "aws-cli",
+        "azure-cli",
+        "gcloud",
+        "doctl",
+        "flyctl",
+        "terraform",
+        "pulumi"
+      ]
+    },
+    {
+      "id": "guvenlik",
+      "name": "Güvenlik",
+      "description": "Tarama, gizli bilgi denetimi ve şifreleme araçları.",
+      "apps": [
+        "nmap",
+        "lynis",
+        "ssh-audit",
+        "trivy",
+        "gitleaks",
+        "age",
+        "sops",
+        "ffuf"
+      ]
+    },
+    {
+      "id": "veri",
+      "name": "Veri",
+      "description": "CSV, JSON ve SQL verisiyle terminalde çalışmak için.",
+      "apps": [
+        "duckdb",
+        "visidata",
+        "csvlens",
+        "miller",
+        "qsv",
+        "jq",
+        "yq",
+        "sqlite3",
+        "harlequin"
+      ]
+    },
+    {
+      "id": "sistem",
+      "name": "Sistem yöneticisi",
+      "description": "Sunucu izleme, disk, ağ ve günlük araçları.",
+      "apps": [
+        "htop",
+        "btop",
+        "ncdu",
+        "duf",
+        "lsof",
+        "smartmontools",
+        "mtr",
+        "rsync",
+        "lnav",
+        "tmux"
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "Yapay zekâ",
+      "description": "Terminalde çalışan AI kodlama ajanları ve yerel modeller.",
+      "apps": [
+        "claude",
+        "codex",
+        "gemini-cli",
+        "aider",
+        "opencode",
+        "llm",
+        "ollama"
+      ]
+    },
+    {
+      "id": "kabuk",
+      "name": "Güzel terminal",
+      "description": "Daha akıllı kabuk geçmişi, istem ve oturum yönetimi.",
+      "apps": [
+        "starship",
+        "atuin",
+        "zoxide",
+        "zellij",
+        "fzf",
+        "delta"
+      ]
+    },
+    {
+      "id": "eglence",
+      "name": "Eğlence",
+      "description": "Terminal oyunları ve ekran koruyucular.",
+      "apps": [
+        "cmatrix",
+        "asciiquarium",
+        "cbonsai",
+        "sl",
+        "fortune-mod",
+        "cowsay",
+        "lolcat",
+        "nethack"
+      ]
+    }
+  ],
+  "git_sha": "8613bd0610f168a4e963413313633fabf118f6be"
 }

@@ -18,6 +18,7 @@ emits one aggregate file for the signed Releases channel.
 from __future__ import annotations
 
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -51,6 +52,8 @@ KEEP = {
     "artifacts",
     "release",
     "signature",
+    "stars",
+    "installs",
 }
 
 DROP = {"privilege", "trust_class", "risk_note", "category"}
@@ -72,6 +75,8 @@ FIELD_ORDER = [
     "install_command",
     "install_notes",
     "repository_url",
+    "stars",
+    "installs",
 ]
 
 
@@ -154,6 +159,26 @@ def emit_app(app: dict, nova_label: str) -> str:
     return "\n".join(lines) + "\n"
 
 
+POPULARITY: dict[str, dict] = (
+    json.loads((ROOT / "metadata" / "popularity.json").read_text(encoding="utf-8"))
+    if (ROOT / "metadata" / "popularity.json").exists()
+    else {}
+)
+
+
+def emit_profiles() -> str:
+    path = ROOT / "metadata" / "profiles.toml"
+    if not path.exists():
+        return ""
+    out = []
+    for prof in tomllib.loads(path.read_text(encoding="utf-8")).get("profiles", []):
+        out.append("[[profiles]]")
+        for key in ("id", "name", "description", "apps"):
+            out.append(f"{key} = {emit_value(prof[key])}")
+        out.append("")
+    return "\n".join(out)
+
+
 def load_apps(labels: dict[str, str]) -> list[tuple[str, dict]]:
     """Return list of (nova_label, cleaned_app) sorted by id."""
     rows: list[tuple[str, str, dict]] = []
@@ -165,6 +190,7 @@ def load_apps(labels: dict[str, str]) -> list[tuple[str, dict]]:
             print(f"skip unknown category {slug}: {path}", file=sys.stderr)
             skipped += 1
             continue
+        data = {**data, **POPULARITY.get(data.get("id", ""), {})}
         cleaned = {k: v for k, v in data.items() if k in KEEP and k not in DROP}
         if cleaned.get("repository_url") == "":
             cleaned.pop("repository_url", None)
@@ -201,6 +227,9 @@ def main() -> int:
         "\n"
     )
     body = "\n".join(emit_app(app, label) for label, app in apps)
+    profiles = emit_profiles()
+    if profiles:
+        body += "\n" + profiles
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(header + body, encoding="utf-8")
 

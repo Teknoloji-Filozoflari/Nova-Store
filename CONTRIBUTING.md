@@ -4,6 +4,8 @@ This repository owns the **installable app catalog** for
 [Nova](https://github.com/Teknoloji-Filozoflari/Nova). Contribute apps here —
 not in the Nova Rust tree.
 
+Türkçe adım adım rehber: [docs/kendi-aracini-ekle.md](docs/kendi-aracini-ekle.md). Fastest start: `python3 scripts/new_app.py`.
+
 ## Quick path: add an app
 
 1. Pick a category directory under `apps/` (must match

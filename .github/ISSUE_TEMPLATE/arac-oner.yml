@@ -1,0 +1,75 @@
+name: Araç öner
+description: Nova Mağaza'ya eklenmesini istediğin bir terminal aracını öner.
+title: "Araç önerisi: "
+labels: ["araç-önerisi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Kaydı kendin hazırlamak istersen: [Kendi aracını ekle](https://github.com/Teknoloji-Filozoflari/Nova-Store/blob/main/docs/kendi-aracini-ekle.md).
+  - type: input
+    id: name
+    attributes:
+      label: Aracın adı
+      placeholder: MyTool
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Proje adresi
+      placeholder: https://github.com/me/mytool
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Kısa açıklama (Türkçe, tek cümle)
+      placeholder: Dosyaları hızlıca listeler.
+    validations:
+      required: true
+  - type: input
+    id: executable
+    attributes:
+      label: Terminalde çalıştırılan komut
+      placeholder: mytool
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - AI
+        - Git
+        - Dosya ve Arama
+        - Geliştirme
+        - Paket ve Sürüm
+        - Editörler
+        - Kabuk ve İstem
+        - Sistem
+        - Paneller
+        - Ağ
+        - Konteyner
+        - Bulut ve Altyapı
+        - Veritabanı
+        - Güvenlik
+        - Medya
+        - Mesajlaşma
+        - Verimlilik
+        - Oyunlar
+        - Ekran Koruyucular
+        - Web
+        - Günlük
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Nasıl kuruluyor?
+      description: Bildiğin paket yöneticisi komutları (ör. `pacman -S mytool`, `cargo install mytool`, `brew install mytool`).
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Lisans
+      placeholder: MIT
