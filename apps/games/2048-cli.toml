@@ -5,12 +5,10 @@ category = "games"
 source = "https://github.com/tiehuis/2048-cli"
 license = "MIT"
 executable = "2048"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "2048-cli"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S 2048-cli
 manual: https://github.com/tiehuis/2048-cli
 """

@@ -5,13 +5,12 @@ category = "web"
 source = "https://newsboat.org/"
 license = "MIT"
 executable = "newsboat"
-install_method = "apt"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "apt", "install", "-y", "newsboat"]
+install_command = ["brew", "install", "newsboat"]
 install_notes = """
-apt: sudo apt install newsboat
 brew: brew install newsboat
 pacman: sudo pacman -S newsboat
 nix: nix profile install nixpkgs#newsboat

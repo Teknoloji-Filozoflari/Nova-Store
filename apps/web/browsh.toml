@@ -5,13 +5,11 @@ category = "web"
 source = "https://www.brow.sh/"
 license = "LGPL-2.1"
 executable = "browsh"
-install_method = "brew"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "user"
-trust_class = "A"
-install_command = ["brew", "install", "browsh"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-brew: brew install browsh
 nix: nix profile install nixpkgs#browsh
 Resmî: https://www.brow.sh/
 """

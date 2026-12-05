@@ -5,13 +5,13 @@ category = "screensavers"
 source = "https://gitlab.com/jallbrit/cbonsai"
 license = "GPL-3.0"
 executable = "cbonsai"
-install_method = "pacman"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "cbonsai"]
+install_command = ["brew", "install", "cbonsai"]
 install_notes = """
-pacman: sudo pacman -S cbonsai
+AUR: paru -S cbonsai
 brew: brew install cbonsai
 nix: nix profile install nixpkgs#cbonsai
 Resmî: https://gitlab.com/jallbrit/cbonsai

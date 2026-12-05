@@ -16,7 +16,6 @@ install_command = ["pipx", "install", "iredis"]
 install_notes = """
 pipx: pipx install iredis
 uv: uv tool install iredis
-pacman: sudo pacman -S iredis
 nix: nix profile install nixpkgs#iredis
 Resmî: https://github.com/laixintao/iredis
 """

@@ -5,13 +5,12 @@ category = "cloud"
 source = "https://www.vagrantup.com/"
 license = "BUSL-1.1"
 executable = "vagrant"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "vagrant"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S vagrant
+AUR: paru -S vagrant
 nix: nix profile install nixpkgs#vagrant
 Resmî: https://www.vagrantup.com/
 """

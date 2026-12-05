@@ -5,13 +5,13 @@ category = "productivity"
 source = "https://github.com/cheat/cheat"
 license = "MIT"
 executable = "cheat"
-install_method = "pacman"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "cheat"]
+install_command = ["brew", "install", "cheat"]
 install_notes = """
-pacman: sudo pacman -S cheat
+AUR: paru -S cheat
 brew: brew install cheat
 nix: nix profile install nixpkgs#cheat
 Resmî: https://github.com/cheat/cheat

@@ -15,7 +15,6 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 install_command = ["cargo", "install", "kmon"]
 install_notes = """
 cargo: cargo install kmon
-brew: brew install kmon
 nix: nix profile install nixpkgs#kmon
 Resmî: https://github.com/orhun/kmon#installation
 """

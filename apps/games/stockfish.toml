@@ -5,13 +5,13 @@ category = "games"
 source = "https://stockfishchess.org/"
 license = "GPL-3.0-only"
 executable = "stockfish"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "stockfish"]
+install_command = ["sudo", "apt", "install", "-y", "stockfish"]
 install_notes = """
-pacman: sudo pacman -S stockfish
+AUR: paru -S stockfish
 apt: sudo apt install stockfish
 brew: brew install stockfish
 nix: nix profile install nixpkgs#stockfish

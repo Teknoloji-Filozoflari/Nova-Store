@@ -12,5 +12,4 @@ trust_class = "D"
 install_notes = """
 nix: nix profile install nixpkgs#process-compose
 Resmî: https://github.com/f1bonacc1/process-compose/releases
-brew: brew install process-compose
 """

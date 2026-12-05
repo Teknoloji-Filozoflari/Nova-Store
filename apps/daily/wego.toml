@@ -5,13 +5,12 @@ category = "daily"
 source = "https://github.com/schachmat/wego"
 license = "ISC"
 executable = "wego"
-install_method = "apt"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "apt", "install", "-y", "wego"]
+install_command = ["brew", "install", "wego"]
 install_notes = """
-apt: sudo apt install wego
 brew: brew install wego
 nix: nix profile install nixpkgs#wego
 Resmî: https://github.com/schachmat/wego

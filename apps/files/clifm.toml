@@ -5,13 +5,12 @@ category = "files"
 source = "https://github.com/leo-arch/clifm"
 license = "GPL-2.0"
 executable = "clifm"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "clifm"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S clifm
+AUR: paru -S clifm
 nix: nix profile install nixpkgs#clifm
 Resmî: https://github.com/leo-arch/clifm
 """

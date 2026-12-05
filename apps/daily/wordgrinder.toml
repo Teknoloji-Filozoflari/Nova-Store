@@ -5,13 +5,13 @@ category = "daily"
 source = "https://cowlark.com/wordgrinder/"
 license = "MIT"
 executable = "wordgrinder"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "wordgrinder"]
+install_command = ["sudo", "apt", "install", "-y", "wordgrinder"]
 install_notes = """
-pacman: sudo pacman -S wordgrinder
+AUR: paru -S wordgrinder
 apt: sudo apt install wordgrinder
 nix: nix profile install nixpkgs#wordgrinder
 """

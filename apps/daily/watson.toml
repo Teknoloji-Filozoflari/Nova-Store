@@ -14,8 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "watson-time-tracker"]
 install_notes = """
+AUR: paru -S watson
 pipx: pipx install watson-time-tracker
-pacman: sudo pacman -S watson
 nix: nix profile install nixpkgs#watson
 Resmî: https://github.com/TailorDev/Watson
 """

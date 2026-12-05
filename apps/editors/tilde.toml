@@ -5,13 +5,13 @@ category = "editors"
 source = "https://os.ghalkes.nl/tilde/"
 license = "GPL-3.0"
 executable = "tilde"
-install_method = "pacman"
+install_method = "apt"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "elevated"
 trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "tilde"]
+install_command = ["sudo", "apt", "install", "-y", "tilde"]
 install_notes = """
-pacman: sudo pacman -S tilde
+AUR: paru -S tilde
 apt: sudo apt install tilde
 Resmî: https://os.ghalkes.nl/tilde/
 """

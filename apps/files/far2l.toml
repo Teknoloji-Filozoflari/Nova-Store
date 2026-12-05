@@ -5,13 +5,12 @@ category = "files"
 source = "https://github.com/elfmz/far2l"
 license = "GPL-2.0"
 executable = "far2l"
-install_method = "pacman"
+install_method = "manual"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
-trust_class = "A"
-install_command = ["sudo", "pacman", "-S", "--noconfirm", "far2l"]
+privilege = "none"
+trust_class = "D"
 install_notes = """
-pacman: sudo pacman -S far2l
+AUR: paru -S far2l
 nix: nix profile install nixpkgs#far2l
 Resmî: https://github.com/elfmz/far2l
 """

@@ -5,13 +5,12 @@ category = "system"
 source = "https://github.com/fastfetch-cli/fastfetch"
 license = "MIT"
 executable = "fastfetch"
-install_method = "apt"
+install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
-privilege = "elevated"
+privilege = "user"
 trust_class = "A"
-install_command = ["sudo", "apt", "install", "-y", "fastfetch"]
+install_command = ["brew", "install", "fastfetch"]
 install_notes = """
-apt: sudo apt install fastfetch
 brew: brew install fastfetch
 pacman: sudo pacman -S fastfetch
 nix: nix profile install nixpkgs#fastfetch

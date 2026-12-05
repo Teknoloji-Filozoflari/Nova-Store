@@ -9,9 +9,9 @@ install_method = "brew"
 supported_platforms = ["linux-x64", "linux-aarch64"]
 privilege = "user"
 trust_class = "A"
-install_command = ["brew", "install", "vault"]
+install_command = ["brew", "install", "hashicorp/tap/vault"]
 install_notes = """
-brew: brew install vault
+brew: brew install hashicorp/tap/vault
 nix: nix profile install nixpkgs#vault
 Resmî: https://developer.hashicorp.com/vault/install
 """
