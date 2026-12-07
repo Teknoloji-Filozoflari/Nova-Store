@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:54:48Z",
+  "generated_at": "2026-12-07T17:31:22Z",
   "apps": [
     {
       "id": "2048",
@@ -90,8 +90,8 @@
         "act"
       ],
       "install_notes": "brew: brew install act\nnix: nix profile install nixpkgs#act\nResmî: https://nektosact.com/installation/\n",
-      "stars": 72878,
-      "installs": 66716
+      "stars": 72898,
+      "installs": 66462
     },
     {
       "id": "actionlint",
@@ -116,8 +116,8 @@
         "actionlint"
       ],
       "install_notes": "pacman: sudo pacman -S actionlint\nnix: nix profile install nixpkgs#actionlint\ngo: go install github.com/rhysd/actionlint/cmd/actionlint@latest\nbrew: brew install actionlint\nResmî: https://github.com/rhysd/actionlint\n",
-      "stars": 4463,
-      "installs": 223672
+      "stars": 4468,
+      "installs": 224700
     },
     {
       "id": "adguardian",
@@ -144,7 +144,7 @@
       "release": {
         "repo": "lissy93/AdGuardian-Term"
       },
-      "stars": 1694
+      "stars": 1695
     },
     {
       "id": "aerc",
@@ -169,7 +169,7 @@
         "aerc"
       ],
       "install_notes": "apt: sudo apt install aerc\nbrew: brew install aerc\npacman: sudo pacman -S aerc\nnix: nix profile install nixpkgs#aerc\nResmî: https://aerc-mail.org/\n",
-      "installs": 1904
+      "installs": 1938
     },
     {
       "id": "age",
@@ -194,8 +194,8 @@
         "age"
       ],
       "install_notes": "apt: sudo apt install age\nbrew: brew install age\nnix: nix profile install nixpkgs#age\ngo: go install filippo.io/age/cmd/...@latest\npacman: sudo pacman -S age\nResmî: https://github.com/FiloSottile/age#installation\n",
-      "stars": 24748,
-      "installs": 73450
+      "stars": 24827,
+      "installs": 75235
     },
     {
       "id": "aichat",
@@ -219,8 +219,8 @@
         "aichat"
       ],
       "install_notes": "cargo: cargo install aichat\nbrew: brew install aichat\npacman: sudo pacman -S aichat\nnix: nix profile install nixpkgs#aichat\nResmî: https://github.com/sigoden/aichat\n",
-      "stars": 10637,
-      "installs": 4748
+      "stars": 10641,
+      "installs": 4726
     },
     {
       "id": "aider",
@@ -268,7 +268,7 @@
         "alpine"
       ],
       "install_notes": "apt: sudo apt install alpine\nbrew: brew install alpine\nnix: nix profile install nixpkgs#alpine\nResmî: https://alpineapp.email/\n",
-      "installs": 374
+      "installs": 373
     },
     {
       "id": "alsamixer",
@@ -317,7 +317,7 @@
         "amdgpu_top"
       ],
       "install_notes": "pacman: sudo pacman -S amdgpu_top\ncargo: cargo install amdgpu_top\nnix: nix profile install nixpkgs#amdgpu_top\nResmî: https://github.com/Umio-Yasuno/amdgpu_top\n",
-      "stars": 1764
+      "stars": 1766
     },
     {
       "id": "amfora",
@@ -342,8 +342,8 @@
         "amfora"
       ],
       "install_notes": "apt: sudo apt install amfora\nbrew: brew install amfora\nnix: nix profile install nixpkgs#amfora\nResmî: https://github.com/makew0rld/amfora\n",
-      "stars": 1365,
-      "installs": 338
+      "stars": 1366,
+      "installs": 334
     },
     {
       "id": "amp",
@@ -391,8 +391,8 @@
         "amp"
       ],
       "install_notes": "cargo: cargo install amp\nbrew: brew install amp\nnix: nix profile install nixpkgs#amp\nResmî: https://github.com/jmacdonald/amp\n",
-      "stars": 4144,
-      "installs": 580
+      "stars": 4145,
+      "installs": 579
     },
     {
       "id": "angband",
@@ -441,7 +441,7 @@
         "ansible"
       ],
       "install_notes": "pacman: sudo pacman -S ansible\napt: sudo apt install ansible\nbrew: brew install ansible\nnix: nix profile install nixpkgs#ansible\nResmî: https://www.ansible.com/\n",
-      "installs": 236662
+      "installs": 237820
     },
     {
       "id": "ansible-lint",
@@ -508,7 +508,7 @@
         "argocd"
       ],
       "install_notes": "pacman: sudo pacman -S argocd\nbrew: brew install argocd\nnix: nix profile install nixpkgs#argocd\nResmî: https://argo-cd.readthedocs.io/\n",
-      "installs": 145900
+      "installs": 145780
     },
     {
       "id": "aria2",
@@ -533,7 +533,7 @@
         "aria2"
       ],
       "install_notes": "apt: sudo apt install aria2\nbrew: brew install aria2\npacman: sudo pacman -S aria2\nnix: nix profile install nixpkgs#aria2\nResmî: https://aria2.github.io/\n",
-      "installs": 137595
+      "installs": 137913
     },
     {
       "id": "arp-scan",
@@ -558,8 +558,8 @@
         "arp-scan"
       ],
       "install_notes": "pacman: sudo pacman -S arp-scan\napt: sudo apt install arp-scan\nbrew: brew install arp-scan\nnix: nix profile install nixpkgs#arp-scan\nResmî: https://github.com/royhills/arp-scan\n",
-      "stars": 1327,
-      "installs": 7494
+      "stars": 1328,
+      "installs": 7462
     },
     {
       "id": "arttime",
@@ -601,7 +601,7 @@
         "asciimatics"
       ],
       "install_notes": "pipx: pipx install asciimatics\npip: pip install asciimatics\nResmî: https://github.com/peterbrittain/asciimatics\n",
-      "stars": 4313
+      "stars": 4316
     },
     {
       "id": "asciinema",
@@ -626,7 +626,7 @@
         "asciinema"
       ],
       "install_notes": "pacman: sudo pacman -S asciinema\napt: sudo apt install asciinema\nbrew: brew install asciinema\nnix: nix profile install nixpkgs#asciinema\n",
-      "installs": 15117
+      "installs": 15105
     },
     {
       "id": "asciiquarium",
@@ -651,7 +651,7 @@
         "asciiquarium"
       ],
       "install_notes": "brew: brew install asciiquarium\npacman: sudo pacman -S asciiquarium\nnix: nix profile install nixpkgs#asciiquarium\nResmî: https://robobunny.com/projects/asciiquarium/html/\n",
-      "installs": 5129
+      "installs": 5124
     },
     {
       "id": "asdf",
@@ -674,7 +674,7 @@
         "asdf"
       ],
       "install_notes": "brew: brew install asdf\nnix: nix profile install nixpkgs#asdf-vm\nResmî: https://asdf-vm.com/\n",
-      "installs": 94591
+      "installs": 94514
     },
     {
       "id": "ast-grep",
@@ -699,7 +699,7 @@
         "ast-grep"
       ],
       "install_notes": "pacman: sudo pacman -S ast-grep\ncargo: cargo install ast-grep --locked\nnpm: npm install -g @ast-grep/cli\nbrew: brew install ast-grep\nResmî: https://ast-grep.github.io/\n",
-      "installs": 99336
+      "installs": 99568
     },
     {
       "id": "astroterm",
@@ -724,7 +724,7 @@
         "astroterm"
       ],
       "install_notes": "pacman: sudo pacman -S astroterm\nnix: nix profile install nixpkgs#astroterm\nResmî: https://github.com/da-luce/astroterm\n",
-      "stars": 2663
+      "stars": 2671
     },
     {
       "id": "atac",
@@ -772,7 +772,7 @@
         "atlas"
       ],
       "install_notes": "brew: brew install atlas\nnix: nix profile install nixpkgs#atlas\nResmî: https://atlasgo.io/getting-started\n",
-      "installs": 7813
+      "installs": 7652
     },
     {
       "id": "atool",
@@ -797,7 +797,7 @@
         "atool"
       ],
       "install_notes": "pacman: sudo pacman -S atool\napt: sudo apt install atool\nbrew: brew install atool\nnix: nix profile install nixpkgs#atool\nResmî: https://www.nongnu.org/atool/\n",
-      "installs": 464
+      "installs": 462
     },
     {
       "id": "atop",
@@ -844,7 +844,7 @@
         "atuin"
       ],
       "install_notes": "nix: nix profile install nixpkgs#atuin\ncurl: curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh\nbrew: brew install atuin\nResmî: https://docs.atuin.sh/guide/installation/\n",
-      "installs": 200198
+      "installs": 201513
     },
     {
       "id": "auggie",
@@ -886,7 +886,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#auto-cpufreq\nResmî kurulum: https://github.com/AdnanHodzic/auto-cpufreq#installing-auto-cpufreq\n",
-      "stars": 7886
+      "stars": 7884
     },
     {
       "id": "autojump",
@@ -912,7 +912,7 @@
       ],
       "install_notes": "AUR: paru -S autojump\napt: sudo apt install autojump\nbrew: brew install autojump\nnix: nix profile install nixpkgs#autojump\n",
       "stars": 16969,
-      "installs": 9562
+      "installs": 9503
     },
     {
       "id": "aws-cli",
@@ -937,7 +937,7 @@
         "aws-cli-v2"
       ],
       "install_notes": "pacman: sudo pacman -S aws-cli-v2\nbrew: brew install awscli\nnix: nix profile install nixpkgs#awscli2\nResmî: https://aws.amazon.com/cli/\n",
-      "installs": 2309394
+      "installs": 2306965
     },
     {
       "id": "aws-vault",
@@ -960,8 +960,8 @@
         "aws-vault"
       ],
       "install_notes": "brew: brew install aws-vault\nnix: nix profile install nixpkgs#aws-vault\nResmî: https://github.com/99designs/aws-vault\n",
-      "stars": 8994,
-      "installs": 44646
+      "stars": 8992,
+      "installs": 44516
     },
     {
       "id": "azure-cli",
@@ -1010,7 +1010,7 @@
         "bacon"
       ],
       "install_notes": "pacman: sudo pacman -S bacon\nbrew: brew install bacon\ncargo: cargo install bacon\nnix: nix profile install nixpkgs#bacon\nResmî: https://dystroy.org/bacon/\n",
-      "installs": 1682
+      "installs": 1688
     },
     {
       "id": "bagels",
@@ -1035,8 +1035,8 @@
         "bagels"
       ],
       "install_notes": "brew: brew install bagels\npipx: pipx install bagels\nnix: nix profile install nixpkgs#bagels\nResmî: https://github.com/EnhancedJax/Bagels\n",
-      "stars": 2953,
-      "installs": 837
+      "stars": 2955,
+      "installs": 816
     },
     {
       "id": "bandwhich",
@@ -1060,8 +1060,8 @@
         "bandwhich"
       ],
       "install_notes": "cargo: cargo install bandwhich\nbrew: brew install bandwhich\nnix: nix profile install nixpkgs#bandwhich\nResmî: https://github.com/imsnif/bandwhich#installation\n",
-      "stars": 12218,
-      "installs": 3373
+      "stars": 12251,
+      "installs": 3359
     },
     {
       "id": "bash",
@@ -1086,7 +1086,7 @@
         "bash"
       ],
       "install_notes": "pacman: sudo pacman -S bash\napt: sudo apt install bash\nbrew: brew install bash\nnix: nix profile install nixpkgs#bash\nResmî: https://www.gnu.org/software/bash/\n",
-      "installs": 277933
+      "installs": 277545
     },
     {
       "id": "bash-language-server",
@@ -1112,7 +1112,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S bash-language-server\nbrew: brew install bash-language-server\nnpm: npm install -g bash-language-server\nnix: nix profile install nixpkgs#bash-language-server\nResmî: https://github.com/bash-lsp/bash-language-server\n",
       "stars": 2818,
-      "installs": 5518
+      "installs": 5616
     },
     {
       "id": "bashtop",
@@ -1186,8 +1186,8 @@
         "bat"
       ],
       "install_notes": "brew: brew install bat\napt: sudo apt install bat  # ikili adı bazen batcat\ncargo: cargo install bat\npacman: sudo pacman -S bat\nnix: nix profile install nixpkgs#bat\nResmî: https://github.com/sharkdp/bat#installation\n",
-      "stars": 61796,
-      "installs": 207042
+      "stars": 61872,
+      "installs": 206744
     },
     {
       "id": "bazel",
@@ -1212,7 +1212,7 @@
         "bazel"
       ],
       "install_notes": "pacman: sudo pacman -S bazel\nbrew: brew install bazel\nnix: nix profile install nixpkgs#bazel\nResmî: https://bazel.build/\n",
-      "installs": 17031
+      "installs": 17025
     },
     {
       "id": "bc",
@@ -1237,7 +1237,7 @@
         "bc"
       ],
       "install_notes": "pacman: sudo pacman -S bc\napt: sudo apt install bc\nbrew: brew install bc\nnix: nix profile install nixpkgs#bc\nResmî: https://www.gnu.org/software/bc/\n",
-      "installs": 31528
+      "installs": 31419
     },
     {
       "id": "beets",
@@ -1262,7 +1262,7 @@
         "beets"
       ],
       "install_notes": "pacman: sudo pacman -S beets\napt: sudo apt install beets\nbrew: brew install beets\npipx: pipx install beets\nnix: nix profile install nixpkgs#beets\nResmî: https://beets.io/\n",
-      "installs": 883
+      "installs": 892
     },
     {
       "id": "below",
@@ -1322,7 +1322,7 @@
         "binsider"
       ],
       "install_notes": "cargo: cargo install binsider\nnix: nix profile install nixpkgs#binsider\nResmî: https://binsider.dev/\n",
-      "stars": 4542
+      "stars": 4544
     },
     {
       "id": "binwalk",
@@ -1347,8 +1347,8 @@
         "binwalk"
       ],
       "install_notes": "pacman: sudo pacman -S binwalk\napt: sudo apt install binwalk\nbrew: brew install binwalk\nnix: nix profile install nixpkgs#binwalk\nResmî: https://github.com/ReFirmLabs/binwalk\n",
-      "stars": 14769,
-      "installs": 10321
+      "stars": 14775,
+      "installs": 10386
     },
     {
       "id": "biome",
@@ -1371,7 +1371,7 @@
         "biome"
       ],
       "install_notes": "brew: brew install biome\nnpm: npm install -g @biomejs/biome\nnix: nix profile install nixpkgs#biome\nResmî: https://biomejs.dev/\n",
-      "installs": 44631
+      "installs": 44750
     },
     {
       "id": "bitwarden-cli",
@@ -1396,7 +1396,7 @@
         "bitwarden-cli"
       ],
       "install_notes": "pacman: sudo pacman -S bitwarden-cli\nbrew: brew install bitwarden-cli\nnpm: npm install -g @bitwarden/cli\nnix: nix profile install nixpkgs#bitwarden-cli\nResmî: https://bitwarden.com/help/cli/\n",
-      "installs": 50527
+      "installs": 50654
     },
     {
       "id": "black",
@@ -1421,7 +1421,7 @@
         "python-black"
       ],
       "install_notes": "pacman: sudo pacman -S python-black\npipx: pipx install black\nnix: nix profile install nixpkgs#black\nResmî: https://github.com/psf/black\n",
-      "stars": 42261
+      "stars": 42263
     },
     {
       "id": "bluetui",
@@ -1446,7 +1446,7 @@
         "bluetui"
       ],
       "install_notes": "pacman: sudo pacman -S bluetui\nnix: nix profile install nixpkgs#bluetui\nResmî: https://github.com/pythops/bluetui\n",
-      "stars": 3089
+      "stars": 3090
     },
     {
       "id": "bluetuith",
@@ -1489,8 +1489,8 @@
         "bmon"
       ],
       "install_notes": "pacman: sudo pacman -S bmon\napt: sudo apt install bmon\nbrew: brew install bmon\nnix: nix profile install nixpkgs#bmon\n",
-      "stars": 1403,
-      "installs": 1511
+      "stars": 1404,
+      "installs": 1514
     },
     {
       "id": "borg",
@@ -1515,7 +1515,7 @@
         "borg"
       ],
       "install_notes": "pacman: sudo pacman -S borg\napt: sudo apt install borgbackup\nbrew: brew install borgbackup\nnix: nix profile install nixpkgs#borgbackup\nResmî: https://borgbackup.readthedocs.io/\n",
-      "installs": 5108
+      "installs": 5010
     },
     {
       "id": "borgmatic",
@@ -1563,8 +1563,8 @@
         "bottom"
       ],
       "install_notes": "cargo: cargo install bottom\nbrew: brew install bottom\nnix: nix profile install nixpkgs#bottom\nResmî: https://github.com/ClementTsang/bottom#installation\n",
-      "stars": 14469,
-      "installs": 37435
+      "stars": 14501,
+      "installs": 37401
     },
     {
       "id": "bpftop",
@@ -1631,7 +1631,7 @@
         "bpytop"
       ],
       "install_notes": "pacman: sudo pacman -S bpytop\npipx: pipx install bpytop\nResmî: https://github.com/aristocratos/bpytop\n",
-      "stars": 10928
+      "stars": 10929
     },
     {
       "id": "brightnessctl",
@@ -1656,7 +1656,7 @@
         "brightnessctl"
       ],
       "install_notes": "pacman: sudo pacman -S brightnessctl\napt: sudo apt install brightnessctl\nnix: nix profile install nixpkgs#brightnessctl\n",
-      "stars": 1282
+      "stars": 1283
     },
     {
       "id": "brogue-ce",
@@ -1699,8 +1699,8 @@
         "broot"
       ],
       "install_notes": "cargo: cargo install --locked broot\nbrew: brew install broot\nnix: nix profile install nixpkgs#broot\nResmî: https://dystroy.org/broot/install/\n",
-      "stars": 13301,
-      "installs": 20467
+      "stars": 13321,
+      "installs": 20206
     },
     {
       "id": "browsh",
@@ -1767,8 +1767,8 @@
         "btop"
       ],
       "install_notes": "apt: sudo apt install btop\nbrew: brew install btop\npacman: sudo pacman -S btop\nnix: nix profile install nixpkgs#btop\nResmî: https://github.com/aristocratos/btop#installation\n",
-      "stars": 35655,
-      "installs": 148040
+      "stars": 35673,
+      "installs": 148338
     },
     {
       "id": "buildah",
@@ -1816,7 +1816,7 @@
         "buku"
       ],
       "install_notes": "AUR: paru -S buku\npipx: pipx install buku\nnix: nix profile install nixpkgs#buku\nResmî: https://github.com/jarun/buku\n",
-      "stars": 7261
+      "stars": 7264
     },
     {
       "id": "bulletty",
@@ -1890,7 +1890,7 @@
         "calcure"
       ],
       "install_notes": "brew: brew install calcure\npipx: pipx install calcure\nnix: nix profile install nixpkgs#calcure\nResmî: https://github.com/anufrievroman/calcure\n",
-      "stars": 2408,
+      "stars": 2411,
       "installs": 47
     },
     {
@@ -1916,7 +1916,7 @@
         "calcurse"
       ],
       "install_notes": "apt: sudo apt install calcurse\nbrew: brew install calcurse\npacman: sudo pacman -S calcurse\nnix: nix profile install nixpkgs#calcurse\nResmî: https://calcurse.org/\n",
-      "installs": 632
+      "installs": 635
     },
     {
       "id": "caligula",
@@ -1941,7 +1941,7 @@
         "caligula"
       ],
       "install_notes": "pacman: sudo pacman -S caligula\nnix: nix profile install nixpkgs#caligula\nResmî: https://github.com/ifd3f/caligula\n",
-      "stars": 2480
+      "stars": 2482
     },
     {
       "id": "carapace",
@@ -1964,7 +1964,7 @@
         "carapace"
       ],
       "install_notes": "brew: brew install carapace\nnix: nix profile install nixpkgs#carapace\nResmî: https://carapace.sh/\n",
-      "installs": 26667
+      "installs": 26745
     },
     {
       "id": "carbonyl",
@@ -1989,7 +1989,7 @@
         "carbonyl"
       ],
       "install_notes": "npm: npm install -g carbonyl\nResmî: https://github.com/fathyb/carbonyl\n",
-      "stars": 19617
+      "stars": 19618
     },
     {
       "id": "cargo-audit",
@@ -2014,7 +2014,7 @@
         "cargo-audit"
       ],
       "install_notes": "pacman: sudo pacman -S cargo-audit\nbrew: brew install cargo-audit\ncargo: cargo install cargo-audit\nnix: nix profile install nixpkgs#cargo-audit\nResmî: https://rustsec.org/\n",
-      "installs": 2363
+      "installs": 2384
     },
     {
       "id": "cargo-binstall",
@@ -2037,8 +2037,8 @@
         "cargo-binstall"
       ],
       "install_notes": "brew: brew install cargo-binstall\ncargo: cargo install cargo-binstall\nnix: nix profile install nixpkgs#cargo-binstall\nResmî: https://github.com/cargo-bins/cargo-binstall\n",
-      "stars": 3000,
-      "installs": 16323
+      "stars": 3008,
+      "installs": 16219
     },
     {
       "id": "cargo-edit",
@@ -2063,8 +2063,8 @@
         "cargo-edit"
       ],
       "install_notes": "pacman: sudo pacman -S cargo-edit\nbrew: brew install cargo-edit\ncargo: cargo install cargo-edit\nResmî: https://github.com/killercup/cargo-edit\n",
-      "stars": 3480,
-      "installs": 2543
+      "stars": 3481,
+      "installs": 2540
     },
     {
       "id": "cargo-nextest",
@@ -2089,7 +2089,7 @@
         "cargo-nextest"
       ],
       "install_notes": "pacman: sudo pacman -S cargo-nextest\nbrew: brew install cargo-nextest\ncargo: cargo install cargo-nextest\nnix: nix profile install nixpkgs#cargo-nextest\nResmî: https://nexte.st/\n",
-      "installs": 9457
+      "installs": 9580
     },
     {
       "id": "cargo-watch",
@@ -2138,7 +2138,7 @@
         "castero"
       ],
       "install_notes": "pipx: pipx install castero\nnix: nix profile install nixpkgs#castero\nResmî: https://github.com/xgi/castero\n",
-      "stars": 688
+      "stars": 689
     },
     {
       "id": "cataclysm-dda",
@@ -2212,7 +2212,7 @@
         "catimg"
       ],
       "install_notes": "pacman: sudo pacman -S catimg\nnix: nix profile install nixpkgs#catimg\nResmî: https://github.com/posva/catimg\n",
-      "stars": 1590
+      "stars": 1591
     },
     {
       "id": "cava",
@@ -2237,8 +2237,8 @@
         "cava"
       ],
       "install_notes": "apt: sudo apt install cava\nbrew: brew install cava\npacman: sudo pacman -S cava\nnix: nix profile install nixpkgs#cava\nResmî: https://github.com/karlstav/cava#installing\n",
-      "stars": 6576,
-      "installs": 4343
+      "stars": 6583,
+      "installs": 4342
     },
     {
       "id": "cbonsai",
@@ -2261,7 +2261,7 @@
         "cbonsai"
       ],
       "install_notes": "AUR: paru -S cbonsai\nbrew: brew install cbonsai\nnix: nix profile install nixpkgs#cbonsai\nResmî: https://gitlab.com/jallbrit/cbonsai\n",
-      "installs": 2401
+      "installs": 2394
     },
     {
       "id": "ccache",
@@ -2286,7 +2286,7 @@
         "ccache"
       ],
       "install_notes": "pacman: sudo pacman -S ccache\napt: sudo apt install ccache\nbrew: brew install ccache\nnix: nix profile install nixpkgs#ccache\n",
-      "installs": 316553
+      "installs": 317318
     },
     {
       "id": "cdebug",
@@ -2354,7 +2354,7 @@
         "chafa"
       ],
       "install_notes": "apt: sudo apt install chafa\nbrew: brew install chafa\npacman: sudo pacman -S chafa\nnix: nix profile install nixpkgs#chafa\nResmî: https://hpjansson.org/chafa/\n",
-      "installs": 24635
+      "installs": 24874
     },
     {
       "id": "chatgpt-cli",
@@ -2446,8 +2446,8 @@
         "cheat"
       ],
       "install_notes": "AUR: paru -S cheat\nbrew: brew install cheat\nnix: nix profile install nixpkgs#cheat\nResmî: https://github.com/cheat/cheat\n",
-      "stars": 13521,
-      "installs": 3044
+      "stars": 13524,
+      "installs": 3040
     },
     {
       "id": "checkov",
@@ -2470,7 +2470,7 @@
         "checkov"
       ],
       "install_notes": "brew: brew install checkov\npipx: pipx install checkov\nnix: nix profile install nixpkgs#checkov\nResmî: https://www.checkov.io/\n",
-      "installs": 38024
+      "installs": 37929
     },
     {
       "id": "chess-tui",
@@ -2518,7 +2518,7 @@
         "chezmoi"
       ],
       "install_notes": "pacman: sudo pacman -S chezmoi\ndnf: sudo dnf install chezmoi\nbrew: brew install chezmoi\nnix: nix profile install nixpkgs#chezmoi\nResmî: https://www.chezmoi.io/install/\n",
-      "installs": 160820
+      "installs": 160873
     },
     {
       "id": "choose",
@@ -2542,8 +2542,8 @@
         "choose"
       ],
       "install_notes": "cargo: cargo install choose\nbrew: brew install choose-rust\nnix: nix profile install nixpkgs#choose\nResmî: https://github.com/theryangeary/choose\n",
-      "stars": 2298,
-      "installs": 919
+      "stars": 2299,
+      "installs": 922
     },
     {
       "id": "circumflex",
@@ -2566,8 +2566,8 @@
         "circumflex"
       ],
       "install_notes": "brew: brew install circumflex\nnix: nix profile install nixpkgs#circumflex\nResmî: https://github.com/bensadeh/circumflex\n",
-      "stars": 2117,
-      "installs": 1917
+      "stars": 2118,
+      "installs": 1915
     },
     {
       "id": "clamav",
@@ -2592,7 +2592,7 @@
         "clamav"
       ],
       "install_notes": "pacman: sudo pacman -S clamav\napt: sudo apt install clamav\nbrew: brew install clamav\nnix: nix profile install nixpkgs#clamav\nResmî: https://www.clamav.net/\n",
-      "installs": 23102
+      "installs": 23289
     },
     {
       "id": "clang-format",
@@ -2617,7 +2617,7 @@
         "clang"
       ],
       "install_notes": "pacman: sudo pacman -S clang\napt: sudo apt install clang-format\nbrew: brew install clang-format\nResmî: https://clang.llvm.org/docs/ClangFormat.html\n",
-      "installs": 75461
+      "installs": 75425
     },
     {
       "id": "clangd",
@@ -2700,7 +2700,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "AUR: paru -S clifm\nnix: nix profile install nixpkgs#clifm\nResmî: https://github.com/leo-arch/clifm\n",
-      "stars": 1741
+      "stars": 1742
     },
     {
       "id": "cloc",
@@ -2725,8 +2725,8 @@
         "cloc"
       ],
       "install_notes": "pacman: sudo pacman -S cloc\napt: sudo apt install cloc\nbrew: brew install cloc\nnix: nix profile install nixpkgs#cloc\n",
-      "stars": 23710,
-      "installs": 40502
+      "stars": 23708,
+      "installs": 40744
     },
     {
       "id": "cloudflared",
@@ -2751,8 +2751,8 @@
         "cloudflared"
       ],
       "install_notes": "pacman: sudo pacman -S cloudflared\nbrew: brew install cloudflared\nnix: nix profile install nixpkgs#cloudflared\nResmî: https://github.com/cloudflare/cloudflared\n",
-      "stars": 16931,
-      "installs": 339386
+      "stars": 16976,
+      "installs": 342050
     },
     {
       "id": "cmake",
@@ -2777,7 +2777,7 @@
         "cmake"
       ],
       "install_notes": "pacman: sudo pacman -S cmake\napt: sudo apt install cmake\nbrew: brew install cmake\nnix: nix profile install nixpkgs#cmake\n",
-      "installs": 1310703
+      "installs": 1311683
     },
     {
       "id": "cmatrix",
@@ -2802,8 +2802,8 @@
         "cmatrix"
       ],
       "install_notes": "apt: sudo apt install cmatrix\nbrew: brew install cmatrix\npacman: sudo pacman -S cmatrix\nnix: nix profile install nixpkgs#cmatrix\nResmî: https://github.com/abishekvashok/cmatrix\n",
-      "stars": 5325,
-      "installs": 14278
+      "stars": 5326,
+      "installs": 14227
     },
     {
       "id": "cmus",
@@ -2829,7 +2829,7 @@
       ],
       "install_notes": "apt: sudo apt install cmus\nbrew: brew install cmus\npacman: sudo pacman -S cmus\nnix: nix profile install nixpkgs#cmus\nResmî: https://github.com/cmus/cmus\n",
       "stars": 6307,
-      "installs": 1948
+      "installs": 1945
     },
     {
       "id": "codespell",
@@ -2854,8 +2854,8 @@
         "codespell"
       ],
       "install_notes": "pacman: sudo pacman -S codespell\napt: sudo apt install codespell\nbrew: brew install codespell\npipx: pipx install codespell\nnix: nix profile install nixpkgs#codespell\nResmî: https://github.com/codespell-project/codespell\n",
-      "stars": 2445,
-      "installs": 5369
+      "stars": 2446,
+      "installs": 5353
     },
     {
       "id": "codex",
@@ -2880,7 +2880,7 @@
         "@openai/codex"
       ],
       "install_notes": "npm: npm install -g @openai/codex\nnix: nix profile install nixpkgs#codex\nResmî: https://github.com/openai/codex#installation\n",
-      "stars": 137419
+      "stars": 137529
     },
     {
       "id": "cointop",
@@ -2947,7 +2947,7 @@
         "@github/copilot"
       ],
       "install_notes": "npm: npm install -g @github/copilot\nResmî: https://github.com/github/copilot-cli\n",
-      "stars": 11511
+      "stars": 11520
     },
     {
       "id": "cosign",
@@ -2972,8 +2972,8 @@
         "cosign"
       ],
       "install_notes": "pacman: sudo pacman -S cosign\nbrew: brew install cosign\nnix: nix profile install nixpkgs#cosign\ngo: go install github.com/sigstore/cosign/v2/cmd/cosign@latest\nResmî: https://docs.sigstore.dev/cosign/system_config/installation/\n",
-      "stars": 6506,
-      "installs": 55101
+      "stars": 6508,
+      "installs": 54994
     },
     {
       "id": "cotp",
@@ -3024,7 +3024,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S cowsay\napt: sudo apt install cowsay\nbrew: brew install cowsay\nnix: nix profile install nixpkgs#cowsay\n",
       "stars": 419,
-      "installs": 27198
+      "installs": 27077
     },
     {
       "id": "cpufetch",
@@ -3050,7 +3050,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S cpufetch\napt: sudo apt install cpufetch\nbrew: brew install cpufetch\nnix: nix profile install nixpkgs#cpufetch\nResmî: https://github.com/Dr-Noob/cpufetch\n",
       "stars": 2170,
-      "installs": 699
+      "installs": 703
     },
     {
       "id": "crane",
@@ -3073,8 +3073,8 @@
         "crane"
       ],
       "install_notes": "brew: brew install crane\nnix: nix profile install nixpkgs#crane\nResmî: https://github.com/google/go-containerregistry\n",
-      "stars": 4161,
-      "installs": 32579
+      "stars": 4164,
+      "installs": 32653
     },
     {
       "id": "crawl",
@@ -3123,8 +3123,8 @@
         "crictl"
       ],
       "install_notes": "pacman: sudo pacman -S crictl\nbrew: brew install cri-tools\nResmî: https://github.com/kubernetes-sigs/cri-tools\n",
-      "stars": 2035,
-      "installs": 839
+      "stars": 2036,
+      "installs": 838
     },
     {
       "id": "croc",
@@ -3149,8 +3149,8 @@
         "croc"
       ],
       "install_notes": "pacman: sudo pacman -S croc\nbrew: brew install croc\nnix: nix profile install nixpkgs#croc\nResmî: https://github.com/schollz/croc\n",
-      "stars": 41112,
-      "installs": 23047
+      "stars": 41120,
+      "installs": 23148
     },
     {
       "id": "crush",
@@ -3173,7 +3173,7 @@
         "charmbracelet/tap/crush"
       ],
       "install_notes": "brew: brew install charmbracelet/tap/crush\nnix: nix profile install nixpkgs#crush\ngo: go install github.com/charmbracelet/crush@latest\nResmî: https://github.com/charmbracelet/crush\n",
-      "stars": 29276
+      "stars": 29291
     },
     {
       "id": "cscope",
@@ -3221,8 +3221,8 @@
         "csvlens"
       ],
       "install_notes": "cargo: cargo install csvlens\nbrew: brew install csvlens\nnix: nix profile install nixpkgs#csvlens\nResmî: https://github.com/YS-L/csvlens\n",
-      "stars": 4054,
-      "installs": 4359
+      "stars": 4055,
+      "installs": 4418
     },
     {
       "id": "ctop",
@@ -3245,8 +3245,8 @@
         "ctop"
       ],
       "install_notes": "brew: brew install ctop\nnix: nix profile install nixpkgs#ctop\nResmî: https://github.com/bcicen/ctop#installation\n",
-      "stars": 17859,
-      "installs": 3813
+      "stars": 17861,
+      "installs": 3793
     },
     {
       "id": "curl",
@@ -3271,7 +3271,7 @@
         "curl"
       ],
       "install_notes": "apt: sudo apt install curl\nbrew: brew install curl\npacman: sudo pacman -S curl\nnix: nix profile install nixpkgs#curl\nResmî: https://curl.se/docs/install.html\n",
-      "installs": 299060
+      "installs": 298434
     },
     {
       "id": "curlie",
@@ -3300,7 +3300,7 @@
         "repo": "rs/curlie"
       },
       "stars": 3738,
-      "installs": 2440
+      "installs": 2476
     },
     {
       "id": "dash",
@@ -3372,8 +3372,8 @@
         "dblab"
       ],
       "install_notes": "brew: brew install dblab\nnix: nix profile install nixpkgs#dblab\nResmî: https://github.com/danvergara/dblab\n",
-      "stars": 3253,
-      "installs": 1204
+      "stars": 3254,
+      "installs": 1215
     },
     {
       "id": "dbmate",
@@ -3396,8 +3396,8 @@
         "dbmate"
       ],
       "install_notes": "brew: brew install dbmate\nnpm: npm install -g dbmate\nnix: nix profile install nixpkgs#dbmate\nResmî: https://github.com/amacneil/dbmate\n",
-      "stars": 7586,
-      "installs": 8603
+      "stars": 7589,
+      "installs": 8624
     },
     {
       "id": "ddgr",
@@ -3423,7 +3423,7 @@
       ],
       "install_notes": "pipx: pipx install ddgr\nbrew: brew install ddgr\napt: sudo apt install ddgr\npacman: sudo pacman -S ddgr\nnix: nix profile install nixpkgs#ddgr\nResmî: https://github.com/jarun/ddgr#installation\n",
       "stars": 3583,
-      "installs": 2349
+      "installs": 2346
     },
     {
       "id": "delta",
@@ -3448,8 +3448,8 @@
         "git-delta"
       ],
       "install_notes": "brew: brew install git-delta\ncargo: cargo install git-delta\napt: sudo apt install git-delta\npacman: sudo pacman -S git-delta\nnix: nix profile install nixpkgs#delta\nResmî: https://github.com/dandavison/delta#installation\n",
-      "stars": 33085,
-      "installs": 115728
+      "stars": 33127,
+      "installs": 116765
     },
     {
       "id": "delve",
@@ -3474,8 +3474,8 @@
         "delve"
       ],
       "install_notes": "pacman: sudo pacman -S delve\napt: sudo apt install delve\nbrew: brew install delve\nnix: nix profile install nixpkgs#delve\nResmî: https://github.com/go-delve/delve\n",
-      "stars": 24986,
-      "installs": 8920
+      "stars": 24987,
+      "installs": 8910
     },
     {
       "id": "deno",
@@ -3500,7 +3500,7 @@
         "deno"
       ],
       "install_notes": "pacman: sudo pacman -S deno\nbrew: brew install deno\nnix: nix profile install nixpkgs#deno\nResmî: https://deno.com/\n",
-      "installs": 166821
+      "installs": 167129
     },
     {
       "id": "desed",
@@ -3561,7 +3561,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#devpod\nHazır ikili: https://github.com/loft-sh/devpod/releases\nResmî: https://devpod.sh/\n",
-      "stars": 15358
+      "stars": 15360
     },
     {
       "id": "dhex",
@@ -3634,7 +3634,7 @@
         "difftastic"
       ],
       "install_notes": "pacman: sudo pacman -S difftastic\ncargo: cargo install difftastic\nbrew: brew install difftastic\nnix: nix profile install nixpkgs#difftastic\nResmî: https://difftastic.wilfred.me.uk/\n",
-      "installs": 27710
+      "installs": 27973
     },
     {
       "id": "dig",
@@ -3659,7 +3659,7 @@
         "bind"
       ],
       "install_notes": "pacman: sudo pacman -S bind\napt: sudo apt install dnsutils\nbrew: brew install bind\nnix: nix profile install nixpkgs#dig\n",
-      "installs": 16373
+      "installs": 16348
     },
     {
       "id": "direnv",
@@ -3684,7 +3684,7 @@
         "direnv"
       ],
       "install_notes": "apt: sudo apt install direnv\nbrew: brew install direnv\npacman: sudo pacman -S direnv\nnix: nix profile install nixpkgs#direnv\nResmî: https://direnv.net/docs/installation.html\n",
-      "installs": 146419
+      "installs": 146658
     },
     {
       "id": "discordo",
@@ -3702,7 +3702,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#discordo\nResmî: https://github.com/ayn2op/discordo\n",
-      "stars": 5910
+      "stars": 5915
     },
     {
       "id": "diskonaut",
@@ -3727,7 +3727,7 @@
         "diskonaut"
       ],
       "install_notes": "pacman: sudo pacman -S diskonaut\ncargo: cargo install diskonaut\nResmî: https://github.com/imsnif/diskonaut\n",
-      "stars": 3170
+      "stars": 3169
     },
     {
       "id": "distrobox",
@@ -3755,8 +3755,8 @@
       "release": {
         "repo": "89luca89/distrobox"
       },
-      "stars": 13155,
-      "installs": 1817
+      "stars": 13159,
+      "installs": 1828
     },
     {
       "id": "dive",
@@ -3779,8 +3779,8 @@
         "dive"
       ],
       "install_notes": "brew: brew install dive\nnix: nix profile install nixpkgs#dive\nResmî: https://github.com/wagoodman/dive#installation\n",
-      "stars": 54794,
-      "installs": 9887
+      "stars": 54797,
+      "installs": 9867
     },
     {
       "id": "dmidecode",
@@ -3870,7 +3870,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#dockle\nHazır paketler (.deb/.rpm): https://github.com/goodwithtech/dockle/releases\nResmî: https://github.com/goodwithtech/dockle\n",
-      "stars": 3296
+      "stars": 3298
     },
     {
       "id": "dockly",
@@ -3895,7 +3895,7 @@
         "dockly"
       ],
       "install_notes": "brew: brew install dockly\nnpm: npm install -g dockly\nResmî: https://github.com/lirantal/dockly\n",
-      "stars": 4037,
+      "stars": 4038,
       "installs": 270
     },
     {
@@ -3919,8 +3919,8 @@
         "doctl"
       ],
       "install_notes": "brew: brew install doctl\nnix: nix profile install nixpkgs#doctl\nResmî: https://github.com/digitalocean/doctl\n",
-      "stars": 3456,
-      "installs": 50520
+      "stars": 3457,
+      "installs": 50830
     },
     {
       "id": "dog",
@@ -3969,8 +3969,8 @@
         "doggo"
       ],
       "install_notes": "pacman: sudo pacman -S doggo\nbrew: brew install doggo\nnix: nix profile install nixpkgs#doggo\ngo: go install github.com/mr-karan/doggo/cmd/doggo@latest\nResmî: https://github.com/mr-karan/doggo\n",
-      "stars": 4572,
-      "installs": 11058
+      "stars": 4576,
+      "installs": 11113
     },
     {
       "id": "dolphie",
@@ -3996,8 +3996,8 @@
       "release": {
         "repo": "charles-001/dolphie"
       },
-      "stars": 1210,
-      "installs": 757
+      "stars": 1209,
+      "installs": 737
     },
     {
       "id": "dprint",
@@ -4020,7 +4020,7 @@
         "dprint"
       ],
       "install_notes": "brew: brew install dprint\ncargo: cargo install dprint\nnix: nix profile install nixpkgs#dprint\nResmî: https://dprint.dev/\n",
-      "installs": 6639
+      "installs": 6669
     },
     {
       "id": "dry",
@@ -4089,7 +4089,7 @@
         "repo": "amir20/dtop"
       },
       "stars": 1512,
-      "installs": 2809
+      "installs": 2817
     },
     {
       "id": "dua-cli",
@@ -4114,7 +4114,7 @@
         "dua-cli"
       ],
       "install_notes": "pacman: sudo pacman -S dua-cli\ncargo: cargo install dua-cli\nnix: nix profile install nixpkgs#dua\nResmî: https://github.com/Byron/dua-cli\n",
-      "stars": 6590
+      "stars": 6625
     },
     {
       "id": "duckdb",
@@ -4137,7 +4137,7 @@
         "duckdb"
       ],
       "install_notes": "brew: brew install duckdb\nnix: nix profile install nixpkgs#duckdb\nResmî: https://duckdb.org/\n",
-      "installs": 63808
+      "installs": 63956
     },
     {
       "id": "ducker",
@@ -4205,7 +4205,7 @@
         "asset_pattern": "duf_{version}_linux_x86_64.tar.gz",
         "checksum_asset_pattern": "checksums.txt"
       },
-      "stars": 15411
+      "stars": 15413
     },
     {
       "id": "durdraw",
@@ -4231,7 +4231,7 @@
       "release": {
         "repo": "cmang/durdraw"
       },
-      "stars": 1876,
+      "stars": 1878,
       "installs": 433
     },
     {
@@ -4256,8 +4256,8 @@
         "du-dust"
       ],
       "install_notes": "cargo: cargo install du-dust\nbrew: brew install dust\nnix: nix profile install nixpkgs#dust\nResmî: https://github.com/bootandy/dust#installation\n",
-      "stars": 12900,
-      "installs": 39991
+      "stars": 12930,
+      "installs": 40115
     },
     {
       "id": "dysk",
@@ -4280,7 +4280,7 @@
         "dysk"
       ],
       "install_notes": "brew: brew install dysk\ncargo: cargo install dysk\nnix: nix profile install nixpkgs#dysk\nResmî: https://dystroy.org/dysk/\n",
-      "installs": 32749
+      "installs": 32680
     },
     {
       "id": "e1s",
@@ -4306,8 +4306,8 @@
       "release": {
         "repo": "keidarcy/e1s"
       },
-      "stars": 951,
-      "installs": 393
+      "stars": 952,
+      "installs": 402
     },
     {
       "id": "edi",
@@ -4350,7 +4350,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S editorconfig-checker\nbrew: brew install editorconfig-checker\n",
       "stars": 663,
-      "installs": 3084
+      "installs": 3081
     },
     {
       "id": "eget",
@@ -4373,8 +4373,8 @@
         "eget"
       ],
       "install_notes": "brew: brew install eget\nnix: nix profile install nixpkgs#eget\nResmî: https://github.com/zyedidia/eget\n",
-      "stars": 2116,
-      "installs": 1411
+      "stars": 2118,
+      "installs": 1412
     },
     {
       "id": "eksctl",
@@ -4397,7 +4397,7 @@
         "eksctl"
       ],
       "install_notes": "brew: brew install eksctl\nnix: nix profile install nixpkgs#eksctl\nResmî: https://eksctl.io/\n",
-      "installs": 24046
+      "installs": 24060
     },
     {
       "id": "elia",
@@ -4496,7 +4496,7 @@
         "emacs"
       ],
       "install_notes": "apt: sudo apt install emacs\nbrew: brew install emacs\npacman: sudo pacman -S emacs\nnix: nix profile install nixpkgs#emacs\nResmî: https://www.gnu.org/software/emacs/download.html\n",
-      "installs": 33808
+      "installs": 33640
     },
     {
       "id": "endcord",
@@ -4514,7 +4514,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "Hazır ikili: https://github.com/sparklost/endcord/releases\nResmî: https://github.com/sparklost/endcord\n",
-      "stars": 1053
+      "stars": 1052
     },
     {
       "id": "entr",
@@ -4539,7 +4539,7 @@
         "entr"
       ],
       "install_notes": "pacman: sudo pacman -S entr\napt: sudo apt install entr\nbrew: brew install entr\nnix: nix profile install nixpkgs#entr\n",
-      "installs": 9315
+      "installs": 9316
     },
     {
       "id": "erdtree",
@@ -4630,7 +4630,7 @@
         "etcd-client"
       ],
       "install_notes": "apt: sudo apt install etcd-client\nbrew: brew install etcd\nResmî: https://etcd.io/\n",
-      "installs": 8097
+      "installs": 8073
     },
     {
       "id": "euporie",
@@ -4654,7 +4654,7 @@
         "euporie"
       ],
       "install_notes": "pipx: pipx install euporie\nResmî: https://github.com/joouha/euporie\n",
-      "stars": 2725
+      "stars": 2727
     },
     {
       "id": "exiftool",
@@ -4679,7 +4679,7 @@
         "perl-image-exiftool"
       ],
       "install_notes": "pacman: sudo pacman -S perl-image-exiftool\napt: sudo apt install libimage-exiftool-perl\nbrew: brew install exiftool\nnix: nix profile install nixpkgs#exiftool\n",
-      "installs": 143343
+      "installs": 146079
     },
     {
       "id": "eza",
@@ -4719,7 +4719,7 @@
         "tag_prefix": "v",
         "asset_pattern": "eza_x86_64-unknown-linux-musl.tar.gz"
       },
-      "stars": 24310
+      "stars": 24351
     },
     {
       "id": "f2",
@@ -4742,7 +4742,7 @@
         "f2"
       ],
       "install_notes": "brew: brew install f2\nnix: nix profile install nixpkgs#f2\nResmî: https://f2.freshman.tech/\n",
-      "installs": 262
+      "installs": 261
     },
     {
       "id": "fabric-ai",
@@ -4767,7 +4767,7 @@
         "fabric"
       ],
       "install_notes": "pacman: sudo pacman -S fabric\nnix: nix profile install nixpkgs#fabric-ai\nResmî: https://github.com/danielmiessler/fabric\n",
-      "stars": 44860
+      "stars": 44877
     },
     {
       "id": "fail2ban",
@@ -4792,7 +4792,7 @@
         "fail2ban"
       ],
       "install_notes": "pacman: sudo pacman -S fail2ban\napt: sudo apt install fail2ban\nnix: nix profile install nixpkgs#fail2ban\nResmî: https://github.com/fail2ban/fail2ban\n",
-      "stars": 19184
+      "stars": 19202
     },
     {
       "id": "far2l",
@@ -4810,7 +4810,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "AUR: paru -S far2l\nnix: nix profile install nixpkgs#far2l\nResmî: https://github.com/elfmz/far2l\n",
-      "stars": 2249
+      "stars": 2250
     },
     {
       "id": "fasd",
@@ -4835,7 +4835,7 @@
         "fasd"
       ],
       "install_notes": "pacman: sudo pacman -S fasd\nnix: nix profile install nixpkgs#fasd\n",
-      "stars": 5891
+      "stars": 5890
     },
     {
       "id": "fastfetch",
@@ -4858,8 +4858,8 @@
         "fastfetch"
       ],
       "install_notes": "brew: brew install fastfetch\npacman: sudo pacman -S fastfetch\nnix: nix profile install nixpkgs#fastfetch\nResmî: https://github.com/fastfetch-cli/fastfetch#installation\n",
-      "stars": 25563,
-      "installs": 217384
+      "stars": 25581,
+      "installs": 216021
     },
     {
       "id": "fd",
@@ -4884,8 +4884,8 @@
         "fd-find"
       ],
       "install_notes": "brew: brew install fd\napt: sudo apt install fd-find  # ikili adı bazen fdfind\ncargo: cargo install fd-find\npacman: sudo pacman -S fd\nnix: nix profile install nixpkgs#fd\nResmî: https://github.com/sharkdp/fd#installation\n",
-      "stars": 45421,
-      "installs": 276209
+      "stars": 45460,
+      "installs": 276985
     },
     {
       "id": "fdupes",
@@ -4961,8 +4961,8 @@
         "feroxbuster"
       ],
       "install_notes": "brew: brew install feroxbuster\ncargo: cargo install feroxbuster\nnix: nix profile install nixpkgs#feroxbuster\nResmî: https://github.com/epi052/feroxbuster\n",
-      "stars": 8215,
-      "installs": 3149
+      "stars": 8218,
+      "installs": 3153
     },
     {
       "id": "fff",
@@ -5005,7 +5005,7 @@
         "ffmpeg"
       ],
       "install_notes": "apt: sudo apt install ffmpeg\nbrew: brew install ffmpeg\npacman: sudo pacman -S ffmpeg\nnix: nix profile install nixpkgs#ffmpeg\nResmî: https://ffmpeg.org/download.html\n",
-      "installs": 1785909
+      "installs": 1791234
     },
     {
       "id": "ffuf",
@@ -5030,8 +5030,8 @@
         "ffuf"
       ],
       "install_notes": "apt: sudo apt install ffuf\nbrew: brew install ffuf\nnix: nix profile install nixpkgs#ffuf\nResmî: https://github.com/ffuf/ffuf\n",
-      "stars": 17165,
-      "installs": 10595
+      "stars": 17173,
+      "installs": 10666
     },
     {
       "id": "figlet",
@@ -5056,7 +5056,7 @@
         "figlet"
       ],
       "install_notes": "pacman: sudo pacman -S figlet\napt: sudo apt install figlet\nbrew: brew install figlet\nnix: nix profile install nixpkgs#figlet\n",
-      "installs": 14605
+      "installs": 14595
     },
     {
       "id": "fio",
@@ -5081,8 +5081,8 @@
         "fio"
       ],
       "install_notes": "pacman: sudo pacman -S fio\napt: sudo apt install fio\nbrew: brew install fio\nnix: nix profile install nixpkgs#fio\nResmî: https://github.com/axboe/fio\n",
-      "stars": 6446,
-      "installs": 6067
+      "stars": 6449,
+      "installs": 6102
     },
     {
       "id": "fish",
@@ -5107,7 +5107,7 @@
         "fish"
       ],
       "install_notes": "pacman: sudo pacman -S fish\napt: sudo apt install fish\nbrew: brew install fish\nnix: nix profile install nixpkgs#fish\nResmî: https://fishshell.com/\n",
-      "installs": 149880
+      "installs": 150312
     },
     {
       "id": "flamegraph",
@@ -5125,7 +5125,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "Resmî: https://github.com/brendangregg/FlameGraph\n",
-      "stars": 19862
+      "stars": 19865
     },
     {
       "id": "flatpak",
@@ -5172,7 +5172,7 @@
         "flux"
       ],
       "install_notes": "brew: brew install flux\nResmî: https://fluxcd.io/\n",
-      "installs": 3886
+      "installs": 3893
     },
     {
       "id": "flyctl",
@@ -5195,7 +5195,7 @@
         "flyctl"
       ],
       "install_notes": "brew: brew install flyctl\nnix: nix profile install nixpkgs#flyctl\nResmî: https://fly.io/docs/flyctl/\n",
-      "installs": 193792
+      "installs": 194119
     },
     {
       "id": "fnm",
@@ -5218,8 +5218,8 @@
         "fnm"
       ],
       "install_notes": "brew: brew install fnm\ncargo: cargo install fnm\nnix: nix profile install nixpkgs#fnm\nResmî: https://github.com/Schniz/fnm\n",
-      "stars": 27583,
-      "installs": 72193
+      "stars": 27591,
+      "installs": 72486
     },
     {
       "id": "fortune-mod",
@@ -5269,7 +5269,7 @@
       "release": {
         "repo": "charmbracelet/freeze"
       },
-      "stars": 4933
+      "stars": 4936
     },
     {
       "id": "fresh-editor",
@@ -5294,7 +5294,7 @@
         "@fresh-editor/fresh-editor"
       ],
       "install_notes": "cargo: cargo install fresh-editor\nnpm: npm install -g @fresh-editor/fresh-editor\nnix: nix profile install nixpkgs#fresh-editor\nResmî: https://github.com/sinelaw/fresh\n",
-      "stars": 9671
+      "stars": 9688
     },
     {
       "id": "frogmouth",
@@ -5343,7 +5343,7 @@
         "frotz"
       ],
       "install_notes": "apt: sudo apt install frotz\nbrew: brew install frotz\nnix: nix profile install nixpkgs#frotz\nResmî: https://gitlab.com/DavidGriffith/frotz\n",
-      "installs": 488
+      "installs": 480
     },
     {
       "id": "fselect",
@@ -5367,7 +5367,7 @@
       ],
       "install_notes": "brew: brew install fselect\ncargo: cargo install fselect\nnix: nix profile install nixpkgs#fselect\nResmî: https://github.com/jhspetersson/fselect\n",
       "stars": 4482,
-      "installs": 1343
+      "installs": 1347
     },
     {
       "id": "fx",
@@ -5392,8 +5392,8 @@
         "fx"
       ],
       "install_notes": "npm: npm install -g fx\nbrew: brew install fx\nnix: nix profile install nixpkgs#fx\nResmî: https://fx.wtf/\n",
-      "stars": 20730,
-      "installs": 11062
+      "stars": 20731,
+      "installs": 11049
     },
     {
       "id": "fzf",
@@ -5436,7 +5436,7 @@
         "asset_pattern": "fzf-{version}-linux_amd64.tar.gz",
         "checksum_asset_pattern": "fzf_{version}_checksums.txt"
       },
-      "stars": 84851
+      "stars": 84943
     },
     {
       "id": "fzy",
@@ -5461,8 +5461,8 @@
         "fzy"
       ],
       "install_notes": "pacman: sudo pacman -S fzy\napt: sudo apt install fzy\nbrew: brew install fzy\nnix: nix profile install nixpkgs#fzy\nResmî: https://github.com/jhawthorn/fzy\n",
-      "stars": 3320,
-      "installs": 1470
+      "stars": 3321,
+      "installs": 1473
     },
     {
       "id": "gallery-dl",
@@ -5487,8 +5487,8 @@
         "gallery-dl"
       ],
       "install_notes": "pacman: sudo pacman -S gallery-dl\napt: sudo apt install gallery-dl\nbrew: brew install gallery-dl\npipx: pipx install gallery-dl\nnix: nix profile install nixpkgs#gallery-dl\nResmî: https://github.com/mikf/gallery-dl\n",
-      "stars": 20768,
-      "installs": 35880
+      "stars": 20797,
+      "installs": 36149
     },
     {
       "id": "gcloud",
@@ -5530,7 +5530,7 @@
         "gdb"
       ],
       "install_notes": "pacman: sudo pacman -S gdb\napt: sudo apt install gdb\nbrew: brew install gdb\nnix: nix profile install nixpkgs#gdb\n",
-      "installs": 24547
+      "installs": 24500
     },
     {
       "id": "gdu",
@@ -5553,8 +5553,8 @@
         "gdu"
       ],
       "install_notes": "brew: brew install gdu\nnix: nix profile install nixpkgs#gdu\ngo: go install github.com/dundee/gdu/v5/cmd/gdu@latest\nResmî: https://github.com/dundee/gdu#installation\n",
-      "stars": 6248,
-      "installs": 14694
+      "stars": 6255,
+      "installs": 14689
     },
     {
       "id": "gemini-cli",
@@ -5579,7 +5579,7 @@
         "@google/gemini-cli"
       ],
       "install_notes": "npm: npm install -g @google/gemini-cli\nnix: nix profile install nixpkgs#gemini-cli\nResmî: https://github.com/google-gemini/gemini-cli\n",
-      "stars": 109660
+      "stars": 109741
     },
     {
       "id": "genact",
@@ -5604,8 +5604,8 @@
         "genact"
       ],
       "install_notes": "pacman: sudo pacman -S genact\nbrew: brew install genact\ncargo: cargo install genact\nnix: nix profile install nixpkgs#genact\nResmî: https://github.com/svenstaro/genact\n",
-      "stars": 12262,
-      "installs": 1861
+      "stars": 12261,
+      "installs": 1865
     },
     {
       "id": "ggc",
@@ -5632,7 +5632,7 @@
         "repo": "bmf-san/ggc"
       },
       "stars": 288,
-      "installs": 915
+      "installs": 914
     },
     {
       "id": "gh",
@@ -5657,7 +5657,7 @@
         "gh"
       ],
       "install_notes": "brew: brew install gh\napt: sudo apt install gh\npacman: sudo pacman -S github-cli\nnix: nix profile install nixpkgs#gh\nResmî: https://cli.github.com/\n",
-      "installs": 3281979
+      "installs": 3299982
     },
     {
       "id": "gh-dash",
@@ -5675,7 +5675,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#gh-dash\ngh: gh extension install dlvhdr/gh-dash\nResmî: https://github.com/dlvhdr/gh-dash#installation\n",
-      "stars": 12803
+      "stars": 12807
     },
     {
       "id": "gifsicle",
@@ -5700,7 +5700,7 @@
         "gifsicle"
       ],
       "install_notes": "pacman: sudo pacman -S gifsicle\napt: sudo apt install gifsicle\nbrew: brew install gifsicle\nnix: nix profile install nixpkgs#gifsicle\nResmî: https://www.lcdf.org/gifsicle/\n",
-      "installs": 12221
+      "installs": 12282
     },
     {
       "id": "git-absorb",
@@ -5726,7 +5726,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S git-absorb\ncargo: cargo install git-absorb\nbrew: brew install git-absorb\nnix: nix profile install nixpkgs#git-absorb\n",
       "stars": 5772,
-      "installs": 2305
+      "installs": 2304
     },
     {
       "id": "git-cliff",
@@ -5751,8 +5751,8 @@
         "git-cliff"
       ],
       "install_notes": "pacman: sudo pacman -S git-cliff\ncargo: cargo install git-cliff\nbrew: brew install git-cliff\nnix: nix profile install nixpkgs#git-cliff\n",
-      "stars": 12456,
-      "installs": 5152
+      "stars": 12462,
+      "installs": 5165
     },
     {
       "id": "git-crypt",
@@ -5777,7 +5777,7 @@
         "git-crypt"
       ],
       "install_notes": "pacman: sudo pacman -S git-crypt\napt: sudo apt install git-crypt\nbrew: brew install git-crypt\nnix: nix profile install nixpkgs#git-crypt\nResmî: https://www.agwa.name/projects/git-crypt/\n",
-      "installs": 36814
+      "installs": 36715
     },
     {
       "id": "git-extras",
@@ -5803,7 +5803,7 @@
       ],
       "install_notes": "apt: sudo apt install git-extras\nbrew: brew install git-extras\nnix: nix profile install nixpkgs#git-extras\nResmî: https://github.com/tj/git-extras\n",
       "stars": 18130,
-      "installs": 4888
+      "installs": 4866
     },
     {
       "id": "git-filter-repo",
@@ -5828,8 +5828,8 @@
         "git-filter-repo"
       ],
       "install_notes": "pacman: sudo pacman -S git-filter-repo\napt: sudo apt install git-filter-repo\nbrew: brew install git-filter-repo\npipx: pipx install git-filter-repo\nnix: nix profile install nixpkgs#git-filter-repo\nResmî: https://github.com/newren/git-filter-repo\n",
-      "stars": 13593,
-      "installs": 90782
+      "stars": 13599,
+      "installs": 90835
     },
     {
       "id": "git-lfs",
@@ -5854,7 +5854,7 @@
         "git-lfs"
       ],
       "install_notes": "pacman: sudo pacman -S git-lfs\napt: sudo apt install git-lfs\nbrew: brew install git-lfs\nnix: nix profile install nixpkgs#git-lfs\n",
-      "installs": 251723
+      "installs": 252007
     },
     {
       "id": "git-quick-stats",
@@ -5880,7 +5880,7 @@
       ],
       "install_notes": "apt: sudo apt install git-quick-stats\nbrew: brew install git-quick-stats\nnix: nix profile install nixpkgs#git-quick-stats\nResmî: https://github.com/arzzen/git-quick-stats\n",
       "stars": 7014,
-      "installs": 2287
+      "installs": 2285
     },
     {
       "id": "git-town",
@@ -5905,8 +5905,8 @@
         "git-town"
       ],
       "install_notes": "pacman: sudo pacman -S git-town\nbrew: brew install git-town\nnix: nix profile install nixpkgs#git-town\nDebian/Ubuntu: yayınladığı git-town_linux_intel_64.deb dosyasını indirip sudo apt-get install git-town_linux_intel_64.deb\nRedHat: rpm -i git-town_linux_intel_64.rpm\nKomutlar git-town olarak çalışır; git town komutu da aynı ikiliyi çağırır.\nResmî: https://www.git-town.com/install.html\n",
-      "stars": 3407,
-      "installs": 3479
+      "stars": 3410,
+      "installs": 3478
     },
     {
       "id": "gitleaks",
@@ -5931,8 +5931,8 @@
         "gitleaks"
       ],
       "install_notes": "pacman: sudo pacman -S gitleaks\nbrew: brew install gitleaks\nnix: nix profile install nixpkgs#gitleaks\nResmî: https://github.com/gitleaks/gitleaks\n",
-      "stars": 31572,
-      "installs": 139526
+      "stars": 31626,
+      "installs": 140433
     },
     {
       "id": "gitoxide",
@@ -5960,7 +5960,7 @@
       "release": {
         "repo": "Byron/gitoxide"
       },
-      "stars": 12198,
+      "stars": 12201,
       "installs": 1225
     },
     {
@@ -5984,8 +5984,8 @@
         "gitsign"
       ],
       "install_notes": "brew: brew install gitsign\nnix: nix profile install nixpkgs#gitsign\nResmî: https://github.com/sigstore/gitsign\n",
-      "stars": 1136,
-      "installs": 456
+      "stars": 1140,
+      "installs": 461
     },
     {
       "id": "gitu",
@@ -6010,7 +6010,7 @@
         "gitu"
       ],
       "install_notes": "pacman: sudo pacman -S gitu\nnix: nix profile install nixpkgs#gitu\nResmî: https://github.com/altsem/gitu\n",
-      "stars": 2974
+      "stars": 2977
     },
     {
       "id": "gitui",
@@ -6035,8 +6035,8 @@
         "gitui"
       ],
       "install_notes": "cargo: cargo install gitui\nbrew: brew install gitui\npacman: sudo pacman -S gitui\nnix: nix profile install nixpkgs#gitui\nResmî: https://github.com/extrawurst/gitui#installation\n",
-      "stars": 22702,
-      "installs": 9385
+      "stars": 22707,
+      "installs": 9377
     },
     {
       "id": "glab",
@@ -6061,7 +6061,7 @@
         "glab"
       ],
       "install_notes": "pacman: sudo pacman -S glab\nbrew: brew install glab\nnix: nix profile install nixpkgs#glab\nResmî: https://gitlab.com/gitlab-org/cli\n",
-      "installs": 423263
+      "installs": 422752
     },
     {
       "id": "glances",
@@ -6086,8 +6086,8 @@
         "glances"
       ],
       "install_notes": "pipx: pipx install glances\napt: sudo apt install glances\nbrew: brew install glances\npacman: sudo pacman -S glances\nnix: nix profile install nixpkgs#glances\nResmî: https://glances.readthedocs.io/en/latest/install.html\n",
-      "stars": 34052,
-      "installs": 47492
+      "stars": 34066,
+      "installs": 47375
     },
     {
       "id": "glow",
@@ -6110,8 +6110,8 @@
         "glow"
       ],
       "install_notes": "brew: brew install glow\nnix: nix profile install nixpkgs#glow\ngo: go install github.com/charmbracelet/glow@latest\nResmî: https://github.com/charmbracelet/glow#installation\n",
-      "stars": 28363,
-      "installs": 70633
+      "stars": 28407,
+      "installs": 71777
     },
     {
       "id": "gnuchess",
@@ -6136,7 +6136,7 @@
         "gnuchess"
       ],
       "install_notes": "pacman: sudo pacman -S gnuchess\napt: sudo apt install gnuchess\nbrew: brew install gnu-chess\nnix: nix profile install nixpkgs#gnuchess\nResmî: https://www.gnu.org/software/chess/\n",
-      "installs": 240
+      "installs": 243
     },
     {
       "id": "go",
@@ -6161,7 +6161,7 @@
         "go"
       ],
       "install_notes": "pacman: sudo pacman -S go\napt: sudo apt install golang-go\nbrew: brew install go\nnix: nix profile install nixpkgs#go\nResmî: https://go.dev/\n",
-      "installs": 1225042
+      "installs": 1220334
     },
     {
       "id": "goaccess",
@@ -6235,8 +6235,8 @@
         "gobuster"
       ],
       "install_notes": "apt: sudo apt install gobuster\nbrew: brew install gobuster\nnix: nix profile install nixpkgs#gobuster\nResmî: https://github.com/OJ/gobuster\n",
-      "stars": 14383,
-      "installs": 7088
+      "stars": 14390,
+      "installs": 7083
     },
     {
       "id": "goful",
@@ -6279,7 +6279,7 @@
         "golangci-lint"
       ],
       "install_notes": "pacman: sudo pacman -S golangci-lint\nbrew: brew install golangci-lint\nnix: nix profile install nixpkgs#golangci-lint\nResmî: https://golangci-lint.run/\n",
-      "installs": 145316
+      "installs": 144416
     },
     {
       "id": "gomuks",
@@ -6297,7 +6297,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "go: go install maunium.net/go/gomuks@latest\nResmî: https://github.com/tulir/gomuks\n",
-      "stars": 1739
+      "stars": 1740
     },
     {
       "id": "gonzo",
@@ -6322,8 +6322,8 @@
         "gonzo"
       ],
       "install_notes": "brew: brew install gonzo\nnix: nix profile install nixpkgs#gonzo\nResmî: https://github.com/control-theory/gonzo\n",
-      "stars": 2804,
-      "installs": 1624
+      "stars": 2806,
+      "installs": 1612
     },
     {
       "id": "goose",
@@ -6368,8 +6368,8 @@
       "release": {
         "repo": "gopasspw/gopass"
       },
-      "stars": 7353,
-      "installs": 3529
+      "stars": 7356,
+      "installs": 3541
     },
     {
       "id": "gopls",
@@ -6437,7 +6437,7 @@
       ],
       "install_notes": "cargo: cargo install gpg-tui\nbrew: brew install gpg-tui\nnix: nix profile install nixpkgs#gpg-tui\nResmî: https://github.com/orhun/gpg-tui#installation\n",
       "stars": 1782,
-      "installs": 519
+      "installs": 520
     },
     {
       "id": "gping",
@@ -6461,8 +6461,8 @@
         "gping"
       ],
       "install_notes": "brew: brew install gping\ncargo: cargo install gping\nnix: nix profile install nixpkgs#gping\nResmî: https://github.com/orf/gping#installation\n",
-      "stars": 12764,
-      "installs": 7944
+      "stars": 12766,
+      "installs": 7984
     },
     {
       "id": "gptme",
@@ -6486,7 +6486,7 @@
         "gptme"
       ],
       "install_notes": "pipx: pipx install gptme\nResmî: https://github.com/gptme/gptme\n",
-      "stars": 4504
+      "stars": 4507
     },
     {
       "id": "greed",
@@ -6533,8 +6533,8 @@
         "grpcurl"
       ],
       "install_notes": "brew: brew install grpcurl\nnix: nix profile install nixpkgs#grpcurl\nResmî: https://github.com/fullstorydev/grpcurl\n",
-      "stars": 12894,
-      "installs": 30302
+      "stars": 12895,
+      "installs": 30225
     },
     {
       "id": "grype",
@@ -6557,8 +6557,8 @@
         "grype"
       ],
       "install_notes": "AUR: paru -S grype\nbrew: brew install grype\nnix: nix profile install nixpkgs#grype\nResmî: https://github.com/anchore/grype\n",
-      "stars": 13410,
-      "installs": 35916
+      "stars": 13425,
+      "installs": 35940
     },
     {
       "id": "gtrash",
@@ -6608,8 +6608,8 @@
         "gum"
       ],
       "install_notes": "brew: brew install gum\nnix: nix profile install nixpkgs#gum\ngo: go install github.com/charmbracelet/gum@latest\nResmî: https://github.com/charmbracelet/gum#installation\n",
-      "stars": 24788,
-      "installs": 32965
+      "stars": 24835,
+      "installs": 32911
     },
     {
       "id": "gurk",
@@ -6633,7 +6633,7 @@
         "gurk"
       ],
       "install_notes": "cargo: cargo install gurk\nResmî: https://github.com/boxdot/gurk-rs\n",
-      "stars": 1418
+      "stars": 1419
     },
     {
       "id": "hackernews-tui",
@@ -6680,8 +6680,8 @@
         "hadolint"
       ],
       "install_notes": "AUR: paru -S hadolint\nbrew: brew install hadolint\nnix: nix profile install nixpkgs#hadolint\nResmî: https://github.com/hadolint/hadolint\n",
-      "stars": 12564,
-      "installs": 29896
+      "stars": 12568,
+      "installs": 29993
     },
     {
       "id": "handbrake-cli",
@@ -6729,7 +6729,7 @@
         "harlequin"
       ],
       "install_notes": "pipx: pipx install harlequin\nuv: uv tool install harlequin\nnix: nix profile install nixpkgs#harlequin\nResmî: https://harlequin.sh/\n",
-      "stars": 6553
+      "stars": 6556
     },
     {
       "id": "hashcat",
@@ -6776,7 +6776,7 @@
         "hatch"
       ],
       "install_notes": "brew: brew install hatch\npipx: pipx install hatch\nnix: nix profile install nixpkgs#hatch\nResmî: https://hatch.pypa.io/\n",
-      "installs": 6467
+      "installs": 6540
     },
     {
       "id": "hcloud",
@@ -6799,8 +6799,8 @@
         "hcloud"
       ],
       "install_notes": "brew: brew install hcloud\nnix: nix profile install nixpkgs#hcloud\nResmî: https://github.com/hetznercloud/cli\n",
-      "stars": 1885,
-      "installs": 22465
+      "stars": 1889,
+      "installs": 22666
     },
     {
       "id": "heaptrack",
@@ -6850,7 +6850,7 @@
         "helix-term"
       ],
       "install_notes": "brew: brew install helix\ncargo: cargo install --locked helix-term\nnix: nix profile install nixpkgs#helix\nResmî: https://docs.helix-editor.com/install.html\n",
-      "installs": 22650
+      "installs": 22757
     },
     {
       "id": "helm",
@@ -6873,7 +6873,7 @@
         "helm"
       ],
       "install_notes": "brew: brew install helm\nnix: nix profile install nixpkgs#kubernetes-helm\ncurl: curl https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash\nResmî: https://helm.sh/docs/intro/install/\n",
-      "installs": 489239
+      "installs": 488724
     },
     {
       "id": "helmfile",
@@ -6898,8 +6898,8 @@
         "helmfile"
       ],
       "install_notes": "pacman: sudo pacman -S helmfile\nbrew: brew install helmfile\nnix: nix profile install nixpkgs#helmfile\nResmî: https://github.com/helmfile/helmfile\n",
-      "stars": 5238,
-      "installs": 40335
+      "stars": 5239,
+      "installs": 40387
     },
     {
       "id": "hexedit",
@@ -6949,8 +6949,8 @@
         "hexyl"
       ],
       "install_notes": "pacman: sudo pacman -S hexyl\napt: sudo apt install hexyl\nbrew: brew install hexyl\ncargo: cargo install hexyl\nnix: nix profile install nixpkgs#hexyl\nResmî: https://github.com/sharkdp/hexyl\n",
-      "stars": 10413,
-      "installs": 3527
+      "stars": 10438,
+      "installs": 3522
     },
     {
       "id": "himalaya",
@@ -6974,8 +6974,8 @@
         "himalaya"
       ],
       "install_notes": "cargo: cargo install himalaya\nbrew: brew install himalaya\nnix: nix profile install nixpkgs#himalaya\nResmî: https://github.com/pimalaya/himalaya#installation\n",
-      "stars": 7785,
-      "installs": 117189
+      "stars": 7798,
+      "installs": 117386
     },
     {
       "id": "hledger",
@@ -7000,7 +7000,7 @@
         "hledger"
       ],
       "install_notes": "pacman: sudo pacman -S hledger\nbrew: brew install hledger\nnix: nix profile install nixpkgs#hledger\nResmî: https://hledger.org/\n",
-      "installs": 4799
+      "installs": 4719
     },
     {
       "id": "hollywood",
@@ -7043,7 +7043,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#home-manager\nKılavuz: https://nix-community.github.io/home-manager/\nResmî: https://github.com/nix-community/home-manager\n",
-      "stars": 10594
+      "stars": 10599
     },
     {
       "id": "howdoi",
@@ -7093,7 +7093,7 @@
       ],
       "install_notes": "apt: sudo apt install hstr\nbrew: brew install hstr\nnix: nix profile install nixpkgs#hstr\nResmî: https://github.com/dvorka/hstr\n",
       "stars": 4471,
-      "installs": 1451
+      "installs": 1450
     },
     {
       "id": "hte",
@@ -7135,7 +7135,7 @@
         "htop"
       ],
       "install_notes": "apt: sudo apt install htop\nbrew: brew install htop\ndnf: sudo dnf install htop\npacman: sudo pacman -S htop\nnix: nix profile install nixpkgs#htop\nResmî: https://htop.dev/\n",
-      "installs": 250251
+      "installs": 250400
     },
     {
       "id": "httpie",
@@ -7160,7 +7160,7 @@
         "httpie"
       ],
       "install_notes": "brew: brew install httpie\npipx: pipx install httpie\napt: sudo apt install httpie\npacman: sudo pacman -S httpie\nnix: nix profile install nixpkgs#httpie\nResmî: https://httpie.io/docs/cli/installation\n",
-      "installs": 76351
+      "installs": 75387
     },
     {
       "id": "httpstat",
@@ -7183,8 +7183,8 @@
         "httpstat"
       ],
       "install_notes": "brew: brew install httpstat\npipx: pipx install httpstat\nnix: nix profile install nixpkgs#httpstat\nResmî: https://github.com/reorx/httpstat\n",
-      "stars": 6221,
-      "installs": 318
+      "stars": 6222,
+      "installs": 316
     },
     {
       "id": "httpx-pd",
@@ -7207,8 +7207,8 @@
         "httpx"
       ],
       "install_notes": "brew: brew install httpx\nResmî: https://github.com/projectdiscovery/httpx\n",
-      "stars": 10698,
-      "installs": 8553
+      "stars": 10710,
+      "installs": 8630
     },
     {
       "id": "httrack",
@@ -7233,7 +7233,7 @@
         "httrack"
       ],
       "install_notes": "pacman: sudo pacman -S httrack\napt: sudo apt install httrack\nbrew: brew install httrack\nnix: nix profile install nixpkgs#httrack\nResmî: https://www.httrack.com/\n",
-      "installs": 23838
+      "installs": 23909
     },
     {
       "id": "hunter",
@@ -7282,7 +7282,7 @@
         "hurl"
       ],
       "install_notes": "pacman: sudo pacman -S hurl\nbrew: brew install hurl\ncargo: cargo install hurl\nnix: nix profile install nixpkgs#hurl\nResmî: https://hurl.dev/\n",
-      "installs": 5003
+      "installs": 4987
     },
     {
       "id": "hwatch",
@@ -7306,7 +7306,7 @@
         "hwatch"
       ],
       "install_notes": "cargo: cargo install hwatch\nbrew: brew install hwatch\nnix: nix profile install nixpkgs#hwatch\nResmî: https://github.com/black-desk/hwatch\n",
-      "installs": 1922
+      "installs": 1915
     },
     {
       "id": "hwinfo",
@@ -7356,7 +7356,7 @@
         "hydra"
       ],
       "install_notes": "pacman: sudo pacman -S hydra\napt: sudo apt install hydra\nnix: nix profile install nixpkgs#thc-hydra\n",
-      "stars": 12639
+      "stars": 12652
     },
     {
       "id": "hyfetch",
@@ -7381,8 +7381,8 @@
         "hyfetch"
       ],
       "install_notes": "pacman: sudo pacman -S hyfetch\napt: sudo apt install hyfetch\nbrew: brew install hyfetch\npipx: pipx install hyfetch\nnix: nix profile install nixpkgs#hyfetch\nResmî: https://github.com/hykilpikonna/hyfetch\n",
-      "stars": 2174,
-      "installs": 2306
+      "stars": 2175,
+      "installs": 2292
     },
     {
       "id": "hyperfine",
@@ -7407,8 +7407,8 @@
         "hyperfine"
       ],
       "install_notes": "cargo: cargo install hyperfine\nbrew: brew install hyperfine\napt: sudo apt install hyperfine\npacman: sudo pacman -S hyperfine\nnix: nix profile install nixpkgs#hyperfine\nResmî: https://github.com/sharkdp/hyperfine#installation\n",
-      "stars": 29487,
-      "installs": 22605
+      "stars": 29530,
+      "installs": 22672
     },
     {
       "id": "iamb",
@@ -7434,8 +7434,8 @@
       "release": {
         "repo": "ulyssa/iamb"
       },
-      "stars": 1344,
-      "installs": 502
+      "stars": 1343,
+      "installs": 504
     },
     {
       "id": "iftop",
@@ -7509,7 +7509,7 @@
         "imagemagick"
       ],
       "install_notes": "pacman: sudo pacman -S imagemagick\napt: sudo apt install imagemagick\nbrew: brew install imagemagick\nnix: nix profile install nixpkgs#imagemagick\n",
-      "installs": 772309
+      "installs": 769631
     },
     {
       "id": "img2txt",
@@ -7558,7 +7558,7 @@
         "impala"
       ],
       "install_notes": "pacman: sudo pacman -S impala\nnix: nix profile install nixpkgs#impala\nResmî: https://github.com/pythops/impala\n",
-      "stars": 2901
+      "stars": 2904
     },
     {
       "id": "incus",
@@ -7605,7 +7605,7 @@
         "influxdb-cli"
       ],
       "install_notes": "brew: brew install influxdb-cli\nResmî: https://docs.influxdata.com/influxdb/\n",
-      "installs": 2495
+      "installs": 2500
     },
     {
       "id": "infracost",
@@ -7628,7 +7628,7 @@
         "infracost"
       ],
       "install_notes": "brew: brew install infracost\nnix: nix profile install nixpkgs#infracost\nResmî: https://www.infracost.io/\n",
-      "installs": 11602
+      "installs": 11582
     },
     {
       "id": "intel-gpu-tools",
@@ -7726,7 +7726,7 @@
         "ipcalc"
       ],
       "install_notes": "pacman: sudo pacman -S ipcalc\napt: sudo apt install ipcalc\nbrew: brew install ipcalc\nnix: nix profile install nixpkgs#ipcalc\nResmî: https://jodies.de/ipcalc\n",
-      "installs": 2524
+      "installs": 2517
     },
     {
       "id": "iperf3",
@@ -7751,7 +7751,7 @@
         "iperf3"
       ],
       "install_notes": "pacman: sudo pacman -S iperf3\napt: sudo apt install iperf3\nbrew: brew install iperf3\nnix: nix profile install nixpkgs#iperf3\n",
-      "installs": 85423
+      "installs": 85560
     },
     {
       "id": "iproute2",
@@ -7824,7 +7824,7 @@
         "irssi"
       ],
       "install_notes": "apt: sudo apt install irssi\nbrew: brew install irssi\npacman: sudo pacman -S irssi\nnix: nix profile install nixpkgs#irssi\nResmî: https://irssi.org/download/\n",
-      "installs": 3702
+      "installs": 3700
     },
     {
       "id": "isd",
@@ -7848,7 +7848,7 @@
         "isd-tui"
       ],
       "install_notes": "pipx: pipx install isd-tui\nnix: nix profile install nixpkgs#isd\nResmî: https://github.com/isd-project/isd\n",
-      "stars": 2163
+      "stars": 2164
     },
     {
       "id": "isync",
@@ -7921,8 +7921,8 @@
         "jujutsu"
       ],
       "install_notes": "pacman: sudo pacman -S jujutsu\ncargo: cargo install --locked --bin jj jj-cli\nbrew: brew install jj\nnix: nix profile install nixpkgs#jj\nResmî: https://jj-vcs.github.io/jj/\n",
-      "stars": 32768,
-      "installs": 47105
+      "stars": 32800,
+      "installs": 47194
     },
     {
       "id": "jless",
@@ -7947,8 +7947,8 @@
         "jless"
       ],
       "install_notes": "pacman: sudo pacman -S jless\ncargo: cargo install jless\nbrew: brew install jless\nnix: nix profile install nixpkgs#jless\nResmî: https://github.com/PaulJuliusMartinez/jless\n",
-      "stars": 5531,
-      "installs": 5858
+      "stars": 5533,
+      "installs": 5857
     },
     {
       "id": "joe",
@@ -8021,7 +8021,7 @@
         "joshuto"
       ],
       "install_notes": "brew: brew install joshuto\ncargo: cargo install --locked joshuto\nnix: nix profile install nixpkgs#joshuto\nResmî: https://github.com/kamiyaa/joshuto\n",
-      "stars": 3747,
+      "stars": 3748,
       "installs": 257
     },
     {
@@ -8047,7 +8047,7 @@
         "jp2a"
       ],
       "install_notes": "pacman: sudo pacman -S jp2a\nnix: nix profile install nixpkgs#jp2a\nResmî: https://github.com/cslarsen/jp2a\n",
-      "stars": 1088
+      "stars": 1089
     },
     {
       "id": "jpegoptim",
@@ -8072,8 +8072,8 @@
         "jpegoptim"
       ],
       "install_notes": "pacman: sudo pacman -S jpegoptim\napt: sudo apt install jpegoptim\nbrew: brew install jpegoptim\nnix: nix profile install nixpkgs#jpegoptim\nResmî: https://github.com/tjko/jpegoptim\n",
-      "stars": 1832,
-      "installs": 4772
+      "stars": 1831,
+      "installs": 4761
     },
     {
       "id": "jq",
@@ -8098,8 +8098,8 @@
         "jq"
       ],
       "install_notes": "apt: sudo apt install jq\nbrew: brew install jq\npacman: sudo pacman -S jq\nnix: nix profile install nixpkgs#jq\nResmî: https://jqlang.github.io/jq/download/\n",
-      "stars": 36622,
-      "installs": 804427
+      "stars": 36689,
+      "installs": 804231
     },
     {
       "id": "jqp",
@@ -8123,7 +8123,7 @@
       ],
       "install_notes": "brew: brew install jqp\nnix: nix profile install nixpkgs#jqp\ngo: go install github.com/noahgorstein/jqp@latest\nResmî: https://github.com/noahgorstein/jqp#installation\n",
       "stars": 2851,
-      "installs": 745
+      "installs": 742
     },
     {
       "id": "jrnl",
@@ -8171,8 +8171,8 @@
         "just"
       ],
       "install_notes": "cargo: cargo install just\nbrew: brew install just\napt: sudo apt install just\npacman: sudo pacman -S just\nnix: nix profile install nixpkgs#just\nResmî: https://github.com/casey/just#installation\n",
-      "stars": 37026,
-      "installs": 441906
+      "stars": 37070,
+      "installs": 441659
     },
     {
       "id": "k3d",
@@ -8195,7 +8195,7 @@
         "k3d"
       ],
       "install_notes": "brew: brew install k3d\nnix: nix profile install nixpkgs#k3d\nResmî: https://k3d.io/\n",
-      "installs": 102441
+      "installs": 102186
     },
     {
       "id": "k6",
@@ -8218,7 +8218,7 @@
         "k6"
       ],
       "install_notes": "AUR: paru -S k6\nbrew: brew install k6\nnix: nix profile install nixpkgs#k6\nResmî: https://k6.io/\n",
-      "installs": 68431
+      "installs": 68387
     },
     {
       "id": "k9s",
@@ -8241,7 +8241,7 @@
         "k9s"
       ],
       "install_notes": "brew: brew install k9s\nnix: nix profile install nixpkgs#k9s\nResmî: https://k9scli.io/topics/install/\n",
-      "installs": 154910
+      "installs": 154659
     },
     {
       "id": "kakoune",
@@ -8266,7 +8266,7 @@
         "kakoune"
       ],
       "install_notes": "apt: sudo apt install kakoune\nbrew: brew install kakoune\npacman: sudo pacman -S kakoune\nnix: nix profile install nixpkgs#kakoune\nResmî: https://kakoune.org/\n",
-      "installs": 1428
+      "installs": 1427
     },
     {
       "id": "kaskade",
@@ -8293,7 +8293,7 @@
         "repo": "sauljabin/kaskade"
       },
       "stars": 1044,
-      "installs": 934
+      "installs": 911
     },
     {
       "id": "kdash",
@@ -8318,7 +8318,7 @@
       ],
       "install_notes": "cargo: cargo install kdash\nbrew: brew install kdash\nResmî: https://github.com/kdash-rs/kdash\n",
       "stars": 2560,
-      "installs": 307
+      "installs": 311
     },
     {
       "id": "keepassxc-cli",
@@ -8367,7 +8367,7 @@
         "khal"
       ],
       "install_notes": "pacman: sudo pacman -S khal\npipx: pipx install khal\napt: sudo apt install khal\nbrew: brew install khal\nnix: nix profile install nixpkgs#khal\nResmî: https://lostpackets.de/khal/\n",
-      "installs": 1836
+      "installs": 1827
     },
     {
       "id": "khard",
@@ -8392,7 +8392,7 @@
         "khard"
       ],
       "install_notes": "pacman: sudo pacman -S khard\nnix: nix profile install nixpkgs#khard\nResmî: https://github.com/lucc/khard\n",
-      "stars": 677
+      "stars": 676
     },
     {
       "id": "kibi",
@@ -8416,7 +8416,7 @@
         "kibi"
       ],
       "install_notes": "cargo: cargo install kibi\nnix: nix profile install nixpkgs#kibi\nResmî: https://github.com/ilai-deutel/kibi\n",
-      "stars": 1966
+      "stars": 1967
     },
     {
       "id": "kind",
@@ -8441,7 +8441,7 @@
         "kind"
       ],
       "install_notes": "pacman: sudo pacman -S kind\nbrew: brew install kind\nnix: nix profile install nixpkgs#kind\nResmî: https://kind.sigs.k8s.io/\n",
-      "installs": 57976
+      "installs": 57872
     },
     {
       "id": "kmon",
@@ -8465,7 +8465,7 @@
         "kmon"
       ],
       "install_notes": "cargo: cargo install kmon\nnix: nix profile install nixpkgs#kmon\nResmî: https://github.com/orhun/kmon#installation\n",
-      "stars": 2968
+      "stars": 2969
     },
     {
       "id": "kompose",
@@ -8488,7 +8488,7 @@
         "kompose"
       ],
       "install_notes": "brew: brew install kompose\nnix: nix profile install nixpkgs#kompose\nResmî: https://kompose.io/\n",
-      "installs": 4816
+      "installs": 4836
     },
     {
       "id": "kopia",
@@ -8511,7 +8511,7 @@
         "kopia"
       ],
       "install_notes": "brew: brew install kopia\nnix: nix profile install nixpkgs#kopia\nResmî depo: https://kopia.io/docs/installation/\n",
-      "installs": 2410
+      "installs": 2393
     },
     {
       "id": "ktop",
@@ -8553,7 +8553,7 @@
       ],
       "install_notes": "brew: brew install kubecolor\nnix: nix profile install nixpkgs#kubecolor\nResmî: https://github.com/kubecolor/kubecolor\n",
       "stars": 1492,
-      "installs": 7549
+      "installs": 7557
     },
     {
       "id": "kubeconform",
@@ -8576,8 +8576,8 @@
         "kubeconform"
       ],
       "install_notes": "brew: brew install kubeconform\nnix: nix profile install nixpkgs#kubeconform\nResmî: https://github.com/yannh/kubeconform\n",
-      "stars": 3278,
-      "installs": 247889
+      "stars": 3281,
+      "installs": 248283
     },
     {
       "id": "kubectl",
@@ -8624,8 +8624,8 @@
         "kubectx"
       ],
       "install_notes": "pacman: sudo pacman -S kubectx\nbrew: brew install kubectx\nnix: nix profile install nixpkgs#kubectx\nResmî: https://github.com/ahmetb/kubectx\n",
-      "stars": 20218,
-      "installs": 50417
+      "stars": 20249,
+      "installs": 50410
     },
     {
       "id": "kubens",
@@ -8650,8 +8650,8 @@
         "kubectx"
       ],
       "install_notes": "pacman: sudo pacman -S kubectx\nbrew: brew install kubectx\nResmî: https://github.com/ahmetb/kubectx\n",
-      "stars": 20218,
-      "installs": 50417
+      "stars": 20249,
+      "installs": 50410
     },
     {
       "id": "kubeseal",
@@ -8674,8 +8674,8 @@
         "kubeseal"
       ],
       "install_notes": "brew: brew install kubeseal\nnix: nix profile install nixpkgs#kubeseal\nResmî: https://github.com/bitnami-labs/sealed-secrets\n",
-      "stars": 9371,
-      "installs": 22757
+      "stars": 9376,
+      "installs": 22747
     },
     {
       "id": "kubeshark",
@@ -8698,7 +8698,7 @@
         "kubeshark"
       ],
       "install_notes": "brew: brew install kubeshark\nnix: nix profile install nixpkgs#kubeshark\nResmî: https://kubeshark.co/\n",
-      "installs": 2047
+      "installs": 2038
     },
     {
       "id": "kubetui",
@@ -8745,8 +8745,8 @@
         "kubie"
       ],
       "install_notes": "brew: brew install kubie\ncargo: cargo install kubie\nnix: nix profile install nixpkgs#kubie\nResmî: https://github.com/sbstp/kubie\n",
-      "stars": 2674,
-      "installs": 4200
+      "stars": 2676,
+      "installs": 4302
     },
     {
       "id": "kustomize",
@@ -8771,7 +8771,7 @@
         "kustomize"
       ],
       "install_notes": "pacman: sudo pacman -S kustomize\nbrew: brew install kustomize\nnix: nix profile install nixpkgs#kustomize\nResmî: https://kustomize.io/\n",
-      "installs": 166101
+      "installs": 165852
     },
     {
       "id": "lavat",
@@ -8789,7 +8789,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#lavat\nResmî: https://github.com/AngelJumbo/lavat\nmake && sudo make install\n",
-      "stars": 647
+      "stars": 650
     },
     {
       "id": "lazydocker",
@@ -8832,7 +8832,7 @@
         "asset_pattern": "lazydocker_{version}_Linux_x86_64.tar.gz",
         "checksum_asset_pattern": "checksums.txt"
       },
-      "stars": 53563
+      "stars": 53598
     },
     {
       "id": "lazygit",
@@ -8875,7 +8875,7 @@
         "asset_pattern": "lazygit_{version}_linux_x86_64.tar.gz",
         "checksum_asset_pattern": "checksums.txt"
       },
-      "stars": 84336
+      "stars": 84392
     },
     {
       "id": "lazyjournal",
@@ -8900,8 +8900,8 @@
         "lazyjournal"
       ],
       "install_notes": "brew: brew install lazyjournal\nnix: nix profile install nixpkgs#lazyjournal\nResmî: https://github.com/Lifailon/lazyjournal\n",
-      "stars": 1462,
-      "installs": 1408
+      "stars": 1463,
+      "installs": 1412
     },
     {
       "id": "lazysql",
@@ -8919,7 +8919,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#lazysql\ngo: go install github.com/jorgerojas26/lazysql@latest\nResmî: https://github.com/jorgerojas26/lazysql#installation\n",
-      "stars": 4468
+      "stars": 4470
     },
     {
       "id": "ledger",
@@ -8944,7 +8944,7 @@
         "ledger"
       ],
       "install_notes": "pacman: sudo pacman -S ledger\napt: sudo apt install ledger\nbrew: brew install ledger\nnix: nix profile install nixpkgs#ledger\n",
-      "installs": 1487
+      "installs": 1472
     },
     {
       "id": "lf",
@@ -8967,8 +8967,8 @@
         "lf"
       ],
       "install_notes": "brew: brew install lf\nnix: nix profile install nixpkgs#lf\ngo: go install github.com/gokcehan/lf@latest\nResmî: https://github.com/gokcehan/lf#installation\n",
-      "stars": 9618,
-      "installs": 5109
+      "stars": 9621,
+      "installs": 5043
     },
     {
       "id": "lfimg",
@@ -9013,7 +9013,7 @@
         "repo": "janosmiko/lfk"
       },
       "stars": 947,
-      "installs": 1012
+      "installs": 1015
     },
     {
       "id": "links",
@@ -9038,7 +9038,7 @@
         "links"
       ],
       "install_notes": "pacman: sudo pacman -S links\napt: sudo apt install links\nbrew: brew install links\n",
-      "installs": 3008
+      "installs": 3004
     },
     {
       "id": "linode-cli",
@@ -9062,7 +9062,7 @@
         "linode-cli"
       ],
       "install_notes": "pipx: pipx install linode-cli\nnix: nix profile install nixpkgs#linode-cli\nResmî: https://github.com/linode/linode-cli\n",
-      "stars": 444
+      "stars": 445
     },
     {
       "id": "litecli",
@@ -9108,8 +9108,8 @@
         "llama.cpp"
       ],
       "install_notes": "brew: brew install llama.cpp\nResmî: https://github.com/ggml-org/llama.cpp\n",
-      "stars": 137543,
-      "installs": 294285
+      "stars": 138034,
+      "installs": 297188
     },
     {
       "id": "lldb",
@@ -9134,7 +9134,7 @@
         "lldb"
       ],
       "install_notes": "pacman: sudo pacman -S lldb\napt: sudo apt install lldb\nbrew: brew install llvm\nnix: nix profile install nixpkgs#lldb\n",
-      "installs": 319583
+      "installs": 319015
     },
     {
       "id": "llm",
@@ -9182,8 +9182,8 @@
         "llmfit"
       ],
       "install_notes": "pacman: sudo pacman -S llmfit\nuv: uv tool install -U llmfit\nbrew: brew install llmfit\nnix: nix profile install nixpkgs#llmfit\nResmî: https://www.llmfit.org/\n",
-      "stars": 39619,
-      "installs": 74601
+      "stars": 39653,
+      "installs": 75094
     },
     {
       "id": "lm_sensors",
@@ -9232,7 +9232,7 @@
         "lnav"
       ],
       "install_notes": "pacman: sudo pacman -S lnav\napt: sudo apt install lnav\nbrew: brew install lnav\nnix: nix profile install nixpkgs#lnav\nResmî: https://lnav.org/\n",
-      "installs": 8927
+      "installs": 8911
     },
     {
       "id": "loc",
@@ -9279,7 +9279,7 @@
         "localstack"
       ],
       "install_notes": "brew: brew install localstack\npipx: pipx install localstack\nnix: nix profile install nixpkgs#localstack\nResmî: https://localstack.cloud/\n",
-      "installs": 6544
+      "installs": 6434
     },
     {
       "id": "lolcat",
@@ -9329,7 +9329,7 @@
         "lsd"
       ],
       "install_notes": "pacman: sudo pacman -S lsd\nnix: nix profile install nixpkgs#lsd\nResmî: https://github.com/lsd-rs/lsd\n",
-      "stars": 16419
+      "stars": 16442
     },
     {
       "id": "lshw",
@@ -9377,7 +9377,7 @@
       ],
       "install_notes": "brew: brew install lsix\nnix: nix profile install nixpkgs#lsix\nResmî: https://github.com/hackerb9/lsix\n",
       "stars": 4174,
-      "installs": 218
+      "installs": 217
     },
     {
       "id": "lsof",
@@ -9403,7 +9403,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S lsof\napt: sudo apt install lsof\nbrew: brew install lsof\nnix: nix profile install nixpkgs#lsof\nResmî: https://github.com/lsof-org/lsof\n",
       "stars": 580,
-      "installs": 9834
+      "installs": 9599
     },
     {
       "id": "ltrace",
@@ -9452,7 +9452,7 @@
         "lua-language-server"
       ],
       "install_notes": "pacman: sudo pacman -S lua-language-server\nbrew: brew install lua-language-server\nnix: nix profile install nixpkgs#lua-language-server\nResmî: https://luals.github.io/\n",
-      "installs": 23046
+      "installs": 23054
     },
     {
       "id": "lynis",
@@ -9477,7 +9477,7 @@
         "lynis"
       ],
       "install_notes": "pacman: sudo pacman -S lynis\napt: sudo apt install lynis\nbrew: brew install lynis\nnix: nix profile install nixpkgs#lynis\nResmî: https://cisofy.com/lynis/\n",
-      "installs": 2269
+      "installs": 2268
     },
     {
       "id": "lynx",
@@ -9502,7 +9502,7 @@
         "lynx"
       ],
       "install_notes": "apt: sudo apt install lynx\nbrew: brew install lynx\npacman: sudo pacman -S lynx\nnix: nix profile install nixpkgs#lynx\nResmî: https://lynx.invisible-island.net/\n",
-      "installs": 14665
+      "installs": 14618
     },
     {
       "id": "macchina",
@@ -9527,7 +9527,7 @@
         "macchina"
       ],
       "install_notes": "pacman: sudo pacman -S macchina\ncargo: cargo install macchina\nnix: nix profile install nixpkgs#macchina\nResmî: https://github.com/Macchina-CLI/macchina\n",
-      "stars": 1999
+      "stars": 2000
     },
     {
       "id": "magic-wormhole",
@@ -9552,7 +9552,7 @@
         "magic-wormhole"
       ],
       "install_notes": "pacman: sudo pacman -S magic-wormhole\napt: sudo apt install magic-wormhole\nbrew: brew install magic-wormhole\npipx: pipx install magic-wormhole\nnix: nix profile install nixpkgs#magic-wormhole\nResmî: https://magic-wormhole.readthedocs.io/\n",
-      "installs": 15012
+      "installs": 15035
     },
     {
       "id": "mapscii",
@@ -9602,7 +9602,7 @@
         "mariadb-clients"
       ],
       "install_notes": "pacman: sudo pacman -S mariadb-clients\napt: sudo apt install mariadb-client\nbrew: brew install mariadb\nResmî: https://mariadb.org/\n",
-      "installs": 37592
+      "installs": 37664
     },
     {
       "id": "markdownlint-cli2",
@@ -9625,8 +9625,8 @@
         "markdownlint-cli2"
       ],
       "install_notes": "brew: brew install markdownlint-cli2\nnpm: npm install -g markdownlint-cli2\nnix: nix profile install nixpkgs#markdownlint-cli2\nResmî: https://github.com/DavidAnson/markdownlint-cli2\n",
-      "stars": 997,
-      "installs": 12424
+      "stars": 999,
+      "installs": 12457
     },
     {
       "id": "marksman",
@@ -9649,8 +9649,8 @@
         "marksman"
       ],
       "install_notes": "brew: brew install marksman\nnix: nix profile install nixpkgs#marksman\nResmî: https://github.com/artempyanykh/marksman\n",
-      "stars": 3414,
-      "installs": 7064
+      "stars": 3417,
+      "installs": 7028
     },
     {
       "id": "masscan",
@@ -9675,7 +9675,7 @@
         "masscan"
       ],
       "install_notes": "pacman: sudo pacman -S masscan\napt: sudo apt install masscan\nnix: nix profile install nixpkgs#masscan\nResmî: https://github.com/robertdavidgraham/masscan\n",
-      "stars": 26206
+      "stars": 26212
     },
     {
       "id": "mblaze",
@@ -9700,7 +9700,7 @@
         "mblaze"
       ],
       "install_notes": "apt: sudo apt install mblaze\nnix: nix profile install nixpkgs#mblaze\nResmî: https://github.com/leahneukirchen/mblaze\n",
-      "stars": 514
+      "stars": 515
     },
     {
       "id": "mc",
@@ -9725,7 +9725,7 @@
         "mc"
       ],
       "install_notes": "apt: sudo apt install mc\nbrew: brew install midnight-commander\npacman: sudo pacman -S mc\nnix: nix profile install nixpkgs#mc\nResmî: https://midnight-commander.org/\n",
-      "installs": 20391
+      "installs": 20339
     },
     {
       "id": "mcfly",
@@ -9750,8 +9750,8 @@
         "mcfly"
       ],
       "install_notes": "pacman: sudo pacman -S mcfly\nbrew: brew install mcfly\nnix: nix profile install nixpkgs#mcfly\nResmî: https://github.com/cantino/mcfly\n",
-      "stars": 7833,
-      "installs": 2600
+      "stars": 7834,
+      "installs": 2599
     },
     {
       "id": "md-tui",
@@ -9776,7 +9776,7 @@
         "md-tui"
       ],
       "install_notes": "pacman: sudo pacman -S md-tui\nnix: nix profile install nixpkgs#md-tui\nÇalıştırılabilir: mdt\nResmî: https://github.com/henriklovhaug/md-tui\n",
-      "stars": 571
+      "stars": 570
     },
     {
       "id": "mdcat",
@@ -9799,8 +9799,8 @@
         "mdcat"
       ],
       "install_notes": "AUR: paru -S mdcat\nbrew: brew install mdcat\ncargo: cargo install mdcat\nnix: nix profile install nixpkgs#mdcat\nResmî: https://github.com/swsnr/mdcat\n",
-      "stars": 2410,
-      "installs": 7781
+      "stars": 2409,
+      "installs": 7817
     },
     {
       "id": "mediainfo",
@@ -9825,7 +9825,7 @@
         "mediainfo"
       ],
       "install_notes": "pacman: sudo pacman -S mediainfo\napt: sudo apt install mediainfo\nbrew: brew install media-info\nnix: nix profile install nixpkgs#mediainfo\n",
-      "installs": 18038
+      "installs": 18050
     },
     {
       "id": "meli",
@@ -9873,7 +9873,7 @@
         "mergiraf"
       ],
       "install_notes": "pacman: sudo pacman -S mergiraf\nbrew: brew install mergiraf\ncargo: cargo install mergiraf\nnix: nix profile install nixpkgs#mergiraf\nResmî: https://mergiraf.org/\n",
-      "installs": 3295
+      "installs": 3290
     },
     {
       "id": "meson",
@@ -9898,7 +9898,7 @@
         "meson"
       ],
       "install_notes": "pacman: sudo pacman -S meson\napt: sudo apt install meson\nbrew: brew install meson\nnix: nix profile install nixpkgs#meson\n",
-      "installs": 59623
+      "installs": 58843
     },
     {
       "id": "micro",
@@ -9923,7 +9923,7 @@
         "micro"
       ],
       "install_notes": "apt: sudo apt install micro\nbrew: brew install micro\nnix: nix profile install nixpkgs#micro\ncurl: curl https://getmic.ro | bash\npacman: sudo pacman -S micro\nResmî: https://micro-editor.github.io/\n",
-      "installs": 16185
+      "installs": 16187
     },
     {
       "id": "miller",
@@ -9948,7 +9948,7 @@
         "miller"
       ],
       "install_notes": "pacman: sudo pacman -S miller\napt: sudo apt install miller\nbrew: brew install miller\nnix: nix profile install nixpkgs#miller\nResmî: https://miller.readthedocs.io/\n",
-      "installs": 9515
+      "installs": 9743
     },
     {
       "id": "minesweep-rs",
@@ -9997,7 +9997,7 @@
         "minikube"
       ],
       "install_notes": "pacman: sudo pacman -S minikube\nbrew: brew install minikube\nnix: nix profile install nixpkgs#minikube\nResmî: https://minikube.sigs.k8s.io/\n",
-      "installs": 53313
+      "installs": 53105
     },
     {
       "id": "mise",
@@ -10020,7 +10020,7 @@
         "mise"
       ],
       "install_notes": "nix: nix profile install nixpkgs#mise\ncurl: curl https://mise.run | sh\nbrew: brew install mise\nResmî: https://mise.jdx.dev/getting-started.html\n",
-      "installs": 874593
+      "installs": 877816
     },
     {
       "id": "mitmproxy",
@@ -10109,8 +10109,8 @@
         "charmbracelet/tap/mods"
       ],
       "install_notes": "AUR: paru -S mods\nbrew: brew install charmbracelet/tap/mods\nnix: nix profile install nixpkgs#mods\nResmî: https://github.com/charmbracelet/mods\n",
-      "stars": 4521,
-      "installs": 715
+      "stars": 4520,
+      "installs": 702
     },
     {
       "id": "mold",
@@ -10135,7 +10135,7 @@
         "mold"
       ],
       "install_notes": "pacman: sudo pacman -S mold\nnix: nix profile install nixpkgs#mold\nResmî: https://github.com/rui314/mold\n",
-      "stars": 17793
+      "stars": 17801
     },
     {
       "id": "mongosh",
@@ -10185,7 +10185,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S monolith\nbrew: brew install monolith\ncargo: cargo install monolith\nnix: nix profile install nixpkgs#monolith\nResmî: https://github.com/Y2Z/monolith\n",
       "stars": 15647,
-      "installs": 2626
+      "installs": 2632
     },
     {
       "id": "moon-buggy",
@@ -10234,7 +10234,7 @@
         "moreutils"
       ],
       "install_notes": "pacman: sudo pacman -S moreutils\napt: sudo apt install moreutils\nbrew: brew install moreutils\nnix: nix profile install nixpkgs#moreutils\n",
-      "installs": 34935
+      "installs": 34861
     },
     {
       "id": "mosh",
@@ -10307,7 +10307,7 @@
         "mpd"
       ],
       "install_notes": "pacman: sudo pacman -S mpd\napt: sudo apt install mpd\nbrew: brew install mpd\nnix: nix profile install nixpkgs#mpd\nResmî: https://www.musicpd.org/\n",
-      "installs": 5472
+      "installs": 5503
     },
     {
       "id": "mpv",
@@ -10332,7 +10332,7 @@
         "mpv"
       ],
       "install_notes": "apt: sudo apt install mpv\nbrew: brew install mpv\npacman: sudo pacman -S mpv\nnix: nix profile install nixpkgs#mpv\nResmî: https://mpv.io/installation/\n",
-      "installs": 93113
+      "installs": 93179
     },
     {
       "id": "msedit",
@@ -10360,8 +10360,8 @@
       "release": {
         "repo": "microsoft/edit"
       },
-      "stars": 14836,
-      "installs": 1599
+      "stars": 14840,
+      "installs": 1600
     },
     {
       "id": "mtr",
@@ -10387,7 +10387,7 @@
       ],
       "install_notes": "apt: sudo apt install mtr\nbrew: brew install mtr\npacman: sudo pacman -S mtr\nnix: nix profile install nixpkgs#mtr\nResmî: https://github.com/traviscross/mtr\n",
       "stars": 3403,
-      "installs": 28658
+      "installs": 28550
     },
     {
       "id": "multitail",
@@ -10412,7 +10412,7 @@
         "multitail"
       ],
       "install_notes": "AUR: paru -S multitail\napt: sudo apt install multitail\nbrew: brew install multitail\nnix: nix profile install nixpkgs#multitail\n",
-      "installs": 1093
+      "installs": 1091
     },
     {
       "id": "musikcube",
@@ -10435,7 +10435,7 @@
         "musikcube"
       ],
       "install_notes": "brew: brew install musikcube\nnix: nix profile install nixpkgs#musikcube\nResmî: https://musikcube.com/\n",
-      "installs": 943
+      "installs": 945
     },
     {
       "id": "mutt",
@@ -10484,7 +10484,7 @@
       ],
       "install_notes": "pipx: pipx install mycli\nbrew: brew install mycli\nnix: nix profile install nixpkgs#mycli\nResmî: https://www.mycli.net/\n",
       "stars": 12008,
-      "installs": 30324
+      "installs": 30381
     },
     {
       "id": "mypy",
@@ -10557,7 +10557,7 @@
         "nano"
       ],
       "install_notes": "pacman: sudo pacman -S nano\napt: sudo apt install nano\nbrew: brew install nano\nnix: nix profile install nixpkgs#nano\nResmî: https://www.nano-editor.org/\n",
-      "installs": 35052
+      "installs": 35022
     },
     {
       "id": "nap",
@@ -10582,7 +10582,7 @@
         "nap"
       ],
       "install_notes": "brew: brew install nap\nnix: nix profile install nixpkgs#nap\nResmî: https://github.com/maaslalani/nap\n",
-      "stars": 2218,
+      "stars": 2217,
       "installs": 149
     },
     {
@@ -10608,8 +10608,8 @@
         "navi"
       ],
       "install_notes": "brew: brew install navi\ncargo: cargo install --locked navi\nnix: nix profile install nixpkgs#navi\nResmî: https://github.com/denisidoro/navi#installation\n",
-      "stars": 17918,
-      "installs": 3923
+      "stars": 17923,
+      "installs": 3906
     },
     {
       "id": "nb",
@@ -10657,7 +10657,7 @@
         "ncdu"
       ],
       "install_notes": "apt: sudo apt install ncdu\nbrew: brew install ncdu\npacman: sudo pacman -S ncdu\nnix: nix profile install nixpkgs#ncdu\nResmî: https://dev.yorhel.nl/ncdu/\n",
-      "installs": 35688
+      "installs": 35773
     },
     {
       "id": "nchat",
@@ -10675,7 +10675,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#nchat\nKurulum kılavuzu: https://github.com/d99kris/nchat#installation\nResmî: https://github.com/d99kris/nchat\n",
-      "stars": 2047
+      "stars": 2050
     },
     {
       "id": "ncmpcpp",
@@ -10700,8 +10700,8 @@
         "ncmpcpp"
       ],
       "install_notes": "pacman: sudo pacman -S ncmpcpp\napt: sudo apt install ncmpcpp\nbrew: brew install ncmpcpp\nnix: nix profile install nixpkgs#ncmpcpp\n",
-      "stars": 2510,
-      "installs": 1165
+      "stars": 2509,
+      "installs": 1158
     },
     {
       "id": "ncpamixer",
@@ -10793,7 +10793,7 @@
         "neofetch"
       ],
       "install_notes": "AUR: paru -S neofetch\napt: sudo apt install neofetch\n",
-      "stars": 23609
+      "stars": 23607
     },
     {
       "id": "neomutt",
@@ -10818,7 +10818,7 @@
         "neomutt"
       ],
       "install_notes": "apt: sudo apt install neomutt\nbrew: brew install neomutt\npacman: sudo pacman -S neomutt\nnix: nix profile install nixpkgs#neomutt\nResmî: https://neomutt.org/\n",
-      "installs": 5405
+      "installs": 5402
     },
     {
       "id": "neovim",
@@ -10843,8 +10843,8 @@
         "neovim"
       ],
       "install_notes": "apt: sudo apt install neovim\nbrew: brew install neovim\npacman: sudo pacman -S neovim\nnix: nix profile install nixpkgs#neovim\nResmî: https://github.com/neovim/neovim/blob/master/INSTALL.md\n",
-      "stars": 104280,
-      "installs": 494300
+      "stars": 104349,
+      "installs": 496016
     },
     {
       "id": "nerdctl",
@@ -10869,7 +10869,7 @@
         "nerdctl"
       ],
       "install_notes": "pacman: sudo pacman -S nerdctl\nnix: nix profile install nixpkgs#nerdctl\nResmî: https://github.com/containerd/nerdctl\n",
-      "stars": 10504
+      "stars": 10505
     },
     {
       "id": "nerdlog",
@@ -10895,8 +10895,8 @@
       "release": {
         "repo": "dimonomid/nerdlog"
       },
-      "stars": 1592,
-      "installs": 221
+      "stars": 1593,
+      "installs": 223
     },
     {
       "id": "netcat",
@@ -10945,7 +10945,7 @@
         "nethack-console"
       ],
       "install_notes": "apt: sudo apt install nethack-console\nbrew: brew install nethack\npacman: sudo pacman -S nethack\nnix: nix profile install nixpkgs#nethack\nResmî: https://www.nethack.org/\n",
-      "installs": 2649
+      "installs": 2648
     },
     {
       "id": "nethogs",
@@ -10970,7 +10970,7 @@
         "nethogs"
       ],
       "install_notes": "pacman: sudo pacman -S nethogs\napt: sudo apt install nethogs\nnix: nix profile install nixpkgs#nethogs\nResmî: https://github.com/raboof/nethogs\n",
-      "stars": 3722
+      "stars": 3723
     },
     {
       "id": "netlify-cli",
@@ -11018,7 +11018,7 @@
         "netscanner"
       ],
       "install_notes": "cargo: cargo install netscanner\nnix: nix profile install nixpkgs#netscanner\nResmî: https://github.com/Chleba/netscanner\n",
-      "stars": 1913
+      "stars": 1914
     },
     {
       "id": "newsboat",
@@ -11041,7 +11041,7 @@
         "newsboat"
       ],
       "install_notes": "brew: brew install newsboat\npacman: sudo pacman -S newsboat\nnix: nix profile install nixpkgs#newsboat\nResmî: https://newsboat.org/\n",
-      "installs": 4468
+      "installs": 4491
     },
     {
       "id": "ngrep",
@@ -11067,7 +11067,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S ngrep\napt: sudo apt install ngrep\nbrew: brew install ngrep\nnix: nix profile install nixpkgs#ngrep\nResmî: https://github.com/jpr5/ngrep\n",
       "stars": 1028,
-      "installs": 2199
+      "installs": 2209
     },
     {
       "id": "nikto",
@@ -11092,7 +11092,7 @@
         "nikto"
       ],
       "install_notes": "pacman: sudo pacman -S nikto\napt: sudo apt install nikto\nnix: nix profile install nixpkgs#nikto\n",
-      "stars": 10905
+      "stars": 10906
     },
     {
       "id": "ninja",
@@ -11117,7 +11117,7 @@
         "ninja"
       ],
       "install_notes": "pacman: sudo pacman -S ninja\napt: sudo apt install ninja-build\nbrew: brew install ninja\nnix: nix profile install nixpkgs#ninja\n",
-      "installs": 362569
+      "installs": 363045
     },
     {
       "id": "ninvaders",
@@ -11191,7 +11191,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S nload\napt: sudo apt install nload\nbrew: brew install nload\nnix: nix profile install nixpkgs#nload\nResmî: https://github.com/rolandriegel/nload\n",
       "stars": 419,
-      "installs": 1282
+      "installs": 1279
     },
     {
       "id": "nmap",
@@ -11216,7 +11216,7 @@
         "nmap"
       ],
       "install_notes": "apt: sudo apt install nmap\nbrew: brew install nmap\npacman: sudo pacman -S nmap\nnix: nix profile install nixpkgs#nmap\nResmî: https://nmap.org/download.html\n",
-      "installs": 267410
+      "installs": 267910
     },
     {
       "id": "nmap-ncat",
@@ -11314,7 +11314,7 @@
       ],
       "install_notes": "apt: sudo apt install nnn\nbrew: brew install nnn\npacman: sudo pacman -S nnn\nnix: nix profile install nixpkgs#nnn\nResmî: https://github.com/jarun/nnn#installation\n",
       "stars": 22167,
-      "installs": 7127
+      "installs": 7117
     },
     {
       "id": "nodejs",
@@ -11340,7 +11340,7 @@
         "npm"
       ],
       "install_notes": "pacman: sudo pacman -S nodejs npm\napt: sudo apt install nodejs npm\nbrew: brew install node\nnix: nix profile install nixpkgs#nodejs\nResmî: https://nodejs.org/\n",
-      "installs": 2613031
+      "installs": 2631817
     },
     {
       "id": "nom",
@@ -11450,7 +11450,7 @@
         "asset_pattern": "nuclei_{version}_linux_amd64.zip",
         "checksum_asset_pattern": "nuclei_{version}_checksums.txt"
       },
-      "stars": 33579
+      "stars": 33619
     },
     {
       "id": "nudoku",
@@ -11476,7 +11476,7 @@
       ],
       "install_notes": "brew: brew install nudoku\nnix: nix profile install nixpkgs#nudoku\nResmî: https://github.com/jubalh/nudoku\n",
       "stars": 376,
-      "installs": 617
+      "installs": 615
     },
     {
       "id": "nushell",
@@ -11501,7 +11501,7 @@
         "nushell"
       ],
       "install_notes": "pacman: sudo pacman -S nushell\nbrew: brew install nushell\ncargo: cargo install nu\nnix: nix profile install nixpkgs#nushell\nResmî: https://www.nushell.sh/\n",
-      "installs": 48177
+      "installs": 47879
     },
     {
       "id": "nvitop",
@@ -11525,7 +11525,7 @@
         "nvitop"
       ],
       "install_notes": "pipx: pipx install nvitop\nnix: nix profile install nixpkgs#nvitop\nResmî: https://github.com/XuehaiPan/nvitop\n",
-      "stars": 7278
+      "stars": 7277
     },
     {
       "id": "nvme-cli",
@@ -11550,7 +11550,7 @@
         "nvme-cli"
       ],
       "install_notes": "pacman: sudo pacman -S nvme-cli\napt: sudo apt install nvme-cli\nnix: nix profile install nixpkgs#nvme-cli\nResmî: https://github.com/linux-nvme/nvme-cli\n",
-      "stars": 1907
+      "stars": 1909
     },
     {
       "id": "nvtop",
@@ -11575,8 +11575,8 @@
         "nvtop"
       ],
       "install_notes": "apt: sudo apt install nvtop\nbrew: brew install nvtop\npacman: sudo pacman -S nvtop\nnix: nix profile install nixpkgs#nvtop\nResmî: https://github.com/Syllo/nvtop#nvtop-installation\n",
-      "stars": 11198,
-      "installs": 7455
+      "stars": 11201,
+      "installs": 7477
     },
     {
       "id": "nyancat",
@@ -11671,7 +11671,7 @@
       "release": {
         "repo": "can1357/oh-my-pi"
       },
-      "stars": 40574
+      "stars": 40686
     },
     {
       "id": "oh-my-posh",
@@ -11694,7 +11694,7 @@
         "oh-my-posh"
       ],
       "install_notes": "brew: brew install oh-my-posh\nnix: nix profile install nixpkgs#oh-my-posh\nResmî kurulum: https://ohmyposh.dev/docs/installation/linux\n",
-      "installs": 61731
+      "installs": 61773
     },
     {
       "id": "oha",
@@ -11719,8 +11719,8 @@
         "oha"
       ],
       "install_notes": "pacman: sudo pacman -S oha\ncargo: cargo install oha\nbrew: brew install oha\nnix: nix profile install nixpkgs#oha\nResmî: https://github.com/hatoo/oha\n",
-      "stars": 10831,
-      "installs": 5521
+      "stars": 10853,
+      "installs": 5515
     },
     {
       "id": "oils",
@@ -11743,7 +11743,7 @@
         "oils-for-unix"
       ],
       "install_notes": "brew: brew install oils-for-unix\nKaynak: https://oils.pub/release/latest/\nResmî: https://oils.pub/\n",
-      "installs": 206
+      "installs": 203
     },
     {
       "id": "ollama",
@@ -11817,7 +11817,7 @@
         "openapi-tui"
       ],
       "install_notes": "pacman: sudo pacman -S openapi-tui\nnix: nix profile install nixpkgs#openapi-tui\nResmî: https://github.com/zaghaghi/openapi-tui\n",
-      "stars": 1369
+      "stars": 1370
     },
     {
       "id": "opencode",
@@ -11865,7 +11865,7 @@
         "openhands"
       ],
       "install_notes": "pipx: pipx install openhands\nuv: uv tool install openhands\nResmî: https://github.com/All-Hands-AI/OpenHands\n",
-      "stars": 94941
+      "stars": 95071
     },
     {
       "id": "opentofu",
@@ -11890,7 +11890,7 @@
         "opentofu"
       ],
       "install_notes": "pacman: sudo pacman -S opentofu\nbrew: brew install opentofu\nnix: nix profile install nixpkgs#opentofu\nResmî: https://opentofu.org/\n",
-      "installs": 99990
+      "installs": 100548
     },
     {
       "id": "orbiton",
@@ -11940,7 +11940,7 @@
         "oryx"
       ],
       "install_notes": "pacman: sudo pacman -S oryx\nResmî: https://github.com/pythops/oryx\n",
-      "stars": 2616
+      "stars": 2615
     },
     {
       "id": "osv-scanner",
@@ -11965,8 +11965,8 @@
         "osv-scanner"
       ],
       "install_notes": "pacman: sudo pacman -S osv-scanner\nbrew: brew install osv-scanner\nnix: nix profile install nixpkgs#osv-scanner\ngo: go install github.com/google/osv-scanner/cmd/osv-scanner@latest\nResmî: https://google.github.io/osv-scanner/\n",
-      "stars": 11715,
-      "installs": 30436
+      "stars": 11725,
+      "installs": 30610
     },
     {
       "id": "otel-tui",
@@ -11992,8 +11992,8 @@
       "release": {
         "repo": "ymtdzzz/otel-tui"
       },
-      "stars": 1141,
-      "installs": 27
+      "stars": 1142,
+      "installs": 28
     },
     {
       "id": "oterm",
@@ -12017,7 +12017,7 @@
       ],
       "install_notes": "brew: brew install oterm\npipx: pipx install oterm\nnix: nix profile install nixpkgs#oterm\nResmî: https://github.com/ggozad/oterm\n",
       "stars": 2450,
-      "installs": 2974
+      "installs": 2945
     },
     {
       "id": "ouch",
@@ -12042,8 +12042,8 @@
         "ouch"
       ],
       "install_notes": "pacman: sudo pacman -S ouch\ncargo: cargo install ouch\nbrew: brew install ouch\nnix: nix profile install nixpkgs#ouch\nResmî: https://github.com/ouch-org/ouch\n",
-      "stars": 3949,
-      "installs": 3425
+      "stars": 3986,
+      "installs": 3432
     },
     {
       "id": "oxipng",
@@ -12068,8 +12068,8 @@
         "oxipng"
       ],
       "install_notes": "pacman: sudo pacman -S oxipng\nbrew: brew install oxipng\ncargo: cargo install oxipng\nnix: nix profile install nixpkgs#oxipng\nResmî: https://github.com/shssoichiro/oxipng\n",
-      "stars": 4356,
-      "installs": 9022
+      "stars": 4359,
+      "installs": 9061
     },
     {
       "id": "oxker",
@@ -12093,7 +12093,7 @@
         "oxker"
       ],
       "install_notes": "cargo: cargo install oxker\nnix: nix profile install nixpkgs#oxker\nResmî: https://github.com/mrjackwills/oxker\n",
-      "stars": 2099
+      "stars": 2101
     },
     {
       "id": "p7zip",
@@ -12118,7 +12118,7 @@
         "7zip"
       ],
       "install_notes": "pacman: sudo pacman -S 7zip\napt: sudo apt install 7zip\nbrew: brew install sevenzip\nnix: nix profile install nixpkgs#p7zip\nResmî: https://www.7-zip.org/\n",
-      "installs": 130744
+      "installs": 132222
     },
     {
       "id": "packer",
@@ -12226,7 +12226,7 @@
         "pandoc"
       ],
       "install_notes": "apt: sudo apt install pandoc\nbrew: brew install pandoc\npacman: sudo pacman -S pandoc-cli\nnix: nix profile install nixpkgs#pandoc\nResmî: https://pandoc.org/installing.html\n",
-      "installs": 413708
+      "installs": 412568
     },
     {
       "id": "parallel",
@@ -12251,7 +12251,7 @@
         "parallel"
       ],
       "install_notes": "pacman: sudo pacman -S parallel\nbrew: brew install parallel\nnix: nix profile install nixpkgs#parallel\nResmî: https://www.gnu.org/software/parallel/\n",
-      "installs": 67101
+      "installs": 67090
     },
     {
       "id": "paru",
@@ -12269,7 +12269,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#paru\nAUR: git clone https://aur.archlinux.org/paru.git && cd paru && makepkg -si\nResmî: https://github.com/Morganamilo/paru\n",
-      "stars": 9158
+      "stars": 9160
     },
     {
       "id": "pass",
@@ -12294,7 +12294,7 @@
         "pass"
       ],
       "install_notes": "apt: sudo apt install pass\nbrew: brew install pass\npacman: sudo pacman -S pass\nnix: nix profile install nixpkgs#pass\nResmî: https://www.passwordstore.org/\n",
-      "installs": 6024
+      "installs": 6011
     },
     {
       "id": "pdm",
@@ -12317,7 +12317,7 @@
         "pdm"
       ],
       "install_notes": "brew: brew install pdm\npipx: pipx install pdm\nnix: nix profile install nixpkgs#pdm\nResmî: https://pdm-project.org/\n",
-      "installs": 8331
+      "installs": 8248
     },
     {
       "id": "peco",
@@ -12343,7 +12343,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S peco\nbrew: brew install peco\nnix: nix profile install nixpkgs#peco\nResmî: https://github.com/peco/peco\n",
       "stars": 7913,
-      "installs": 4241
+      "installs": 4240
     },
     {
       "id": "perf",
@@ -12434,7 +12434,7 @@
       ],
       "install_notes": "pipx: pipx install pgcli\nbrew: brew install pgcli\nnix: nix profile install nixpkgs#pgcli\nResmî: https://www.pgcli.com/\n",
       "stars": 13467,
-      "installs": 14911
+      "installs": 14909
     },
     {
       "id": "piper-tts",
@@ -12458,7 +12458,7 @@
         "piper-tts"
       ],
       "install_notes": "pipx: pipx install piper-tts\nnix: nix profile install nixpkgs#piper-tts\nResmî: https://github.com/OHF-Voice/piper1-gpl\n",
-      "stars": 6535
+      "stars": 6557
     },
     {
       "id": "pipes-sh",
@@ -12481,8 +12481,8 @@
         "pipes-sh"
       ],
       "install_notes": "AUR: paru -S pipes.sh\nbrew: brew install pipes-sh\nResmî: https://github.com/pipeseroni/pipes.sh\n",
-      "stars": 3061,
-      "installs": 2052
+      "stars": 3062,
+      "installs": 2054
     },
     {
       "id": "pipx",
@@ -12507,7 +12507,7 @@
         "python-pipx"
       ],
       "install_notes": "pacman: sudo pacman -S python-pipx\napt: sudo apt install pipx\nbrew: brew install pipx\nnix: nix profile install nixpkgs#pipx\nResmî: https://pipx.pypa.io/\n",
-      "installs": 761912
+      "installs": 763107
     },
     {
       "id": "pkgx",
@@ -12530,7 +12530,7 @@
         "pkgx"
       ],
       "install_notes": "brew: brew install pkgx\nResmî: https://pkgx.sh/\n",
-      "installs": 885
+      "installs": 887
     },
     {
       "id": "plandex",
@@ -12548,7 +12548,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "curl: curl -sL https://plandex.ai/install.sh | bash\nResmî: https://github.com/plandex-ai/plandex#install\n",
-      "stars": 15936
+      "stars": 15935
     },
     {
       "id": "planor",
@@ -12616,7 +12616,7 @@
         "pngquant"
       ],
       "install_notes": "pacman: sudo pacman -S pngquant\napt: sudo apt install pngquant\nbrew: brew install pngquant\nnix: nix profile install nixpkgs#pngquant\nResmî: https://pngquant.org/\n",
-      "installs": 18771
+      "installs": 18797
     },
     {
       "id": "pnpm",
@@ -12641,7 +12641,7 @@
         "pnpm"
       ],
       "install_notes": "pacman: sudo pacman -S pnpm\nbrew: brew install pnpm\nnpm: npm install -g pnpm\nnix: nix profile install nixpkgs#pnpm\nResmî: https://pnpm.io/\n",
-      "installs": 622069
+      "installs": 622912
     },
     {
       "id": "podman",
@@ -12688,8 +12688,8 @@
         "podman-tui"
       ],
       "install_notes": "brew: brew install podman-tui\nnix: nix profile install nixpkgs#podman-tui\nResmî: https://github.com/containers/podman-tui#installation\n",
-      "stars": 1280,
-      "installs": 7710
+      "stars": 1279,
+      "installs": 7734
     },
     {
       "id": "poetry",
@@ -12781,7 +12781,7 @@
         "popeye"
       ],
       "install_notes": "brew: brew install popeye\nnix: nix profile install nixpkgs#popeye\nResmî: https://popeyecli.io/\n",
-      "installs": 1509
+      "installs": 1519
     },
     {
       "id": "poppler",
@@ -12806,7 +12806,7 @@
         "poppler"
       ],
       "install_notes": "pacman: sudo pacman -S poppler\napt: sudo apt install poppler-utils\nbrew: brew install poppler\n",
-      "installs": 710049
+      "installs": 714235
     },
     {
       "id": "posting",
@@ -12830,7 +12830,7 @@
         "posting"
       ],
       "install_notes": "pipx: pipx install posting\nuv: uv tool install posting\nnix: nix profile install nixpkgs#posting\nResmî: https://github.com/darrenburns/posting\n",
-      "stars": 12674
+      "stars": 12673
     },
     {
       "id": "powertop",
@@ -12880,7 +12880,7 @@
         "pre-commit"
       ],
       "install_notes": "pacman: sudo pacman -S pre-commit\npipx: pipx install pre-commit\nbrew: brew install pre-commit\nnix: nix profile install nixpkgs#pre-commit\n",
-      "installs": 124831
+      "installs": 125349
     },
     {
       "id": "presenterm",
@@ -12908,8 +12908,8 @@
       "release": {
         "repo": "mfontanini/presenterm"
       },
-      "stars": 9018,
-      "installs": 1550
+      "stars": 9023,
+      "installs": 1545
     },
     {
       "id": "prettier",
@@ -12951,7 +12951,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#process-compose\nResmî: https://github.com/f1bonacc1/process-compose/releases\n",
-      "stars": 2978
+      "stars": 2982
     },
     {
       "id": "procs",
@@ -12975,8 +12975,8 @@
         "procs"
       ],
       "install_notes": "cargo: cargo install procs\nbrew: brew install procs\nnix: nix profile install nixpkgs#procs\nResmî: https://github.com/dalance/procs#installation\n",
-      "stars": 6335,
-      "installs": 14024
+      "stars": 6356,
+      "installs": 14020
     },
     {
       "id": "profanity",
@@ -13025,8 +13025,8 @@
         "progress"
       ],
       "install_notes": "pacman: sudo pacman -S progress\napt: sudo apt install progress\nbrew: brew install progress\nnix: nix profile install nixpkgs#progress\n",
-      "stars": 8857,
-      "installs": 755
+      "stars": 8858,
+      "installs": 764
     },
     {
       "id": "prs",
@@ -13079,7 +13079,7 @@
       ],
       "install_notes": "AUR: paru -S pspg\napt: sudo apt install pspg\nbrew: brew install pspg\nnix: nix profile install nixpkgs#pspg\nResmî: https://github.com/okbob/pspg\n",
       "stars": 2746,
-      "installs": 1396
+      "installs": 1406
     },
     {
       "id": "psql",
@@ -13104,7 +13104,7 @@
         "postgresql"
       ],
       "install_notes": "pacman: sudo pacman -S postgresql\napt: sudo apt install postgresql-client\nbrew: brew install libpq\n",
-      "installs": 266626
+      "installs": 267165
     },
     {
       "id": "pudb",
@@ -13129,7 +13129,7 @@
         "python-pudb"
       ],
       "install_notes": "pacman: sudo pacman -S python-pudb\npacman paketi: python-pudb\nResmî: https://github.com/inducer/pudb\n",
-      "stars": 3256
+      "stars": 3257
     },
     {
       "id": "pueue",
@@ -13154,8 +13154,8 @@
         "pueue"
       ],
       "install_notes": "pacman: sudo pacman -S pueue\nbrew: brew install pueue\ncargo: cargo install pueue\nnix: nix profile install nixpkgs#pueue\nResmî: https://github.com/Nukesor/pueue\n",
-      "stars": 6471,
-      "installs": 1299
+      "stars": 6475,
+      "installs": 1313
     },
     {
       "id": "pulsemixer",
@@ -13205,7 +13205,7 @@
         "pulumi"
       ],
       "install_notes": "pacman: sudo pacman -S pulumi\nbrew: brew install pulumi\nnix: nix profile install nixpkgs#pulumi\nResmî: https://www.pulumi.com/\n",
-      "installs": 40215
+      "installs": 40101
     },
     {
       "id": "pv",
@@ -13230,7 +13230,7 @@
         "pv"
       ],
       "install_notes": "pacman: sudo pacman -S pv\napt: sudo apt install pv\nbrew: brew install pv\nnix: nix profile install nixpkgs#pv\n",
-      "installs": 40682
+      "installs": 40563
     },
     {
       "id": "pyenv",
@@ -13255,8 +13255,8 @@
         "pyenv"
       ],
       "install_notes": "pacman: sudo pacman -S pyenv\nbrew: brew install pyenv\nnix: nix profile install nixpkgs#pyenv\nResmî: https://github.com/pyenv/pyenv\n",
-      "stars": 45188,
-      "installs": 691005
+      "stars": 45190,
+      "installs": 684427
     },
     {
       "id": "pyright",
@@ -13281,7 +13281,7 @@
         "pyright"
       ],
       "install_notes": "npm: npm install -g pyright\npipx: pipx install pyright\nnix: nix profile install nixpkgs#pyright\nResmî: https://github.com/microsoft/pyright\n",
-      "stars": 15773
+      "stars": 15772
     },
     {
       "id": "q-dns",
@@ -13305,7 +13305,7 @@
       ],
       "install_notes": "brew: brew install q\nResmî: https://github.com/natesales/q\n",
       "stars": 2565,
-      "installs": 729
+      "installs": 722
     },
     {
       "id": "qalc",
@@ -13354,8 +13354,8 @@
         "qpdf"
       ],
       "install_notes": "pacman: sudo pacman -S qpdf\napt: sudo apt install qpdf\nbrew: brew install qpdf\nnix: nix profile install nixpkgs#qpdf\n",
-      "stars": 5643,
-      "installs": 68630
+      "stars": 5646,
+      "installs": 70630
     },
     {
       "id": "qsv",
@@ -13380,8 +13380,8 @@
         "qsv"
       ],
       "install_notes": "pacman: sudo pacman -S qsv\ncargo: cargo install qsv\nbrew: brew install qsv\nnix: nix profile install nixpkgs#qsv\nResmî: https://github.com/dathere/qsv\n",
-      "stars": 3944,
-      "installs": 9362
+      "stars": 3978,
+      "installs": 9374
     },
     {
       "id": "qwen-code",
@@ -13406,7 +13406,7 @@
         "@qwen-code/qwen-code"
       ],
       "install_notes": "npm: npm install -g @qwen-code/qwen-code\nnix: nix profile install nixpkgs#qwen-code\nResmî: https://github.com/QwenLM/qwen-code\n",
-      "stars": 31135
+      "stars": 31188
     },
     {
       "id": "radare2",
@@ -13431,7 +13431,7 @@
         "radare2"
       ],
       "install_notes": "pacman: sudo pacman -S radare2\napt: sudo apt install radare2\nbrew: brew install radare2\nnix: nix profile install nixpkgs#radare2\nResmî: https://www.radare.org/\n",
-      "installs": 21686
+      "installs": 21747
     },
     {
       "id": "rainfrog",
@@ -13455,8 +13455,8 @@
         "rainfrog"
       ],
       "install_notes": "cargo: cargo install rainfrog\nbrew: brew install rainfrog\nnix: nix profile install nixpkgs#rainfrog\nResmî: https://github.com/achristmascarl/rainfrog#installation\n",
-      "stars": 5433,
-      "installs": 3001
+      "stars": 5434,
+      "installs": 2998
     },
     {
       "id": "ramalama",
@@ -13480,7 +13480,7 @@
       ],
       "install_notes": "brew: brew install ramalama\npipx: pipx install ramalama\nnix: nix profile install nixpkgs#ramalama\nResmî: https://github.com/containers/ramalama\n",
       "stars": 3129,
-      "installs": 8313
+      "installs": 7991
     },
     {
       "id": "ranger",
@@ -13505,8 +13505,8 @@
         "ranger"
       ],
       "install_notes": "pipx: pipx install ranger-fm\napt: sudo apt install ranger\nbrew: brew install ranger\npacman: sudo pacman -S ranger\nnix: nix profile install nixpkgs#ranger\nResmî: https://ranger.github.io/\n",
-      "stars": 17468,
-      "installs": 5729
+      "stars": 17470,
+      "installs": 5719
     },
     {
       "id": "rbenv",
@@ -13531,8 +13531,8 @@
         "rbenv"
       ],
       "install_notes": "apt: sudo apt install rbenv\nbrew: brew install rbenv\nnix: nix profile install nixpkgs#rbenv\nResmî: https://github.com/rbenv/rbenv\n",
-      "stars": 16756,
-      "installs": 95662
+      "stars": 16755,
+      "installs": 95053
     },
     {
       "id": "rbw",
@@ -13560,8 +13560,8 @@
       "release": {
         "repo": "doy/rbw"
       },
-      "stars": 1626,
-      "installs": 1140
+      "stars": 1629,
+      "installs": 1141
     },
     {
       "id": "rclone",
@@ -13586,7 +13586,7 @@
         "rclone"
       ],
       "install_notes": "pacman: sudo pacman -S rclone\napt: sudo apt install rclone\nbrew: brew install rclone\nnix: nix profile install nixpkgs#rclone\nResmî: https://rclone.org/install/\n",
-      "installs": 230062
+      "installs": 231142
     },
     {
       "id": "rdfind",
@@ -13636,7 +13636,7 @@
         "valkey"
       ],
       "install_notes": "pacman: sudo pacman -S valkey\napt: sudo apt install redis-tools\nbrew: brew install redis\nnix: nix profile install nixpkgs#redis\n",
-      "installs": 338853
+      "installs": 340975
     },
     {
       "id": "regctl",
@@ -13655,7 +13655,7 @@
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#regctl\nResmî: https://github.com/regclient/regclient/releases\nbrew: brew install regclient\n",
       "stars": 1989,
-      "installs": 2329
+      "installs": 2352
     },
     {
       "id": "remind",
@@ -13731,7 +13731,7 @@
         "repo": "unkn0wn-root/resterm"
       },
       "stars": 2018,
-      "installs": 6663
+      "installs": 6640
     },
     {
       "id": "restic",
@@ -13756,7 +13756,7 @@
         "restic"
       ],
       "install_notes": "pacman: sudo pacman -S restic\napt: sudo apt install restic\nbrew: brew install restic\nnix: nix profile install nixpkgs#restic\nResmî: https://restic.readthedocs.io/en/stable/020_installation.html\n",
-      "installs": 25035
+      "installs": 25753
     },
     {
       "id": "ripgrep",
@@ -13798,7 +13798,7 @@
         "asset_pattern": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz",
         "checksum_asset_pattern": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz.sha256"
       },
-      "stars": 70804
+      "stars": 70892
     },
     {
       "id": "rkhunter",
@@ -13847,7 +13847,7 @@
         "rmlint"
       ],
       "install_notes": "AUR: paru -S rmlint\napt: sudo apt install rmlint\nnix: nix profile install nixpkgs#rmlint\nResmî: https://rmlint.readthedocs.io/\n",
-      "stars": 2488
+      "stars": 2489
     },
     {
       "id": "robotfindskitten",
@@ -13896,7 +13896,7 @@
         "rsync"
       ],
       "install_notes": "apt: sudo apt install rsync\nbrew: brew install rsync\npacman: sudo pacman -S rsync\nnix: nix profile install nixpkgs#rsync\nResmî: https://rsync.samba.org/\n",
-      "installs": 142866
+      "installs": 143468
     },
     {
       "id": "ruff",
@@ -13920,8 +13920,8 @@
         "ruff"
       ],
       "install_notes": "pipx: pipx install ruff\nuv: uv tool install ruff\nbrew: brew install ruff\nnix: nix profile install nixpkgs#ruff\nResmî: https://docs.astral.sh/ruff/installation/\n",
-      "stars": 51832,
-      "installs": 132019
+      "stars": 51918,
+      "installs": 131316
     },
     {
       "id": "runme",
@@ -13948,7 +13948,7 @@
         "repo": "stateful/runme"
       },
       "stars": 2219,
-      "installs": 5066
+      "installs": 5049
     },
     {
       "id": "rust-analyzer",
@@ -13995,7 +13995,7 @@
         "rustic"
       ],
       "install_notes": "brew: brew install rustic\ncargo: cargo install rustic-rs\nnix: nix profile install nixpkgs#rustic\nResmî: https://rustic.cli.rs/\n",
-      "installs": 743
+      "installs": 749
     },
     {
       "id": "rustnet",
@@ -14020,7 +14020,7 @@
         "rustnet"
       ],
       "install_notes": "pacman: sudo pacman -S rustnet\nnix: nix profile install nixpkgs#rustnet\nResmî: https://github.com/domcyrus/rustnet\n",
-      "stars": 5543
+      "stars": 5596
     },
     {
       "id": "rustscan",
@@ -14045,8 +14045,8 @@
         "rustscan"
       ],
       "install_notes": "pacman: sudo pacman -S rustscan\ncargo: cargo install rustscan\nbrew: brew install rustscan\nnix: nix profile install nixpkgs#rustscan\nResmî: https://github.com/bee-san/RustScan\n",
-      "stars": 20887,
-      "installs": 2459
+      "stars": 20900,
+      "installs": 2450
     },
     {
       "id": "rustup",
@@ -14071,7 +14071,7 @@
         "rustup"
       ],
       "install_notes": "pacman: sudo pacman -S rustup\napt: sudo apt install rustup\nbrew: brew install rustup\nnix: nix profile install nixpkgs#rustup\nResmî: https://rustup.rs/\n",
-      "installs": 114904
+      "installs": 115546
     },
     {
       "id": "rusty-rain",
@@ -14119,7 +14119,7 @@
       ],
       "install_notes": "brew: brew install s-search\nnix: nix profile install nixpkgs#s-search\nResmî: https://github.com/zquestz/s\n",
       "stars": 2621,
-      "installs": 765
+      "installs": 759
     },
     {
       "id": "s-tui",
@@ -14168,7 +14168,7 @@
         "s3cmd"
       ],
       "install_notes": "pacman: sudo pacman -S s3cmd\napt: sudo apt install s3cmd\nbrew: brew install s3cmd\nnix: nix profile install nixpkgs#s3cmd\nResmî: https://s3tools.org/s3cmd\n",
-      "installs": 9142
+      "installs": 9223
     },
     {
       "id": "sc-im",
@@ -14186,7 +14186,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "AUR: paru -S sc-im\nnix: nix profile install nixpkgs#sc-im\nResmî: https://github.com/andmarti1424/sc-im\n",
-      "stars": 5727
+      "stars": 5729
     },
     {
       "id": "scc",
@@ -14212,8 +14212,8 @@
       "release": {
         "repo": "boyter/scc"
       },
-      "stars": 8924,
-      "installs": 7697
+      "stars": 8928,
+      "installs": 7696
     },
     {
       "id": "sccache",
@@ -14238,8 +14238,8 @@
         "sccache"
       ],
       "install_notes": "pacman: sudo pacman -S sccache\ncargo: cargo install sccache\nbrew: brew install sccache\nnix: nix profile install nixpkgs#sccache\n",
-      "stars": 8039,
-      "installs": 46195
+      "stars": 8051,
+      "installs": 46638
     },
     {
       "id": "scooter",
@@ -14264,8 +14264,8 @@
         "scooter"
       ],
       "install_notes": "brew: brew install scooter\ncargo: cargo install scooter\nnix: nix profile install nixpkgs#scooter\nResmî: https://github.com/thomasschafer/scooter\n",
-      "stars": 1306,
-      "installs": 796
+      "stars": 1307,
+      "installs": 788
     },
     {
       "id": "screen",
@@ -14338,8 +14338,8 @@
         "sd"
       ],
       "install_notes": "cargo: cargo install sd\nbrew: brew install sd\nnix: nix profile install nixpkgs#sd\nResmî: https://github.com/chmln/sd#installation\n",
-      "stars": 7562,
-      "installs": 15636
+      "stars": 7596,
+      "installs": 15667
     },
     {
       "id": "semgrep",
@@ -14363,8 +14363,8 @@
         "semgrep"
       ],
       "install_notes": "pipx: pipx install semgrep\nuv: uv tool install semgrep\nbrew: brew install semgrep\nnix: nix profile install nixpkgs#semgrep\nPython 3.10 ve üzeri gerekir. Kurulumdan sonra semgrep login ile hesap girişi isteğe bağlıdır; tarama semgrep --config auto ile yapılır.\nResmî: https://semgrep.dev/docs/\n",
-      "stars": 18203,
-      "installs": 79099
+      "stars": 18237,
+      "installs": 79435
     },
     {
       "id": "sen",
@@ -14388,7 +14388,7 @@
         "sen"
       ],
       "install_notes": "pipx: pipx install sen\nResmî: https://github.com/TomasTomecek/sen\n",
-      "stars": 1046
+      "stars": 1047
     },
     {
       "id": "senpai",
@@ -14464,7 +14464,7 @@
         "serie"
       ],
       "install_notes": "pacman: sudo pacman -S serie\nnix: nix profile install nixpkgs#serie\nResmî: https://github.com/lusingander/serie\n",
-      "stars": 2224
+      "stars": 2227
     },
     {
       "id": "sesh",
@@ -14488,7 +14488,7 @@
       ],
       "install_notes": "brew: brew install sesh\nnix: nix profile install nixpkgs#sesh\nResmî: https://github.com/joshmedeski/sesh\n",
       "stars": 2947,
-      "installs": 9353
+      "installs": 9453
     },
     {
       "id": "shell-gpt",
@@ -14512,7 +14512,7 @@
         "shell-gpt"
       ],
       "install_notes": "pipx: pipx install shell-gpt\nuv: uv tool install shell-gpt\nnix: nix profile install nixpkgs#shell-gpt\nResmî: https://github.com/TheR1D/shell_gpt\n",
-      "stars": 12336
+      "stars": 12339
     },
     {
       "id": "shellcheck",
@@ -14537,8 +14537,8 @@
         "shellcheck"
       ],
       "install_notes": "apt: sudo apt install shellcheck\nbrew: brew install shellcheck\npacman: sudo pacman -S shellcheck\nnix: nix profile install nixpkgs#shellcheck\nResmî: https://github.com/koalaman/shellcheck#installing\n",
-      "stars": 40426,
-      "installs": 200211
+      "stars": 40437,
+      "installs": 204191
     },
     {
       "id": "shfmt",
@@ -14563,8 +14563,8 @@
         "shfmt"
       ],
       "install_notes": "pacman: sudo pacman -S shfmt\nnix: nix profile install nixpkgs#shfmt\ngo: go install mvdan.cc/sh/v3/cmd/shfmt@latest\nbrew: brew install shfmt\n",
-      "stars": 9247,
-      "installs": 89882
+      "stars": 9251,
+      "installs": 90767
     },
     {
       "id": "signal-cli",
@@ -14582,7 +14582,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#signal-cli\nResmî kurulum: https://github.com/AsamK/signal-cli#installation\n",
-      "stars": 5083
+      "stars": 5086
     },
     {
       "id": "skaffold",
@@ -14605,7 +14605,7 @@
         "skaffold"
       ],
       "install_notes": "brew: brew install skaffold\nnix: nix profile install nixpkgs#skaffold\nResmî: https://skaffold.dev/\n",
-      "installs": 16726
+      "installs": 16693
     },
     {
       "id": "skate",
@@ -14633,8 +14633,8 @@
       "release": {
         "repo": "charmbracelet/skate"
       },
-      "stars": 1858,
-      "installs": 145
+      "stars": 1859,
+      "installs": 146
     },
     {
       "id": "skim",
@@ -14684,7 +14684,7 @@
         "skopeo"
       ],
       "install_notes": "pacman: sudo pacman -S skopeo\napt: sudo apt install skopeo\nnix: nix profile install nixpkgs#skopeo\nResmî: https://github.com/containers/skopeo\n",
-      "stars": 11453
+      "stars": 11455
     },
     {
       "id": "sl",
@@ -14709,8 +14709,8 @@
         "sl"
       ],
       "install_notes": "pacman: sudo pacman -S sl\napt: sudo apt install sl\nbrew: brew install sl\nnix: nix profile install nixpkgs#sl\n",
-      "stars": 3365,
-      "installs": 6676
+      "stars": 3366,
+      "installs": 6645
     },
     {
       "id": "slides",
@@ -14733,8 +14733,8 @@
         "slides"
       ],
       "install_notes": "brew: brew install slides\nnix: nix profile install nixpkgs#slides\ngo: go install github.com/maaslalani/slides@latest\nResmî: https://github.com/maaslalani/slides#installation\n",
-      "stars": 11720,
-      "installs": 606
+      "stars": 11721,
+      "installs": 599
     },
     {
       "id": "slumber",
@@ -14784,7 +14784,7 @@
         "smartmontools"
       ],
       "install_notes": "pacman: sudo pacman -S smartmontools\napt: sudo apt install smartmontools\nbrew: brew install smartmontools\nnix: nix profile install nixpkgs#smartmontools\nResmî: https://www.smartmontools.org/\n",
-      "installs": 45137
+      "installs": 45698
     },
     {
       "id": "snapd",
@@ -14834,7 +14834,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S socat\napt: sudo apt install socat\nbrew: brew install socat\nnix: nix profile install nixpkgs#socat\n",
       "stars": 338,
-      "installs": 66188
+      "installs": 66330
     },
     {
       "id": "soft-serve",
@@ -14852,7 +14852,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#soft-serve\nÇalıştırılabilir: soft\nResmî: https://github.com/charmbracelet/soft-serve\n",
-      "stars": 7266
+      "stars": 7267
     },
     {
       "id": "sops",
@@ -14875,8 +14875,8 @@
         "sops"
       ],
       "install_notes": "brew: brew install sops\nnix: nix profile install nixpkgs#sops\nResmî: https://github.com/getsops/sops#install\n",
-      "stars": 23975,
-      "installs": 99794
+      "stars": 23991,
+      "installs": 99747
     },
     {
       "id": "sox",
@@ -14901,7 +14901,7 @@
         "sox"
       ],
       "install_notes": "pacman: sudo pacman -S sox\napt: sudo apt install sox\nbrew: brew install sox\nnix: nix profile install nixpkgs#sox\n",
-      "installs": 28373
+      "installs": 28391
     },
     {
       "id": "speedtest-cli",
@@ -14926,7 +14926,7 @@
         "speedtest-cli"
       ],
       "install_notes": "pacman: sudo pacman -S speedtest-cli\npipx: pipx install speedtest-cli\napt: sudo apt install speedtest-cli\nnix: nix profile install nixpkgs#speedtest-cli\n",
-      "stars": 14028
+      "stars": 14027
     },
     {
       "id": "spotdl",
@@ -14950,7 +14950,7 @@
         "spotdl"
       ],
       "install_notes": "pipx: pipx install spotdl\nnix: nix profile install nixpkgs#spotdl\nResmî: https://github.com/spotDL/spotify-downloader\n",
-      "stars": 27053
+      "stars": 27074
     },
     {
       "id": "spotify-player",
@@ -14975,8 +14975,8 @@
         "spotify-player"
       ],
       "install_notes": "pacman: sudo pacman -S spotify-player\nbrew: brew install spotify_player\ncargo: cargo install spotify_player\nnix: nix profile install nixpkgs#spotify-player\nResmî: https://github.com/aome510/spotify-player\n",
-      "stars": 7341,
-      "installs": 7318
+      "stars": 7343,
+      "installs": 7310
     },
     {
       "id": "sqlfluff",
@@ -14999,7 +14999,7 @@
         "sqlfluff"
       ],
       "install_notes": "brew: brew install sqlfluff\npipx: pipx install sqlfluff\nnix: nix profile install nixpkgs#sqlfluff\nResmî: https://sqlfluff.com/\n",
-      "installs": 7894
+      "installs": 8032
     },
     {
       "id": "sqlite-utils",
@@ -15047,7 +15047,7 @@
         "sqlite3"
       ],
       "install_notes": "apt: sudo apt install sqlite3\nbrew: brew install sqlite\npacman: sudo pacman -S sqlite\nnix: nix profile install nixpkgs#sqlite\nResmî: https://www.sqlite.org/download.html\n",
-      "installs": 126656
+      "installs": 125878
     },
     {
       "id": "sqlmap",
@@ -15096,8 +15096,8 @@
         "ssh-audit"
       ],
       "install_notes": "pacman: sudo pacman -S ssh-audit\napt: sudo apt install ssh-audit\nbrew: brew install ssh-audit\npipx: pipx install ssh-audit\nnix: nix profile install nixpkgs#ssh-audit\nResmî: https://github.com/jtesta/ssh-audit\n",
-      "stars": 4374,
-      "installs": 1047
+      "stars": 4379,
+      "installs": 1058
     },
     {
       "id": "starship",
@@ -15120,7 +15120,7 @@
         "starship"
       ],
       "install_notes": "nix: nix profile install nixpkgs#starship\ncurl: curl -sS https://starship.rs/install.sh | sh\nbrew: brew install starship\nResmî: https://starship.rs/guide/#%F0%9F%9A%80-installation\n",
-      "installs": 271740
+      "installs": 274336
     },
     {
       "id": "step-cli",
@@ -15145,7 +15145,7 @@
         "step-cli"
       ],
       "install_notes": "pacman: sudo pacman -S step-cli\nbrew: brew install step\nnix: nix profile install nixpkgs#step-cli\nResmî: https://smallstep.com/cli/\n",
-      "installs": 10701
+      "installs": 10596
     },
     {
       "id": "stern",
@@ -15170,8 +15170,8 @@
         "stern"
       ],
       "install_notes": "pacman: sudo pacman -S stern\nbrew: brew install stern\nnix: nix profile install nixpkgs#stern\nResmî: https://github.com/stern/stern\n",
-      "stars": 4935,
-      "installs": 28403
+      "stars": 4936,
+      "installs": 28247
     },
     {
       "id": "stockfish",
@@ -15196,7 +15196,7 @@
         "stockfish"
       ],
       "install_notes": "AUR: paru -S stockfish\napt: sudo apt install stockfish\nbrew: brew install stockfish\nnix: nix profile install nixpkgs#stockfish\nResmî: https://stockfishchess.org/\n",
-      "installs": 5898
+      "installs": 5930
     },
     {
       "id": "strace",
@@ -15245,7 +15245,7 @@
         "streamlink"
       ],
       "install_notes": "pacman: sudo pacman -S streamlink\napt: sudo apt install streamlink\nbrew: brew install streamlink\npipx: pipx install streamlink\nnix: nix profile install nixpkgs#streamlink\nResmî: https://streamlink.github.io/\n",
-      "installs": 14253
+      "installs": 14152
     },
     {
       "id": "stress-ng",
@@ -15270,8 +15270,8 @@
         "stress-ng"
       ],
       "install_notes": "pacman: sudo pacman -S stress-ng\napt: sudo apt install stress-ng\nbrew: brew install stress-ng\nnix: nix profile install nixpkgs#stress-ng\nResmî: https://github.com/ColinIanKing/stress-ng\n",
-      "stars": 2837,
-      "installs": 35031
+      "stars": 2838,
+      "installs": 35104
     },
     {
       "id": "stu",
@@ -15297,7 +15297,7 @@
       ],
       "install_notes": "brew: brew install stu\ncargo: cargo install stu\nnix: nix profile install nixpkgs#stu\nResmî: https://github.com/lusingander/stu\n",
       "stars": 931,
-      "installs": 339
+      "installs": 338
     },
     {
       "id": "stylua",
@@ -15322,8 +15322,8 @@
         "stylua"
       ],
       "install_notes": "pacman: sudo pacman -S stylua\nbrew: brew install stylua\ncargo: cargo install stylua\nnix: nix profile install nixpkgs#stylua\nResmî: https://github.com/JohnnyMorganz/StyLua\n",
-      "stars": 2365,
-      "installs": 14179
+      "stars": 2369,
+      "installs": 14215
     },
     {
       "id": "subfinder",
@@ -15346,8 +15346,8 @@
         "subfinder"
       ],
       "install_notes": "brew: brew install subfinder\nnix: nix profile install nixpkgs#subfinder\nResmî: https://github.com/projectdiscovery/subfinder\n",
-      "stars": 14931,
-      "installs": 12199
+      "stars": 14937,
+      "installs": 12217
     },
     {
       "id": "superfile",
@@ -15370,8 +15370,8 @@
         "superfile"
       ],
       "install_notes": "brew: brew install superfile\nResmî: https://github.com/yorukot/superfile#installation\n",
-      "stars": 24170,
-      "installs": 8659
+      "stars": 24180,
+      "installs": 8692
     },
     {
       "id": "syft",
@@ -15396,8 +15396,8 @@
         "syft"
       ],
       "install_notes": "pacman: sudo pacman -S syft\nbrew: brew install syft\nnix: nix profile install nixpkgs#syft\nResmî: https://github.com/anchore/syft\n",
-      "stars": 10026,
-      "installs": 39170
+      "stars": 10035,
+      "installs": 39155
     },
     {
       "id": "syncthing",
@@ -15422,7 +15422,7 @@
         "syncthing"
       ],
       "install_notes": "pacman: sudo pacman -S syncthing\napt: sudo apt install syncthing\nbrew: brew install syncthing\nnix: nix profile install nixpkgs#syncthing\nResmî: https://syncthing.net/\n",
-      "installs": 49884
+      "installs": 49805
     },
     {
       "id": "sysdig",
@@ -15564,7 +15564,7 @@
         "taplo-cli"
       ],
       "install_notes": "pacman: sudo pacman -S taplo-cli\nbrew: brew install taplo\ncargo: cargo install taplo-cli\nnix: nix profile install nixpkgs#taplo\nResmî: https://taplo.tamasfe.dev/\n",
-      "installs": 10590
+      "installs": 10683
     },
     {
       "id": "task",
@@ -15589,7 +15589,7 @@
         "task"
       ],
       "install_notes": "pacman: sudo pacman -S task\napt: sudo apt install taskwarrior\nbrew: brew install task\nResmî: https://taskwarrior.org/\n",
-      "installs": 6732
+      "installs": 6754
     },
     {
       "id": "taskell",
@@ -15607,7 +15607,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "Hazır paketler: https://github.com/smallhadroncollider/taskell/releases\nResmî: https://github.com/smallhadroncollider/taskell\n",
-      "stars": 1778
+      "stars": 1779
     },
     {
       "id": "taskwarrior-tui",
@@ -15635,8 +15635,8 @@
       "release": {
         "repo": "kdheepak/taskwarrior-tui"
       },
-      "stars": 2161,
-      "installs": 3108
+      "stars": 2163,
+      "installs": 3100
     },
     {
       "id": "tcpdump",
@@ -15661,7 +15661,7 @@
         "tcpdump"
       ],
       "install_notes": "pacman: sudo pacman -S tcpdump\napt: sudo apt install tcpdump\nbrew: brew install tcpdump\nnix: nix profile install nixpkgs#tcpdump\n",
-      "installs": 9846
+      "installs": 10177
     },
     {
       "id": "tcsh",
@@ -15686,7 +15686,7 @@
         "tcsh"
       ],
       "install_notes": "pacman: sudo pacman -S tcsh\napt: sudo apt install tcsh\nbrew: brew install tcsh\nnix: nix profile install nixpkgs#tcsh\nResmî: https://www.tcsh.org/\n",
-      "installs": 2485
+      "installs": 2494
     },
     {
       "id": "tea",
@@ -15728,7 +15728,7 @@
         "tealdeer"
       ],
       "install_notes": "pacman: sudo pacman -S tealdeer\ncargo: cargo install tealdeer\nnix: nix profile install nixpkgs#tealdeer\nNot: tldr id çakışabilir; tealdeer aynı exe.\n",
-      "stars": 6710
+      "stars": 6714
     },
     {
       "id": "television",
@@ -15753,7 +15753,7 @@
         "television"
       ],
       "install_notes": "pacman: sudo pacman -S television\nnix: nix profile install nixpkgs#television\nÇalıştırılabilir: tv\nResmî: https://github.com/alexpasmantier/television\n",
-      "stars": 6463
+      "stars": 6466
     },
     {
       "id": "termframe",
@@ -15820,7 +15820,7 @@
         "termscp"
       ],
       "install_notes": "pacman: sudo pacman -S termscp\nnix: nix profile install nixpkgs#termscp\nResmî: https://github.com/veeso/termscp\n",
-      "stars": 3180
+      "stars": 3184
     },
     {
       "id": "termshark",
@@ -15844,7 +15844,7 @@
       ],
       "install_notes": "nix: nix profile install nixpkgs#termshark\ngo: go install github.com/gcla/termshark/v2/cmd/termshark@latest\nbrew: brew install termshark\nResmî: https://github.com/gcla/termshark#installation\n",
       "stars": 10079,
-      "installs": 542
+      "installs": 541
     },
     {
       "id": "termusic",
@@ -15868,7 +15868,7 @@
         "termusic"
       ],
       "install_notes": "cargo: cargo install termusic\nnix: nix profile install nixpkgs#termusic\nResmî: https://github.com/tramhao/termusic\n",
-      "stars": 2258
+      "stars": 2261
     },
     {
       "id": "terraform",
@@ -15915,7 +15915,7 @@
         "terraform-docs"
       ],
       "install_notes": "brew: brew install terraform-docs\nnix: nix profile install nixpkgs#terraform-docs\nResmî: https://terraform-docs.io/\n",
-      "installs": 72418
+      "installs": 72311
     },
     {
       "id": "terragrunt",
@@ -15940,7 +15940,7 @@
         "terragrunt"
       ],
       "install_notes": "pacman: sudo pacman -S terragrunt\nbrew: brew install terragrunt\nnix: nix profile install nixpkgs#terragrunt\nResmî: https://terragrunt.gruntwork.io/\n",
-      "installs": 112722
+      "installs": 111287
     },
     {
       "id": "testssl",
@@ -15965,7 +15965,7 @@
         "testssl.sh"
       ],
       "install_notes": "pacman: sudo pacman -S testssl.sh\napt: sudo apt install testssl.sh\nbrew: brew install testssl\nResmî: https://testssl.sh/\n",
-      "installs": 6046
+      "installs": 6096
     },
     {
       "id": "tflint",
@@ -15983,7 +15983,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#tflint\nHazır ikili: https://github.com/terraform-linters/tflint/releases\nResmî: https://github.com/terraform-linters/tflint\n",
-      "stars": 5868
+      "stars": 5869
     },
     {
       "id": "tftui",
@@ -16035,8 +16035,8 @@
         "tgpt"
       ],
       "install_notes": "pacman: sudo pacman -S tgpt\nbrew: brew install tgpt\nnix: nix profile install nixpkgs#tgpt\nResmî: https://github.com/aandrew-me/tgpt\n",
-      "stars": 3308,
-      "installs": 1000
+      "stars": 3309,
+      "installs": 1003
     },
     {
       "id": "thefuck",
@@ -16061,7 +16061,7 @@
         "thefuck"
       ],
       "install_notes": "pacman: sudo pacman -S thefuck\npipx: pipx install thefuck\nResmî: https://github.com/nvbn/thefuck\n",
-      "stars": 98018
+      "stars": 98017
     },
     {
       "id": "ticker",
@@ -16087,7 +16087,7 @@
       "release": {
         "repo": "achannarasappa/ticker"
       },
-      "stars": 6277
+      "stars": 6281
     },
     {
       "id": "tickrs",
@@ -16111,7 +16111,7 @@
         "tickrs"
       ],
       "install_notes": "cargo: cargo install tickrs\nnix: nix profile install nixpkgs#tickrs\nResmî: https://github.com/tarkah/tickrs\n",
-      "stars": 1717
+      "stars": 1716
     },
     {
       "id": "tig",
@@ -16136,7 +16136,7 @@
         "tig"
       ],
       "install_notes": "apt: sudo apt install tig\nbrew: brew install tig\npacman: sudo pacman -S tig\nnix: nix profile install nixpkgs#tig\nResmî: https://jonas.github.io/tig/INSTALL.html\n",
-      "installs": 16229
+      "installs": 16184
     },
     {
       "id": "tilde",
@@ -16183,7 +16183,7 @@
         "tilt"
       ],
       "install_notes": "brew: brew install tilt\nnix: nix profile install nixpkgs#tilt\nResmî: https://tilt.dev/\n",
-      "installs": 111750
+      "installs": 111728
     },
     {
       "id": "timewarrior",
@@ -16233,8 +16233,8 @@
       "release": {
         "repo": "hzeller/timg"
       },
-      "stars": 2813,
-      "installs": 2483
+      "stars": 2816,
+      "installs": 2478
     },
     {
       "id": "tiny",
@@ -16283,7 +16283,7 @@
         "tiptop"
       ],
       "install_notes": "pipx: pipx install tiptop\nnix: nix profile install nixpkgs#tiptop\nResmî: https://github.com/nschloe/tiptop\n",
-      "stars": 2137
+      "stars": 2136
     },
     {
       "id": "tldr",
@@ -16308,7 +16308,7 @@
         "tldr"
       ],
       "install_notes": "npm: npm install -g tldr\npipx: pipx install tldr\napt: sudo apt install tldr\npacman: sudo pacman -S tldr\nnix: nix profile install nixpkgs#tldr\nResmî: https://github.com/tldr-pages/tldr#install\n",
-      "stars": 64367
+      "stars": 64370
     },
     {
       "id": "tlp",
@@ -16375,8 +16375,8 @@
         "tmux"
       ],
       "install_notes": "apt: sudo apt install tmux\nbrew: brew install tmux\npacman: sudo pacman -S tmux\nnix: nix profile install nixpkgs#tmux\nResmî: https://github.com/tmux/tmux/wiki/Installing\n",
-      "stars": 50818,
-      "installs": 612730
+      "stars": 50895,
+      "installs": 607489
     },
     {
       "id": "tmuxinator",
@@ -16401,8 +16401,8 @@
         "tmuxinator"
       ],
       "install_notes": "apt: sudo apt install tmuxinator\nbrew: brew install tmuxinator\nnix: nix profile install nixpkgs#tmuxinator\nResmî: https://github.com/tmuxinator/tmuxinator\n",
-      "stars": 13745,
-      "installs": 7561
+      "stars": 13747,
+      "installs": 7500
     },
     {
       "id": "tmuxp",
@@ -16449,8 +16449,8 @@
         "todo-txt"
       ],
       "install_notes": "brew: brew install todo-txt\nResmî: http://todotxt.org/\n",
-      "stars": 6208,
-      "installs": 627
+      "stars": 6206,
+      "installs": 637
     },
     {
       "id": "todoman",
@@ -16548,8 +16548,8 @@
         "tokei"
       ],
       "install_notes": "cargo: cargo install tokei\nbrew: brew install tokei\nnix: nix profile install nixpkgs#tokei\nResmî: https://github.com/XAMPPRocky/tokei#installation\n",
-      "stars": 15231,
-      "installs": 17874
+      "stars": 15252,
+      "installs": 17899
     },
     {
       "id": "toot",
@@ -16597,8 +16597,8 @@
         "topgrade"
       ],
       "install_notes": "brew: brew install topgrade\ncargo: cargo install topgrade\nnix: nix profile install nixpkgs#topgrade\nResmî: https://github.com/topgrade-rs/topgrade\n",
-      "stars": 4885,
-      "installs": 50999
+      "stars": 4896,
+      "installs": 51048
     },
     {
       "id": "translate-shell",
@@ -16623,8 +16623,8 @@
         "translate-shell"
       ],
       "install_notes": "pacman: sudo pacman -S translate-shell\napt: sudo apt install translate-shell\nbrew: brew install translate-shell\nnix: nix profile install nixpkgs#translate-shell\n",
-      "stars": 7539,
-      "installs": 1484
+      "stars": 7540,
+      "installs": 1477
     },
     {
       "id": "trash-cli",
@@ -16649,8 +16649,8 @@
         "trash-cli"
       ],
       "install_notes": "pacman: sudo pacman -S trash-cli\napt: sudo apt install trash-cli\nbrew: brew install trash-cli\npipx: pipx install trash-cli\nResmî: https://github.com/andreafrancia/trash-cli\n",
-      "stars": 4663,
-      "installs": 23178
+      "stars": 4664,
+      "installs": 23267
     },
     {
       "id": "tree",
@@ -16675,7 +16675,7 @@
         "tree"
       ],
       "install_notes": "apt: sudo apt install tree\nbrew: brew install tree\nnix: nix profile install nixpkgs#tree\nResmî paket yöneticinizden tree paketini kurun.\npacman: sudo pacman -S tree\n",
-      "installs": 317034
+      "installs": 316219
     },
     {
       "id": "treemd",
@@ -16724,8 +16724,8 @@
         "trippy"
       ],
       "install_notes": "cargo: cargo install trippy\nbrew: brew install trippy\nnix: nix profile install nixpkgs#trippy\nResmî: https://trippy.cli.rs/\n",
-      "stars": 8233,
-      "installs": 2687
+      "stars": 8240,
+      "installs": 2673
     },
     {
       "id": "trivy",
@@ -16748,7 +16748,7 @@
         "trivy"
       ],
       "install_notes": "brew: brew install trivy\nnix: nix profile install nixpkgs#trivy\nResmî: https://trivy.dev/latest/getting-started/installation/\n",
-      "installs": 144539
+      "installs": 145125
     },
     {
       "id": "trufflehog",
@@ -16771,8 +16771,8 @@
         "trufflehog"
       ],
       "install_notes": "brew: brew install trufflehog\nnix: nix profile install nixpkgs#trufflehog\nResmî: https://github.com/trufflesecurity/trufflehog\n",
-      "stars": 29877,
-      "installs": 63426
+      "stars": 29909,
+      "installs": 63542
     },
     {
       "id": "tts",
@@ -16796,7 +16796,7 @@
         "TTS"
       ],
       "install_notes": "pipx: pipx install TTS\nnix: nix profile install nixpkgs#tts\nResmî: https://github.com/coqui-ai/TTS\n",
-      "stars": 46315
+      "stars": 46322
     },
     {
       "id": "tty-clock",
@@ -16821,8 +16821,8 @@
         "tty-clock"
       ],
       "install_notes": "brew: brew install tty-clock\nnix: nix profile install nixpkgs#tty-clock\nResmî: https://github.com/xorg62/tty-clock\n",
-      "stars": 1157,
-      "installs": 1147
+      "stars": 1156,
+      "installs": 1145
     },
     {
       "id": "tty-share",
@@ -16845,7 +16845,7 @@
         "tty-share"
       ],
       "install_notes": "brew: brew install tty-share\nnix: nix profile install nixpkgs#tty-share\nResmî: https://tty-share.com/\n",
-      "installs": 115
+      "installs": 116
     },
     {
       "id": "tty-solitaire",
@@ -16870,8 +16870,8 @@
         "tty-solitaire"
       ],
       "install_notes": "pacman: sudo pacman -S tty-solitaire\nbrew: brew install tty-solitaire\nnix: nix profile install nixpkgs#tty-solitaire\n",
-      "stars": 363,
-      "installs": 136
+      "stars": 364,
+      "installs": 135
     },
     {
       "id": "ttygif",
@@ -16894,7 +16894,7 @@
         "ttygif"
       ],
       "install_notes": "AUR: paru -S ttygif\nbrew: brew install ttygif\nnix: nix profile install nixpkgs#ttygif\n",
-      "stars": 4013,
+      "stars": 4014,
       "installs": 151
     },
     {
@@ -16919,7 +16919,7 @@
         "ttyper"
       ],
       "install_notes": "cargo: cargo install ttyper\nnix: nix profile install nixpkgs#ttyper\nResmî: https://github.com/max-niederman/ttyper\n",
-      "stars": 1621
+      "stars": 1622
     },
     {
       "id": "tut",
@@ -17016,8 +17016,8 @@
         "typos"
       ],
       "install_notes": "pacman: sudo pacman -S typos\nbrew: brew install typos-cli\ncargo: cargo install typos-cli\nnix: nix profile install nixpkgs#typos\nResmî: https://github.com/crate-ci/typos\n",
-      "stars": 4243,
-      "installs": 54210
+      "stars": 4244,
+      "installs": 54510
     },
     {
       "id": "tz",
@@ -17041,7 +17041,7 @@
       ],
       "install_notes": "brew: brew install tz\nnix: nix profile install nixpkgs#tz\nResmî: https://github.com/oz/tz\n",
       "stars": 904,
-      "installs": 310
+      "installs": 308
     },
     {
       "id": "ueberzugpp",
@@ -17091,7 +17091,7 @@
         "ugrep"
       ],
       "install_notes": "pacman: sudo pacman -S ugrep\napt: sudo apt install ugrep\nbrew: brew install ugrep\nnix: nix profile install nixpkgs#ugrep\nResmî: https://ugrep.com/\n",
-      "installs": 44774
+      "installs": 44852
     },
     {
       "id": "unimatrix",
@@ -17134,7 +17134,7 @@
         "units"
       ],
       "install_notes": "apt: sudo apt install units\nbrew: brew install gnu-units\nnix: nix profile install nixpkgs#units\nResmî: https://www.gnu.org/software/units/\n",
-      "installs": 1232
+      "installs": 1230
     },
     {
       "id": "unzip",
@@ -17159,7 +17159,7 @@
         "unzip"
       ],
       "install_notes": "apt: sudo apt install unzip\nbrew: brew install unzip\nnix: nix profile install nixpkgs#unzip\nResmî paket yöneticinizden unzip paketini kurun.\npacman: sudo pacman -S unzip\n",
-      "installs": 41642
+      "installs": 41655
     },
     {
       "id": "updo",
@@ -17228,7 +17228,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#usql\ngo: go install github.com/xo/usql@latest\nResmî: https://github.com/xo/usql#installing\n",
-      "stars": 10190
+      "stars": 10193
     },
     {
       "id": "uv",
@@ -17251,8 +17251,8 @@
         "uv"
       ],
       "install_notes": "nix: nix profile install nixpkgs#uv\ncurl: curl -LsSf https://astral.sh/uv/install.sh | sh\nbrew: brew install uv\npip: pip install uv\nResmî: https://docs.astral.sh/uv/getting-started/installation/\n",
-      "stars": 93027,
-      "installs": 2115227
+      "stars": 93106,
+      "installs": 2128442
     },
     {
       "id": "vagrant",
@@ -17292,7 +17292,7 @@
         "vale"
       ],
       "install_notes": "brew: brew install vale\nnix: nix profile install nixpkgs#vale\nResmî: https://vale.sh/\n",
-      "installs": 82520
+      "installs": 82803
     },
     {
       "id": "valgrind",
@@ -17341,7 +17341,7 @@
         "valkey"
       ],
       "install_notes": "pacman: sudo pacman -S valkey\napt: sudo apt install valkey-tools\nbrew: brew install valkey\nnix: nix profile install nixpkgs#valkey\nResmî: https://valkey.io/\n",
-      "installs": 14593
+      "installs": 14629
     },
     {
       "id": "vault",
@@ -17389,7 +17389,7 @@
         "vdirsyncer"
       ],
       "install_notes": "pacman: sudo pacman -S vdirsyncer\nnix: nix profile install nixpkgs#vdirsyncer\nResmî: https://github.com/pimutils/vdirsyncer\n",
-      "stars": 1926
+      "stars": 1925
     },
     {
       "id": "vegeta",
@@ -17412,8 +17412,8 @@
         "vegeta"
       ],
       "install_notes": "brew: brew install vegeta\nnix: nix profile install nixpkgs#vegeta\nResmî: https://github.com/tsenart/vegeta\n",
-      "stars": 25261,
-      "installs": 2360
+      "stars": 25262,
+      "installs": 2344
     },
     {
       "id": "velero",
@@ -17436,7 +17436,7 @@
         "velero"
       ],
       "install_notes": "brew: brew install velero\nnix: nix profile install nixpkgs#velero\nResmî: https://velero.io/\n",
-      "installs": 16760
+      "installs": 16756
     },
     {
       "id": "vercel",
@@ -17485,8 +17485,8 @@
         "vhs"
       ],
       "install_notes": "pacman: sudo pacman -S vhs\nbrew: brew install vhs\nnix: nix profile install nixpkgs#vhs\nResmî: https://github.com/charmbracelet/vhs\n",
-      "stars": 21557,
-      "installs": 9639
+      "stars": 21612,
+      "installs": 10054
     },
     {
       "id": "viddy",
@@ -17509,8 +17509,8 @@
         "viddy"
       ],
       "install_notes": "AUR: paru -S viddy\nbrew: brew install viddy\nnix: nix profile install nixpkgs#viddy\nResmî: https://github.com/sachaos/viddy\n",
-      "stars": 5459,
-      "installs": 3148
+      "stars": 5462,
+      "installs": 3157
     },
     {
       "id": "vifm",
@@ -17535,7 +17535,7 @@
         "vifm"
       ],
       "install_notes": "pacman: sudo pacman -S vifm\napt: sudo apt install vifm\nbrew: brew install vifm\nnix: nix profile install nixpkgs#vifm\nResmî: https://vifm.info/\n",
-      "installs": 1495
+      "installs": 1494
     },
     {
       "id": "vim",
@@ -17560,7 +17560,7 @@
         "vim"
       ],
       "install_notes": "apt: sudo apt install vim\nbrew: brew install vim\npacman: sudo pacman -S vim\nnix: nix profile install nixpkgs#vim\nResmî: https://www.vim.org/download.php\n",
-      "installs": 270626
+      "installs": 270552
     },
     {
       "id": "vis",
@@ -17585,7 +17585,7 @@
         "vis"
       ],
       "install_notes": "pacman: sudo pacman -S vis\napt: sudo apt install vis\nnix: nix profile install nixpkgs#vis\nResmî: https://github.com/martanne/vis\n",
-      "stars": 5365
+      "stars": 5380
     },
     {
       "id": "visidata",
@@ -17681,7 +17681,7 @@
         "volta"
       ],
       "install_notes": "brew: brew install volta\nnix: nix profile install nixpkgs#volta\nResmî: https://docs.volta.sh/guide/getting-started\n",
-      "installs": 4989
+      "installs": 4929
     },
     {
       "id": "vtcode",
@@ -17707,8 +17707,8 @@
       "release": {
         "repo": "vinhnx/vtcode"
       },
-      "stars": 926,
-      "installs": 2091
+      "stars": 928,
+      "installs": 2086
     },
     {
       "id": "w3m",
@@ -17734,7 +17734,7 @@
       ],
       "install_notes": "apt: sudo apt install w3m\nbrew: brew install w3m\npacman: sudo pacman -S w3m\nnix: nix profile install nixpkgs#w3m\nResmî: https://w3m.sourceforge.net/\n",
       "stars": 1093,
-      "installs": 11568
+      "installs": 11594
     },
     {
       "id": "wander",
@@ -17784,8 +17784,8 @@
         "watchexec-cli"
       ],
       "install_notes": "cargo: cargo install watchexec-cli\nbrew: brew install watchexec\nnix: nix profile install nixpkgs#watchexec\nResmî: https://github.com/watchexec/watchexec#install\n",
-      "stars": 7428,
-      "installs": 13546
+      "stars": 7455,
+      "installs": 13561
     },
     {
       "id": "watson",
@@ -17809,7 +17809,7 @@
         "watson-time-tracker"
       ],
       "install_notes": "AUR: paru -S watson\npipx: pipx install watson-time-tracker\nnix: nix profile install nixpkgs#watson\nResmî: https://github.com/TailorDev/Watson\n",
-      "stars": 2554
+      "stars": 2555
     },
     {
       "id": "wavemon",
@@ -17875,8 +17875,8 @@
         "websocat"
       ],
       "install_notes": "brew: brew install websocat\ncargo: cargo install websocat\nnix: nix profile install nixpkgs#websocat\nResmî: https://github.com/vi/websocat\n",
-      "stars": 8765,
-      "installs": 15717
+      "stars": 8766,
+      "installs": 15727
     },
     {
       "id": "weechat",
@@ -17901,7 +17901,7 @@
         "weechat"
       ],
       "install_notes": "apt: sudo apt install weechat\nbrew: brew install weechat\npacman: sudo pacman -S weechat\nnix: nix profile install nixpkgs#weechat\nResmî: https://weechat.org/download/\n",
-      "installs": 7496
+      "installs": 7437
     },
     {
       "id": "wego",
@@ -17925,7 +17925,7 @@
       ],
       "install_notes": "brew: brew install wego\nnix: nix profile install nixpkgs#wego\nResmî: https://github.com/schachmat/wego\n",
       "stars": 8579,
-      "installs": 315
+      "installs": 313
     },
     {
       "id": "wget",
@@ -17950,7 +17950,7 @@
         "wget"
       ],
       "install_notes": "apt: sudo apt install wget\nbrew: brew install wget\npacman: sudo pacman -S wget\nnix: nix profile install nixpkgs#wget\nResmî: https://www.gnu.org/software/wget/\n",
-      "installs": 315085
+      "installs": 314881
     },
     {
       "id": "when",
@@ -17992,7 +17992,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#whisper-cpp\nKaynaktan derleme: https://github.com/ggml-org/whisper.cpp#quick-start\nResmî: https://github.com/ggml-org/whisper.cpp\n",
-      "stars": 55929
+      "stars": 55982
     },
     {
       "id": "whois",
@@ -18018,7 +18018,7 @@
       ],
       "install_notes": "pacman: sudo pacman -S whois\napt: sudo apt install whois\nbrew: brew install whois\nnix: nix profile install nixpkgs#whois\n",
       "stars": 636,
-      "installs": 4442
+      "installs": 4429
     },
     {
       "id": "wireguard-tools",
@@ -18094,7 +18094,7 @@
       "release": {
         "repo": "charmbracelet/wishlist"
       },
-      "stars": 1677,
+      "stars": 1676,
       "installs": 81
     },
     {
@@ -18166,7 +18166,7 @@
         "wtfutil"
       ],
       "install_notes": "brew: brew install wtfutil\nnix: nix profile install nixpkgs#wtfutil\nResmî: https://wtfutil.com/\n",
-      "installs": 3390
+      "installs": 3405
     },
     {
       "id": "xh",
@@ -18190,8 +18190,8 @@
         "xh"
       ],
       "install_notes": "cargo: cargo install xh\nbrew: brew install xh\nnix: nix profile install nixpkgs#xh\nResmî: https://github.com/ducaale/xh#installation\n",
-      "stars": 8315,
-      "installs": 14980
+      "stars": 8351,
+      "installs": 14996
     },
     {
       "id": "xonsh",
@@ -18240,7 +18240,7 @@
         "xplr"
       ],
       "install_notes": "pacman: sudo pacman -S xplr\ncargo: cargo install xplr\nnix: nix profile install nixpkgs#xplr\nResmî: https://xplr.dev/\n",
-      "stars": 4857
+      "stars": 4860
     },
     {
       "id": "xsv",
@@ -18264,8 +18264,8 @@
         "xsv"
       ],
       "install_notes": "cargo: cargo install xsv\nbrew: brew install xsv\nResmî: https://github.com/BurntSushi/xsv\n",
-      "stars": 10855,
-      "installs": 978
+      "stars": 10875,
+      "installs": 971
     },
     {
       "id": "yadm",
@@ -18293,8 +18293,8 @@
       "release": {
         "repo": "yadm-dev/yadm"
       },
-      "stars": 6490,
-      "installs": 1403
+      "stars": 6487,
+      "installs": 1395
     },
     {
       "id": "yamllint",
@@ -18319,8 +18319,8 @@
         "yamllint"
       ],
       "install_notes": "pacman: sudo pacman -S yamllint\napt: sudo apt install yamllint\nbrew: brew install yamllint\npipx: pipx install yamllint\nnix: nix profile install nixpkgs#yamllint\nResmî: https://github.com/adrienverge/yamllint\n",
-      "stars": 3499,
-      "installs": 49784
+      "stars": 3500,
+      "installs": 49891
     },
     {
       "id": "yapf",
@@ -18344,7 +18344,7 @@
         "yapf"
       ],
       "install_notes": "pipx: pipx install yapf\npacman: sudo pacman -S yapf\nnix: nix profile install nixpkgs#yapf\nResmî: https://github.com/google/yapf\n",
-      "stars": 13986
+      "stars": 13987
     },
     {
       "id": "yarn",
@@ -18369,7 +18369,7 @@
         "yarn"
       ],
       "install_notes": "pacman: sudo pacman -S yarn\nbrew: brew install yarn\nnpm: npm install -g yarn\nnix: nix profile install nixpkgs#yarn\nResmî: https://yarnpkg.com/\n",
-      "installs": 61221
+      "installs": 60802
     },
     {
       "id": "yash",
@@ -18394,7 +18394,7 @@
         "yash"
       ],
       "install_notes": "apt: sudo apt install yash\nbrew: brew install yash\nnix: nix profile install nixpkgs#yash\nResmî: https://magicant.github.io/yash/\n",
-      "installs": 99
+      "installs": 98
     },
     {
       "id": "yay",
@@ -18412,7 +18412,7 @@
       "privilege": "none",
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#yay\nAUR: git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si\nResmî: https://github.com/Jguer/yay\n",
-      "stars": 13867
+      "stars": 13870
     },
     {
       "id": "yazi",
@@ -18438,8 +18438,8 @@
         "yazi-cli"
       ],
       "install_notes": "cargo: cargo install --locked yazi-fm yazi-cli\nbrew: brew install yazi\nnix: nix profile install nixpkgs#yazi\nResmî: https://yazi-rs.github.io/docs/installation\n",
-      "stars": 43902,
-      "installs": 100212
+      "stars": 43957,
+      "installs": 100173
     },
     {
       "id": "ykman",
@@ -18464,8 +18464,8 @@
         "yubikey-manager"
       ],
       "install_notes": "pacman: sudo pacman -S yubikey-manager\napt: sudo apt install yubikey-manager\nbrew: brew install ykman\npipx: pipx install yubikey-manager\nnix: nix profile install nixpkgs#yubikey-manager\nResmî: https://github.com/Yubico/yubikey-manager\n",
-      "stars": 1237,
-      "installs": 22220
+      "stars": 1242,
+      "installs": 22591
     },
     {
       "id": "yozefu",
@@ -18492,7 +18492,7 @@
         "repo": "MAIF/yozefu"
       },
       "stars": 357,
-      "installs": 323
+      "installs": 322
     },
     {
       "id": "yq",
@@ -18515,8 +18515,8 @@
         "yq"
       ],
       "install_notes": "brew: brew install yq\nnix: nix profile install nixpkgs#yq\ngo: go install github.com/mikefarah/yq/v4@latest\nResmî: https://github.com/mikefarah/yq#install\n",
-      "stars": 16460,
-      "installs": 622782
+      "stars": 16479,
+      "installs": 622982
     },
     {
       "id": "yt-dlp",
@@ -18541,8 +18541,8 @@
         "yt-dlp"
       ],
       "install_notes": "pipx: pipx install yt-dlp\nbrew: brew install yt-dlp\napt: sudo apt install yt-dlp\npacman: sudo pacman -S yt-dlp\nnix: nix profile install nixpkgs#yt-dlp\nResmî: https://github.com/yt-dlp/yt-dlp#installation\n",
-      "stars": 213122,
-      "installs": 645844
+      "stars": 213625,
+      "installs": 645933
     },
     {
       "id": "ytfzf",
@@ -18592,7 +18592,7 @@
         "zellij"
       ],
       "install_notes": "cargo: cargo install --locked zellij\nbrew: brew install zellij\nnix: nix profile install nixpkgs#zellij\nResmî: https://zellij.dev/documentation/installation\n",
-      "installs": 72035
+      "installs": 72166
     },
     {
       "id": "zenith",
@@ -18617,8 +18617,8 @@
         "zenith"
       ],
       "install_notes": "cargo: cargo install --locked zenith\nbrew: brew install zenith\nnix: nix profile install nixpkgs#zenith\nResmî: https://github.com/bvaisvil/zenith#installation\n",
-      "stars": 3078,
-      "installs": 1331
+      "stars": 3079,
+      "installs": 1326
     },
     {
       "id": "zile",
@@ -18668,7 +18668,7 @@
         "zip"
       ],
       "install_notes": "pacman: sudo pacman -S zip\napt: sudo apt install zip\nbrew: brew install zip\nnix: nix profile install nixpkgs#zip\nResmî: https://infozip.sourceforge.net/Zip.html\n",
-      "installs": 11538
+      "installs": 11589
     },
     {
       "id": "zk",
@@ -18693,8 +18693,8 @@
         "zk"
       ],
       "install_notes": "pacman: sudo pacman -S zk\nbrew: brew install zk\nnix: nix profile install nixpkgs#zk\nResmî: https://github.com/zk-org/zk\n",
-      "stars": 2892,
-      "installs": 2028
+      "stars": 2896,
+      "installs": 2027
     },
     {
       "id": "zoxide",
@@ -18719,8 +18719,8 @@
         "zoxide"
       ],
       "install_notes": "cargo: cargo install zoxide --locked\nbrew: brew install zoxide\napt: sudo apt install zoxide\npacman: sudo pacman -S zoxide\nnix: nix profile install nixpkgs#zoxide\nResmî: https://github.com/ajeetdsouza/zoxide#installation\n",
-      "stars": 41033,
-      "installs": 187613
+      "stars": 41080,
+      "installs": 191795
     },
     {
       "id": "zsh",
@@ -18745,7 +18745,7 @@
         "zsh"
       ],
       "install_notes": "pacman: sudo pacman -S zsh\napt: sudo apt install zsh\nbrew: brew install zsh\nnix: nix profile install nixpkgs#zsh\nResmî: https://www.zsh.org/\n",
-      "installs": 219353
+      "installs": 219829
     }
   ],
   "profiles": [
@@ -18951,5 +18951,5 @@
       ]
     }
   ],
-  "git_sha": "dafc979367ce0bce7f476e1c0c459389b946874c"
+  "git_sha": "daa90c829252184407b9b17cd57c0d886d8e89c1"
 }
