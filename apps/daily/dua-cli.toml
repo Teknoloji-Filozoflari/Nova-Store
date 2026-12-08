@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "dua-cli"]
 install_notes = """
 pacman: sudo pacman -S dua-cli
+dnf: sudo dnf install dua-cli
 cargo: cargo install dua-cli
 nix: nix profile install nixpkgs#dua
 Resmî: https://github.com/Byron/dua-cli

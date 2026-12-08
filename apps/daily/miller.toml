@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "miller"]
 install_notes = """
 pacman: sudo pacman -S miller
 apt: sudo apt install miller
+dnf: sudo dnf install miller
 brew: brew install miller
 nix: nix profile install nixpkgs#miller
 Resmî: https://miller.readthedocs.io/

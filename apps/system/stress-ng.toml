@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "stress-ng"]
 install_notes = """
 pacman: sudo pacman -S stress-ng
 apt: sudo apt install stress-ng
+dnf: sudo dnf install stress-ng
 brew: brew install stress-ng
 nix: nix profile install nixpkgs#stress-ng
 Resmî: https://github.com/ColinIanKing/stress-ng

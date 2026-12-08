@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "litecli"]
 install_notes = """
+apt: sudo apt install litecli
+dnf: sudo dnf install litecli
 pipx: pipx install litecli
 nix: nix profile install nixpkgs#litecli
 Resmî: https://litecli.com/

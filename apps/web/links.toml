@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "links"]
 install_notes = """
 pacman: sudo pacman -S links
 apt: sudo apt install links
+dnf: sudo dnf install links
 brew: brew install links
 """

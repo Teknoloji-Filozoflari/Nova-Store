@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install w3m
 brew: brew install w3m
 pacman: sudo pacman -S w3m
+dnf: sudo dnf install w3m
 nix: nix profile install nixpkgs#w3m
 Resmî: https://w3m.sourceforge.net/
 """

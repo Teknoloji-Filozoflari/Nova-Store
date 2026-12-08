@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "arp-scan"]
 install_notes = """
 pacman: sudo pacman -S arp-scan
 apt: sudo apt install arp-scan
+dnf: sudo dnf install arp-scan
 brew: brew install arp-scan
 nix: nix profile install nixpkgs#arp-scan
 Resmî: https://github.com/royhills/arp-scan

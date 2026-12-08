@@ -12,6 +12,9 @@ trust_class = "B"
 version = "0.23.5"
 
 install_notes = """
+pacman: sudo pacman -S eza
+apt: sudo apt install eza
+dnf: sudo dnf install eza
 nix: nix profile install nixpkgs#eza
 """
 

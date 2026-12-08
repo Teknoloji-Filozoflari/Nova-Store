@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "jqp"]
 install_notes = """
+apt: sudo apt install jqp
 brew: brew install jqp
 nix: nix profile install nixpkgs#jqp
 go: go install github.com/noahgorstein/jqp@latest

@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install btop
 brew: brew install btop
 pacman: sudo pacman -S btop
+dnf: sudo dnf install btop
 nix: nix profile install nixpkgs#btop
 Resmî: https://github.com/aristocratos/btop#installation
 """

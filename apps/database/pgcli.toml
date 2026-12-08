@@ -14,6 +14,9 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "pgcli"]
 install_notes = """
+pacman: sudo pacman -S pgcli
+apt: sudo apt install pgcli
+dnf: sudo dnf install pgcli
 pipx: pipx install pgcli
 brew: brew install pgcli
 nix: nix profile install nixpkgs#pgcli

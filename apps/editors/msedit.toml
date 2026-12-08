@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "msedit"]
 install_notes = """
 pacman: sudo pacman -S msedit
+dnf: sudo dnf install msedit
 brew: brew install msedit
 Resmî: https://github.com/microsoft/edit
 """

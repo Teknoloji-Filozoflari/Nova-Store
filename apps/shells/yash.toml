@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "yash"]
 install_notes = """
 apt: sudo apt install yash
+dnf: sudo dnf install yash
 brew: brew install yash
 nix: nix profile install nixpkgs#yash
 Resmî: https://magicant.github.io/yash/

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "valkey"]
 install_notes = """
 pacman: sudo pacman -S valkey
 apt: sudo apt install valkey-tools
+dnf: sudo dnf install valkey
 brew: brew install valkey
 nix: nix profile install nixpkgs#valkey
 Resmî: https://valkey.io/

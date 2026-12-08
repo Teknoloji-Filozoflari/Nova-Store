@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "xsv"]
 install_notes = """
+pacman: sudo pacman -S xsv
 cargo: cargo install xsv
 brew: brew install xsv
 Resmî: https://github.com/BurntSushi/xsv

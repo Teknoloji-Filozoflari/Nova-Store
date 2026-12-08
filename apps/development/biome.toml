@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "biome"]
 install_notes = """
+pacman: sudo pacman -S biome
 brew: brew install biome
 npm: npm install -g @biomejs/biome
 nix: nix profile install nixpkgs#biome

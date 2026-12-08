@@ -2,7 +2,7 @@ id = "chess-tui"
 name = "chess-tui"
 description = "Terminal satranç arayüzü."
 category = "games"
-source = "https://github.com/thomas-daniels/chess-tui"
+source = "https://github.com/thomas-mauran/chess-tui"
 license = "MIT"
 executable = "chess-tui"
 install_method = "cargo"
@@ -14,7 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "chess-tui"]
 install_notes = """
+pacman: sudo pacman -S chess-tui
 cargo: cargo install chess-tui
 nix: nix profile install nixpkgs#chess-tui
-Resmî: https://github.com/thomas-daniels/chess-tui
+Resmî: https://github.com/thomas-mauran/chess-tui
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "entr"]
 install_notes = """
 pacman: sudo pacman -S entr
 apt: sudo apt install entr
+dnf: sudo dnf install entr
 brew: brew install entr
 nix: nix profile install nixpkgs#entr
 """

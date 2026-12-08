@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "--locked", "helix-term"]
 install_notes = """
+pacman: sudo pacman -S helix
+dnf: sudo dnf install helix
 brew: brew install helix
 cargo: cargo install --locked helix-term
 nix: nix profile install nixpkgs#helix

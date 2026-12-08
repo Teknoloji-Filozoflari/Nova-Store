@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "task"]
 install_notes = """
 pacman: sudo pacman -S task
 apt: sudo apt install taskwarrior
+dnf: sudo dnf install task
 brew: brew install task
 Resmî: https://taskwarrior.org/
 """

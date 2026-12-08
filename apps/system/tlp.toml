@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "tlp"]
 install_notes = """
 pacman: sudo pacman -S tlp
 apt: sudo apt install tlp
+dnf: sudo dnf install tlp
 nix: nix profile install nixpkgs#tlp
 Resmî: https://linrunner.de/tlp/
 """

@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "k9s"]
 install_notes = """
+pacman: sudo pacman -S k9s
+dnf: sudo dnf install k9s
 brew: brew install k9s
 nix: nix profile install nixpkgs#k9s
 Resmî: https://k9scli.io/topics/install/

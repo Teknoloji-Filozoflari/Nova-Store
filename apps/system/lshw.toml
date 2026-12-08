@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "lshw"]
 install_notes = """
 pacman: sudo pacman -S lshw
 apt: sudo apt install lshw
+dnf: sudo dnf install lshw
 nix: nix profile install nixpkgs#lshw
 Resmî: https://ezix.org/project/wiki/HardwareLiSter
 """

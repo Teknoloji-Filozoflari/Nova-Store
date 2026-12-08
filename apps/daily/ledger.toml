@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ledger"]
 install_notes = """
 pacman: sudo pacman -S ledger
 apt: sudo apt install ledger
+dnf: sudo dnf install ledger
 brew: brew install ledger
 nix: nix profile install nixpkgs#ledger
 """

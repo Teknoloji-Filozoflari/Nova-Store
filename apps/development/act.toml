@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "act"]
 install_notes = """
+pacman: sudo pacman -S act
+dnf: sudo dnf install act
 brew: brew install act
 nix: nix profile install nixpkgs#act
 Resmî: https://nektosact.com/installation/

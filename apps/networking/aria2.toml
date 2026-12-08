@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install aria2
 brew: brew install aria2
 pacman: sudo pacman -S aria2
+dnf: sudo dnf install aria2
 nix: nix profile install nixpkgs#aria2
 Resmî: https://aria2.github.io/
 """

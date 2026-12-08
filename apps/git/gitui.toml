@@ -2,7 +2,7 @@ id = "gitui"
 name = "gitui"
 description = "Rust ile yazılmış hızlı Git terminal arayüzü."
 category = "git"
-source = "https://github.com/extrawurst/gitui"
+source = "https://github.com/gitui-org/gitui"
 license = "MIT"
 executable = "gitui"
 install_method = "pacman"
@@ -14,6 +14,7 @@ install_notes = """
 cargo: cargo install gitui
 brew: brew install gitui
 pacman: sudo pacman -S gitui
+dnf: sudo dnf install gitui
 nix: nix profile install nixpkgs#gitui
-Resmî: https://github.com/extrawurst/gitui#installation
+Resmî: https://github.com/gitui-org/gitui#installation
 """

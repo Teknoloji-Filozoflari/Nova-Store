@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "bpytop"]
 install_notes = """
 pacman: sudo pacman -S bpytop
+apt: sudo apt install bpytop
 pipx: pipx install bpytop
 Resmî: https://github.com/aristocratos/bpytop
 """

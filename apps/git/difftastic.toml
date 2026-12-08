@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "difftastic"]
 install_notes = """
 pacman: sudo pacman -S difftastic
+dnf: sudo dnf install difftastic
 cargo: cargo install difftastic
 brew: brew install difftastic
 nix: nix profile install nixpkgs#difftastic

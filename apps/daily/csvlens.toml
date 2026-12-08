@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "csvlens"]
 install_notes = """
+pacman: sudo pacman -S csvlens
 cargo: cargo install csvlens
 brew: brew install csvlens
 nix: nix profile install nixpkgs#csvlens

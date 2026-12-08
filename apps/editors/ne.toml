@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "ne"]
 install_notes = """
 apt: sudo apt install ne
+dnf: sudo dnf install ne
 nix: nix profile install nixpkgs#ne
 Resmî: https://ne.di.unimi.it/
 """

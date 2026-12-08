@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "lnav"]
 install_notes = """
 pacman: sudo pacman -S lnav
 apt: sudo apt install lnav
+dnf: sudo dnf install lnav
 brew: brew install lnav
 nix: nix profile install nixpkgs#lnav
 Resmî: https://lnav.org/

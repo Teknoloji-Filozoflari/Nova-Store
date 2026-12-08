@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "nmon"]
 install_notes = """
 pacman: sudo pacman -S nmon
+apt: sudo apt install nmon
+dnf: sudo dnf install nmon
 nix: nix profile install nixpkgs#nmon
 Resmî: https://nmon.sourceforge.io/
 """

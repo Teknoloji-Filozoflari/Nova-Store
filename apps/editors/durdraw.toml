@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "durdraw"]
 install_notes = """
+apt: sudo apt install durdraw
 brew: brew install durdraw
 nix: nix profile install nixpkgs#durdraw
 Resmî: https://github.com/cmang/durdraw

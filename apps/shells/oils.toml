@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "oils-for-unix"]
 install_notes = """
+pacman: sudo pacman -S oils-for-unix
 brew: brew install oils-for-unix
 Kaynak: https://oils.pub/release/latest/
 Resmî: https://oils.pub/

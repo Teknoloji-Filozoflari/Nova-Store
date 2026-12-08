@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "figlet"]
 install_notes = """
 pacman: sudo pacman -S figlet
 apt: sudo apt install figlet
+dnf: sudo dnf install figlet
 brew: brew install figlet
 nix: nix profile install nixpkgs#figlet
 """

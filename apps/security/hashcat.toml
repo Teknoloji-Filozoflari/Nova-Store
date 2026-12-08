@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hashcat"]
 install_notes = """
 pacman: sudo pacman -S hashcat
 apt: sudo apt install hashcat
+dnf: sudo dnf install hashcat
 nix: nix profile install nixpkgs#hashcat
 Resmî: https://hashcat.net/hashcat/
 """

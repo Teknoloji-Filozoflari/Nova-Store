@@ -13,5 +13,6 @@ install_command = ["sudo", "apt", "install", "-y", "moon-buggy"]
 install_notes = """
 AUR: paru -S moon-buggy
 apt: sudo apt install moon-buggy
+dnf: sudo dnf install moon-buggy
 nix: nix profile install nixpkgs#moon-buggy
 """

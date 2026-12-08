@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hexyl"]
 install_notes = """
 pacman: sudo pacman -S hexyl
 apt: sudo apt install hexyl
+dnf: sudo dnf install hexyl
 brew: brew install hexyl
 cargo: cargo install hexyl
 nix: nix profile install nixpkgs#hexyl

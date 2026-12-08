@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "llama.cpp"]
 install_notes = """
+pacman: sudo pacman -S llama-cpp
+dnf: sudo dnf install llama-cpp
 brew: brew install llama.cpp
 Resmî: https://github.com/ggml-org/llama.cpp
 """

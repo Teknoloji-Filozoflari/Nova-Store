@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "mosh"]
 install_notes = """
 pacman: sudo pacman -S mosh
+apt: sudo apt install mosh
+dnf: sudo dnf install mosh
 nix: nix profile install nixpkgs#mosh
 Resmî: https://mosh.org/
 """

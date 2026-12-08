@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "yamllint"]
 install_notes = """
 pacman: sudo pacman -S yamllint
 apt: sudo apt install yamllint
+dnf: sudo dnf install yamllint
 brew: brew install yamllint
 pipx: pipx install yamllint
 nix: nix profile install nixpkgs#yamllint

@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "keepassxc"]
 install_notes = """
 pacman: sudo pacman -S keepassxc
 apt: sudo apt install keepassxc
+dnf: sudo dnf install keepassxc
 Resmî: https://keepassxc.org/
 """

@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "ruff"]
 install_notes = """
+pacman: sudo pacman -S ruff
+dnf: sudo dnf install ruff
 pipx: pipx install ruff
 uv: uv tool install ruff
 brew: brew install ruff

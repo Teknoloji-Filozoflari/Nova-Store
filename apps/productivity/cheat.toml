@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "cheat"]
 install_notes = """
 AUR: paru -S cheat
+dnf: sudo dnf install cheat
 brew: brew install cheat
 nix: nix profile install nixpkgs#cheat
 Resmî: https://github.com/cheat/cheat

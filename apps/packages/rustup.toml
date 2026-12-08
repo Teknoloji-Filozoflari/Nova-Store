@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "rustup"]
 install_notes = """
 pacman: sudo pacman -S rustup
 apt: sudo apt install rustup
+dnf: sudo dnf install rustup
 brew: brew install rustup
 nix: nix profile install nixpkgs#rustup
 Resmî: https://rustup.rs/

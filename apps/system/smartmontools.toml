@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "smartmontools"]
 install_notes = """
 pacman: sudo pacman -S smartmontools
 apt: sudo apt install smartmontools
+dnf: sudo dnf install smartmontools
 brew: brew install smartmontools
 nix: nix profile install nixpkgs#smartmontools
 Resmî: https://www.smartmontools.org/

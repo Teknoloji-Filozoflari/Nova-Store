@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "zsh"]
 install_notes = """
 pacman: sudo pacman -S zsh
 apt: sudo apt install zsh
+dnf: sudo dnf install zsh
 brew: brew install zsh
 nix: nix profile install nixpkgs#zsh
 Resmî: https://www.zsh.org/

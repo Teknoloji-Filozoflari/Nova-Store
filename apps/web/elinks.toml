@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "elinks"]
 install_notes = """
 pacman: sudo pacman -S elinks
 apt: sudo apt install elinks
+dnf: sudo dnf install elinks
 nix: nix profile install nixpkgs#elinks
 """

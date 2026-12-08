@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "thefuck"]
 install_notes = """
 pacman: sudo pacman -S thefuck
+apt: sudo apt install thefuck
+dnf: sudo dnf install thefuck
 pipx: pipx install thefuck
 Resmî: https://github.com/nvbn/thefuck
 """

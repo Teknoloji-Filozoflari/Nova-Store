@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "git-extras"]
 install_notes = """
 apt: sudo apt install git-extras
+dnf: sudo dnf install git-extras
 brew: brew install git-extras
 nix: nix profile install nixpkgs#git-extras
 Resmî: https://github.com/tj/git-extras

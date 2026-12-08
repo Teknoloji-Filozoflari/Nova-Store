@@ -15,6 +15,7 @@ npm: npm install -g tldr
 pipx: pipx install tldr
 apt: sudo apt install tldr
 pacman: sudo pacman -S tldr
+dnf: sudo dnf install tldr
 nix: nix profile install nixpkgs#tldr
 Resmî: https://github.com/tldr-pages/tldr#install
 """

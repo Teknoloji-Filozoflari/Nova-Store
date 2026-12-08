@@ -2,7 +2,7 @@ id = "oxipng"
 name = "oxipng"
 description = "PNG dosyalarını kayıpsız küçültür."
 category = "media"
-source = "https://github.com/shssoichiro/oxipng"
+source = "https://github.com/oxipng/oxipng"
 license = "MIT"
 executable = "oxipng"
 install_method = "pacman"
@@ -12,8 +12,9 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "oxipng"]
 install_notes = """
 pacman: sudo pacman -S oxipng
+dnf: sudo dnf install oxipng
 brew: brew install oxipng
 cargo: cargo install oxipng
 nix: nix profile install nixpkgs#oxipng
-Resmî: https://github.com/shssoichiro/oxipng
+Resmî: https://github.com/oxipng/oxipng
 """

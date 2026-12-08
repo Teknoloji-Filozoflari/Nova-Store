@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "jed"]
 install_notes = """
 apt: sudo apt install jed
+dnf: sudo dnf install jed
 nix: nix profile install nixpkgs#jed
 Resmî: https://www.jedsoft.org/jed/
 """

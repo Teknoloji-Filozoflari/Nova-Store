@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "angband"]
 install_notes = """
 pacman: sudo pacman -S angband
 apt: sudo apt install angband
+dnf: sudo dnf install angband
 nix: nix profile install nixpkgs#angband
 Resmî: https://rephial.org/
 """

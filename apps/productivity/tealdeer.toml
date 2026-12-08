@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "tealdeer"]
 install_notes = """
 pacman: sudo pacman -S tealdeer
+apt: sudo apt install tealdeer
 cargo: cargo install tealdeer
 nix: nix profile install nixpkgs#tealdeer
 Not: tldr id çakışabilir; tealdeer aynı exe.

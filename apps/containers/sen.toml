@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "sen"]
 install_notes = """
+apt: sudo apt install sen
+dnf: sudo dnf install sen
 pipx: pipx install sen
 Resmî: https://github.com/TomasTomecek/sen
 """

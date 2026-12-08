@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "tty-clock"]
 install_notes = """
+apt: sudo apt install tty-clock
 brew: brew install tty-clock
 nix: nix profile install nixpkgs#tty-clock
 Resmî: https://github.com/xorg62/tty-clock

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "bpftrace"]
 install_notes = """
 pacman: sudo pacman -S bpftrace
 apt: sudo apt install bpftrace
+dnf: sudo dnf install bpftrace
 nix: nix profile install nixpkgs#bpftrace
 Resmî: https://bpftrace.org/
 """

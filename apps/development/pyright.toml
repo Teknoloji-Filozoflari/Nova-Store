@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["npm", "install", "-g", "pyright"]
 install_notes = """
+pacman: sudo pacman -S pyright
 npm: npm install -g pyright
 pipx: pipx install pyright
 nix: nix profile install nixpkgs#pyright

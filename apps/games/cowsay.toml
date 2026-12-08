@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cowsay"]
 install_notes = """
 pacman: sudo pacman -S cowsay
 apt: sudo apt install cowsay
+dnf: sudo dnf install cowsay
 brew: brew install cowsay
 nix: nix profile install nixpkgs#cowsay
 """

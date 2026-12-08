@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "inxi"]
 install_notes = """
 pacman: sudo pacman -S inxi
 apt: sudo apt install inxi
+dnf: sudo dnf install inxi
 nix: nix profile install nixpkgs#inxi
 Resmî: https://smxi.org/docs/inxi.htm
 """

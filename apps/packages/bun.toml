@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["npm", "install", "-g", "bun"]
 install_notes = """
+pacman: sudo pacman -S bun
 npm: npm install -g bun
 nix: nix profile install nixpkgs#bun
 Resmî: https://bun.sh/docs/installation

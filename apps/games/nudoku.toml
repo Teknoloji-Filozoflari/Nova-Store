@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "nudoku"]
 install_notes = """
+apt: sudo apt install nudoku
+dnf: sudo dnf install nudoku
 brew: brew install nudoku
 nix: nix profile install nixpkgs#nudoku
 Resmî: https://github.com/jubalh/nudoku

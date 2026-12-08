@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "markdownlint-cli2"]
 install_notes = """
+pacman: sudo pacman -S markdownlint-cli2
+dnf: sudo dnf install markdownlint-cli2
 brew: brew install markdownlint-cli2
 npm: npm install -g markdownlint-cli2
 nix: nix profile install nixpkgs#markdownlint-cli2

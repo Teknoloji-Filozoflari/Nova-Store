@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hydra"]
 install_notes = """
 pacman: sudo pacman -S hydra
 apt: sudo apt install hydra
+dnf: sudo dnf install hydra
 nix: nix profile install nixpkgs#thc-hydra
 """

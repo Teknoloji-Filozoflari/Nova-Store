@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "postgresql"]
 install_notes = """
 pacman: sudo pacman -S postgresql
 apt: sudo apt install postgresql-client
+dnf: sudo dnf install postgresql
 brew: brew install libpq
 """

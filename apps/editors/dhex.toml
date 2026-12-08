@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "dhex"]
 install_notes = """
 pacman: sudo pacman -S dhex
 apt: sudo apt install dhex
+dnf: sudo dnf install dhex
 nix: nix profile install nixpkgs#dhex
 Resmî: https://www.dettus.net/dhex/
 """

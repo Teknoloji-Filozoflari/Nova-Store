@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "trippy"]
 install_notes = """
+pacman: sudo pacman -S trippy
 cargo: cargo install trippy
 brew: brew install trippy
 nix: nix profile install nixpkgs#trippy

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ipcalc"]
 install_notes = """
 pacman: sudo pacman -S ipcalc
 apt: sudo apt install ipcalc
+dnf: sudo dnf install ipcalc
 brew: brew install ipcalc
 nix: nix profile install nixpkgs#ipcalc
 Resmî: https://jodies.de/ipcalc

@@ -2,7 +2,7 @@ id = "rustscan"
 name = "rustscan"
 description = "Hızlı modern port tarayıcı."
 category = "networking"
-source = "https://github.com/bee-san/RustScan"
+source = "https://github.com/RustScan/RustScan"
 license = "GPL-3.0"
 executable = "rustscan"
 install_method = "pacman"
@@ -15,5 +15,5 @@ pacman: sudo pacman -S rustscan
 cargo: cargo install rustscan
 brew: brew install rustscan
 nix: nix profile install nixpkgs#rustscan
-Resmî: https://github.com/bee-san/RustScan
+Resmî: https://github.com/RustScan/RustScan
 """

@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "kubetui"]
 install_notes = """
+pacman: sudo pacman -S kubetui
 cargo: cargo install kubetui
 nix: nix profile install nixpkgs#kubetui
 Resmî: https://github.com/sarub0b0/kubetui

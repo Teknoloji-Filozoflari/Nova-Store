@@ -12,6 +12,9 @@ trust_class = "B"
 version = "0.9.1"
 
 install_notes = """
+pacman: sudo pacman -S duf
+apt: sudo apt install duf
+dnf: sudo dnf install duf
 nix: nix profile install nixpkgs#duf
 """
 

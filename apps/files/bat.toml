@@ -15,6 +15,7 @@ brew: brew install bat
 apt: sudo apt install bat  # ikili adı bazen batcat
 cargo: cargo install bat
 pacman: sudo pacman -S bat
+dnf: sudo dnf install bat
 nix: nix profile install nixpkgs#bat
 Resmî: https://github.com/sharkdp/bat#installation
 """

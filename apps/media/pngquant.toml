@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "pngquant"]
 install_notes = """
 pacman: sudo pacman -S pngquant
 apt: sudo apt install pngquant
+dnf: sudo dnf install pngquant
 brew: brew install pngquant
 nix: nix profile install nixpkgs#pngquant
 Resmî: https://pngquant.org/

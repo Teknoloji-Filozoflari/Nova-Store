@@ -2,7 +2,7 @@ id = "hwatch"
 name = "hwatch"
 description = "Modern watch alternatifi (geçmiş/diff)."
 category = "panels"
-source = "https://github.com/black-desk/hwatch"
+source = "https://github.com/blacknon/hwatch"
 license = "MIT"
 executable = "hwatch"
 install_method = "cargo"
@@ -17,5 +17,5 @@ install_notes = """
 cargo: cargo install hwatch
 brew: brew install hwatch
 nix: nix profile install nixpkgs#hwatch
-Resmî: https://github.com/black-desk/hwatch
+Resmî: https://github.com/blacknon/hwatch
 """

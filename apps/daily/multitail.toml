@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "multitail"]
 install_notes = """
 AUR: paru -S multitail
 apt: sudo apt install multitail
+dnf: sudo dnf install multitail
 brew: brew install multitail
 nix: nix profile install nixpkgs#multitail
 """

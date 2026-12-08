@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "gum"]
 install_notes = """
+pacman: sudo pacman -S gum
+dnf: sudo dnf install gum
 brew: brew install gum
 nix: nix profile install nixpkgs#gum
 go: go install github.com/charmbracelet/gum@latest

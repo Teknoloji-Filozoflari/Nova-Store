@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "crawl"]
 install_notes = """
 apt: sudo apt install crawl
+dnf: sudo dnf install crawl
 nix: nix profile install nixpkgs#crawl
 Resmî: https://crawl.develz.org/
 """

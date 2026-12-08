@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "dash"]
 install_notes = """
 pacman: sudo pacman -S dash
 apt: sudo apt install dash
+dnf: sudo dnf install dash
 nix: nix profile install nixpkgs#dash
 Resmî: https://git.kernel.org/pub/scm/utils/dash/dash.git/
 """

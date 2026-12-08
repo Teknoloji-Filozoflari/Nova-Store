@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "vegeta"]
 install_notes = """
+pacman: sudo pacman -S vegeta
 brew: brew install vegeta
 nix: nix profile install nixpkgs#vegeta
 Resmî: https://github.com/tsenart/vegeta

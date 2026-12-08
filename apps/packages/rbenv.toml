@@ -11,7 +11,9 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "rbenv"]
 install_notes = """
+pacman: sudo pacman -S rbenv
 apt: sudo apt install rbenv
+dnf: sudo dnf install rbenv
 brew: brew install rbenv
 nix: nix profile install nixpkgs#rbenv
 Resmî: https://github.com/rbenv/rbenv

@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "lf"]
 install_notes = """
+pacman: sudo pacman -S lf
+apt: sudo apt install lf
 brew: brew install lf
 nix: nix profile install nixpkgs#lf
 go: go install github.com/gokcehan/lf@latest

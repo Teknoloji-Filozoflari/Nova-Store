@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install nnn
 brew: brew install nnn
 pacman: sudo pacman -S nnn
+dnf: sudo dnf install nnn
 nix: nix profile install nixpkgs#nnn
 Resmî: https://github.com/jarun/nnn#installation
 """

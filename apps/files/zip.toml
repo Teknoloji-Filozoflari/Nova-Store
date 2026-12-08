@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "zip"]
 install_notes = """
 pacman: sudo pacman -S zip
 apt: sudo apt install zip
+dnf: sudo dnf install zip
 brew: brew install zip
 nix: nix profile install nixpkgs#zip
 Resmî: https://infozip.sourceforge.net/Zip.html

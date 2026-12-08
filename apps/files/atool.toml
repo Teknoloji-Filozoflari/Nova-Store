@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "atool"]
 install_notes = """
 pacman: sudo pacman -S atool
 apt: sudo apt install atool
+dnf: sudo dnf install atool
 brew: brew install atool
 nix: nix profile install nixpkgs#atool
 Resmî: https://www.nongnu.org/atool/

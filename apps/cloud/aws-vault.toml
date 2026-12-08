@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "aws-vault"]
 install_notes = """
+pacman: sudo pacman -S aws-vault
 brew: brew install aws-vault
 nix: nix profile install nixpkgs#aws-vault
 Resmî: https://github.com/99designs/aws-vault

@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "cargo-binstall"]
 install_notes = """
+pacman: sudo pacman -S cargo-binstall
 brew: brew install cargo-binstall
 cargo: cargo install cargo-binstall
 nix: nix profile install nixpkgs#cargo-binstall

@@ -16,6 +16,8 @@ install_command = ["pipx", "install", "s-tui"]
 install_notes = """
 pipx: pipx install s-tui
 pacman: sudo pacman -S s-tui
+apt: sudo apt install s-tui
+dnf: sudo dnf install s-tui
 nix: nix profile install nixpkgs#s-tui
 Resmî: https://github.com/amanusk/s-tui
 """

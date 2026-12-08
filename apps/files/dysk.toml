@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "dysk"]
 install_notes = """
+pacman: sudo pacman -S dysk
 brew: brew install dysk
 cargo: cargo install dysk
 nix: nix profile install nixpkgs#dysk

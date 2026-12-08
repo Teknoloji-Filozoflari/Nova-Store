@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "gopls"]
 install_notes = """
 pacman: sudo pacman -S gopls
+apt: sudo apt install gopls
+dnf: sudo dnf install gopls
 nix: nix profile install nixpkgs#gopls
 go: go install golang.org/x/tools/gopls@latest
 """

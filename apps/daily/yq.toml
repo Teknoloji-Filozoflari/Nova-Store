@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "yq"]
 install_notes = """
+dnf: sudo dnf install yq
 brew: brew install yq
 nix: nix profile install nixpkgs#yq
 go: go install github.com/mikefarah/yq/v4@latest

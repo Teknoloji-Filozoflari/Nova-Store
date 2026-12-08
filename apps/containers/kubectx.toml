@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "kubectx"]
 install_notes = """
 pacman: sudo pacman -S kubectx
+apt: sudo apt install kubectx
 brew: brew install kubectx
 nix: nix profile install nixpkgs#kubectx
 Resmî: https://github.com/ahmetb/kubectx

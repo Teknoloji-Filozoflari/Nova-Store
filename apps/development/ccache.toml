@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ccache"]
 install_notes = """
 pacman: sudo pacman -S ccache
 apt: sudo apt install ccache
+dnf: sudo dnf install ccache
 brew: brew install ccache
 nix: nix profile install nixpkgs#ccache
 """

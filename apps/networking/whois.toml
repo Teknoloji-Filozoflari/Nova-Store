@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "whois"]
 install_notes = """
 pacman: sudo pacman -S whois
 apt: sudo apt install whois
+dnf: sudo dnf install whois
 brew: brew install whois
 nix: nix profile install nixpkgs#whois
 """

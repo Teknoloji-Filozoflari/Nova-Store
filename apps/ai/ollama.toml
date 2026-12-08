@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "ollama"]
 install_notes = """
 pacman: sudo pacman -S ollama
+dnf: sudo dnf install ollama
 nix: nix profile install nixpkgs#ollama
 curl: https://ollama.com/install.sh
 Resmî: https://ollama.com/

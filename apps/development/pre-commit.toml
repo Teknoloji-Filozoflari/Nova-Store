@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "pre-commit"]
 install_notes = """
 pacman: sudo pacman -S pre-commit
+apt: sudo apt install pre-commit
+dnf: sudo dnf install pre-commit
 pipx: pipx install pre-commit
 brew: brew install pre-commit
 nix: nix profile install nixpkgs#pre-commit

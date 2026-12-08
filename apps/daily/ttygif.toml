@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "ttygif"]
 install_notes = """
 AUR: paru -S ttygif
+apt: sudo apt install ttygif
 brew: brew install ttygif
 nix: nix profile install nixpkgs#ttygif
 """

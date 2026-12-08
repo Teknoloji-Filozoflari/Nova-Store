@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "rmlint"]
 install_notes = """
 AUR: paru -S rmlint
 apt: sudo apt install rmlint
+dnf: sudo dnf install rmlint
 nix: nix profile install nixpkgs#rmlint
 Resmî: https://rmlint.readthedocs.io/
 """

@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "hcloud"]
 install_notes = """
+pacman: sudo pacman -S hcloud
+dnf: sudo dnf install hcloud
 brew: brew install hcloud
 nix: nix profile install nixpkgs#hcloud
 Resmî: https://github.com/hetznercloud/cli

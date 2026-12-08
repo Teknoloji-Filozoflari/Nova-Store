@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "diskonaut"]
 install_notes = """
 pacman: sudo pacman -S diskonaut
+dnf: sudo dnf install diskonaut
 cargo: cargo install diskonaut
 Resmî: https://github.com/imsnif/diskonaut
 """

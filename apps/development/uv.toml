@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "uv"]
 install_notes = """
+pacman: sudo pacman -S uv
+dnf: sudo dnf install uv
 nix: nix profile install nixpkgs#uv
 curl: curl -LsSf https://astral.sh/uv/install.sh | sh
 brew: brew install uv

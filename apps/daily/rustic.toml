@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "rustic"]
 install_notes = """
+pacman: sudo pacman -S rustic
 brew: brew install rustic
 cargo: cargo install rustic-rs
 nix: nix profile install nixpkgs#rustic

@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "golangci-lint"]
 install_notes = """
 pacman: sudo pacman -S golangci-lint
+dnf: sudo dnf install golangci-lint
 brew: brew install golangci-lint
 nix: nix profile install nixpkgs#golangci-lint
 Resmî: https://golangci-lint.run/

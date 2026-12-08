@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "glow"]
 install_notes = """
+pacman: sudo pacman -S glow
+dnf: sudo dnf install glow
 brew: brew install glow
 nix: nix profile install nixpkgs#glow
 go: go install github.com/charmbracelet/glow@latest

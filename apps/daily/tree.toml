@@ -16,4 +16,5 @@ brew: brew install tree
 nix: nix profile install nixpkgs#tree
 Resmî paket yöneticinizden tree paketini kurun.
 pacman: sudo pacman -S tree
+dnf: sudo dnf install tree
 """

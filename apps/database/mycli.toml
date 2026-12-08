@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "mycli"]
 install_notes = """
+apt: sudo apt install mycli
+dnf: sudo dnf install mycli
 pipx: pipx install mycli
 brew: brew install mycli
 nix: nix profile install nixpkgs#mycli

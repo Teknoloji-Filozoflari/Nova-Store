@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "jpegoptim"]
 install_notes = """
 pacman: sudo pacman -S jpegoptim
 apt: sudo apt install jpegoptim
+dnf: sudo dnf install jpegoptim
 brew: brew install jpegoptim
 nix: nix profile install nixpkgs#jpegoptim
 Resmî: https://github.com/tjko/jpegoptim

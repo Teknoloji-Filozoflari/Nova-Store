@@ -1,6 +1,6 @@
 name: Package names
 
-# Checks every apt / pacman / AUR / dnf / brew / nix package name in the catalog
+# Checks every apt / pacman / AUR / dnf / brew / nix / cargo / PyPI / npm package name in the catalog
 # against the real package lists. Runs on PRs that touch apps/, weekly, and
 # on demand. Each job also uploads the full list of available names so
 # maintainers can look names up offline.
@@ -10,6 +10,8 @@ on:
     paths:
       - "apps/**"
       - "scripts/check_packages.py"
+      - "scripts/check_registries.py"
+      - "metadata/registry-allow.txt"
       - ".github/workflows/packages.yml"
   schedule:
     - cron: "17 4 * * 1"
@@ -47,6 +49,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check AUR lines
         run: python3 scripts/check_packages.py --manager aur
+
+  registries:
+    name: crates.io / PyPI / npm
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check cargo, pipx, uv, pip and npm names
+        run: python3 scripts/check_registries.py
 
   apt:
     name: Ubuntu (apt)

@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "alsa-utils"]
 install_notes = """
 pacman: sudo pacman -S alsa-utils
 apt: sudo apt install alsa-utils
+dnf: sudo dnf install alsa-utils
 """

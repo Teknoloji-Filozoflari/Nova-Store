@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ncmpcpp"]
 install_notes = """
 pacman: sudo pacman -S ncmpcpp
 apt: sudo apt install ncmpcpp
+dnf: sudo dnf install ncmpcpp
 brew: brew install ncmpcpp
 nix: nix profile install nixpkgs#ncmpcpp
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ngrep"]
 install_notes = """
 pacman: sudo pacman -S ngrep
 apt: sudo apt install ngrep
+dnf: sudo dnf install ngrep
 brew: brew install ngrep
 nix: nix profile install nixpkgs#ngrep
 Resmî: https://github.com/jpr5/ngrep

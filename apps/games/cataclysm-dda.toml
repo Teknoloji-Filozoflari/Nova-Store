@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cataclysm-dda"]
 install_notes = """
 pacman: sudo pacman -S cataclysm-dda
 apt: sudo apt install cataclysm-dda-curses
+dnf: sudo dnf install cataclysm-dda
 Resmî: https://cataclysmdda.org/
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "docker-compose"]
 install_notes = """
 pacman: sudo pacman -S docker-compose
 apt: sudo apt install docker-compose-v2
+dnf: sudo dnf install docker-compose
 nix: nix profile install nixpkgs#docker-compose
 Resmî: https://docs.docker.com/compose/
 """

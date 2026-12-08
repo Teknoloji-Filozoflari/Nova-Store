@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "gping"]
 install_notes = """
+pacman: sudo pacman -S gping
+apt: sudo apt install gping
 brew: brew install gping
 cargo: cargo install gping
 nix: nix profile install nixpkgs#gping

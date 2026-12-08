@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "lsof"]
 install_notes = """
 pacman: sudo pacman -S lsof
 apt: sudo apt install lsof
+dnf: sudo dnf install lsof
 brew: brew install lsof
 nix: nix profile install nixpkgs#lsof
 Resmî: https://github.com/lsof-org/lsof

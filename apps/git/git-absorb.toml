@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-absorb"]
 install_notes = """
 pacman: sudo pacman -S git-absorb
+apt: sudo apt install git-absorb
+dnf: sudo dnf install git-absorb
 cargo: cargo install git-absorb
 brew: brew install git-absorb
 nix: nix profile install nixpkgs#git-absorb

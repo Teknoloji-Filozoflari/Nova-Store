@@ -13,6 +13,7 @@ install_command = ["brew", "install", "timg"]
 install_notes = """
 brew: brew install timg
 apt: sudo apt install timg
+dnf: sudo dnf install timg
 nix: nix profile install nixpkgs#timg
 Resmî: https://github.com/hzeller/timg
 """

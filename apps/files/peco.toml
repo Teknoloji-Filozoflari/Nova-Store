@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "peco"]
 install_notes = """
 pacman: sudo pacman -S peco
+apt: sudo apt install peco
 brew: brew install peco
 nix: nix profile install nixpkgs#peco
 Resmî: https://github.com/peco/peco

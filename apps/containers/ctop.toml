@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "ctop"]
 install_notes = """
+pacman: sudo pacman -S ctop
 brew: brew install ctop
 nix: nix profile install nixpkgs#ctop
 Resmî: https://github.com/bcicen/ctop#installation

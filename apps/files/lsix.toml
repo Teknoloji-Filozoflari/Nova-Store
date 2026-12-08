@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "lsix"]
 install_notes = """
+pacman: sudo pacman -S lsix
 brew: brew install lsix
 nix: nix profile install nixpkgs#lsix
 Resmî: https://github.com/hackerb9/lsix

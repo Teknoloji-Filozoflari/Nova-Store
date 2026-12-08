@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "dbmate"]
 install_notes = """
+pacman: sudo pacman -S dbmate
 brew: brew install dbmate
 npm: npm install -g dbmate
 nix: nix profile install nixpkgs#dbmate

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "atop"]
 install_notes = """
 pacman: sudo pacman -S atop
 apt: sudo apt install atop
+dnf: sudo dnf install atop
 nix: nix profile install nixpkgs#atop
 Resmî: https://www.atoptool.nl/
 """

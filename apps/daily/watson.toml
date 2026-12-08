@@ -12,10 +12,10 @@ trust_class = "C"
 risk_note = """
 Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
 """
-install_command = ["pipx", "install", "watson-time-tracker"]
+install_command = ["pipx", "install", "td-watson"]
 install_notes = """
 AUR: paru -S watson
-pipx: pipx install watson-time-tracker
+pipx: pipx install td-watson
 nix: nix profile install nixpkgs#watson
 Resmî: https://github.com/TailorDev/Watson
 """
