@@ -36,6 +36,9 @@ jobs:
           path: pacman.txt
       - name: Check catalog
         run: python3 scripts/check_packages.py --manager pacman --available pacman.txt --suggest --aur
+      - name: Missing pacman lines (suggestions)
+        if: always()
+        run: python3 scripts/check_packages.py --manager pacman --available pacman.txt --suggest-missing
 
   aur:
     name: Arch (AUR notes)
@@ -63,6 +66,9 @@ jobs:
           path: apt.txt
       - name: Check catalog
         run: python3 scripts/check_packages.py --manager apt --available apt.txt --suggest
+      - name: Missing apt lines (suggestions)
+        if: always()
+        run: python3 scripts/check_packages.py --manager apt --available apt.txt --suggest-missing
 
   dnf:
     name: Fedora (dnf)
@@ -81,6 +87,9 @@ jobs:
           path: dnf.txt
       - name: Check catalog
         run: python3 scripts/check_packages.py --manager dnf --available dnf.txt --suggest
+      - name: Missing dnf lines (suggestions)
+        if: always()
+        run: python3 scripts/check_packages.py --manager dnf --available dnf.txt --suggest-missing
 
   brew:
     name: Homebrew (brew)

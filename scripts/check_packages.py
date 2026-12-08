@@ -92,6 +92,32 @@ def catalog_names(manager: str) -> list[tuple[str, str]]:
     return found
 
 
+def suggest_missing(manager: str, available: set[str]) -> None:
+    """Apps that have no `manager` line yet, but whose package name on another
+    distro (or whose id) exists in `available`: print a ready-to-add note line."""
+    templates = {
+        "apt": "apt: sudo apt install {}",
+        "dnf": "dnf: sudo dnf install {}",
+        "pacman": "pacman: sudo pacman -S {}",
+    }
+    have = {a for a, _ in catalog_names(manager)}
+    other: dict[str, list[str]] = {}
+    for mgr in ("pacman", "apt", "dnf", "brew"):
+        if mgr == manager:
+            continue
+        for app_id, name in catalog_names(mgr):
+            other.setdefault(app_id, []).append(name)
+    for path in sorted((ROOT / "apps").glob("*/*.toml")):
+        with path.open("rb") as fh:
+            app = tomllib.load(fh)
+        if app["id"] in have or not app.get("install_method") or app["install_method"] == "manual":
+            continue
+        cands = other.get(app["id"], []) + [app["id"], app.get("executable", "")]
+        hit = next((c for c in dict.fromkeys(cands) if c and c in available), None)
+        if hit:
+            print(f"SUGGEST\t{app['id']}\t{templates[manager].format(hit)}")
+
+
 def aur_names(names: list[str]) -> set[str]:
     found: set[str] = set()
     for i in range(0, len(names), 100):
@@ -108,6 +134,7 @@ def main() -> int:
     parser.add_argument("--manager", choices=["apt", "dnf", "pacman", "brew", "nix", "aur"])
     parser.add_argument("--available", type=Path, help="file with existing package names, one per line")
     parser.add_argument("--suggest", action="store_true", help="print close matches for missing names")
+    parser.add_argument("--suggest-missing", action="store_true", help="print note lines for apps that lack this manager")
     parser.add_argument("--aur", action="store_true", help="for pacman: also say whether a missing name is in the AUR")
     args = parser.parse_args()
 
@@ -124,6 +151,9 @@ def main() -> int:
     else:
         available = set(args.available.read_text(encoding="utf-8").split())
         pairs = catalog_names(args.manager)
+    if args.suggest_missing:
+        suggest_missing(args.manager, available)
+        return 0
     missing = [(a, n) for a, n in pairs if n not in available]
     in_aur: set[str] = set()
     if args.aur and missing:
