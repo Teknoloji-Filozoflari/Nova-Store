@@ -1,6 +1,6 @@
 name: Package names
 
-# Checks every apt / pacman / dnf / brew / nix package name in the catalog
+# Checks every apt / pacman / AUR / dnf / brew / nix package name in the catalog
 # against the real package lists. Runs on PRs that touch apps/, weekly, and
 # on demand. Each job also uploads the full list of available names so
 # maintainers can look names up offline.
@@ -36,6 +36,14 @@ jobs:
           path: pacman.txt
       - name: Check catalog
         run: python3 scripts/check_packages.py --manager pacman --available pacman.txt --suggest --aur
+
+  aur:
+    name: Arch (AUR notes)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check AUR lines
+        run: python3 scripts/check_packages.py --manager aur
 
   apt:
     name: Ubuntu (apt)
