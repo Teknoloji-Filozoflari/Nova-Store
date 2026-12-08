@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "rclone"]
 install_notes = """
 pacman: sudo pacman -S rclone
 apt: sudo apt install rclone
+dnf: sudo dnf install rclone
 brew: brew install rclone
 nix: nix profile install nixpkgs#rclone
 Resmî: https://rclone.org/install/

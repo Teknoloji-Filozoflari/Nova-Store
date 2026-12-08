@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "watchexec-cli"]
 install_notes = """
+pacman: sudo pacman -S watchexec
 cargo: cargo install watchexec-cli
 brew: brew install watchexec
 nix: nix profile install nixpkgs#watchexec

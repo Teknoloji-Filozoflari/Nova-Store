@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hexedit"]
 install_notes = """
 pacman: sudo pacman -S hexedit
 apt: sudo apt install hexedit
+dnf: sudo dnf install hexedit
 nix: nix profile install nixpkgs#hexedit
 Resmî: http://rigaux.org/hexedit.html
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "qpdf"]
 install_notes = """
 pacman: sudo pacman -S qpdf
 apt: sudo apt install qpdf
+dnf: sudo dnf install qpdf
 brew: brew install qpdf
 nix: nix profile install nixpkgs#qpdf
 """

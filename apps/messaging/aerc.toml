@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install aerc
 brew: brew install aerc
 pacman: sudo pacman -S aerc
+dnf: sudo dnf install aerc
 nix: nix profile install nixpkgs#aerc
 Resmî: https://aerc-mail.org/
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "trash-cli"]
 install_notes = """
 pacman: sudo pacman -S trash-cli
 apt: sudo apt install trash-cli
+dnf: sudo dnf install trash-cli
 brew: brew install trash-cli
 pipx: pipx install trash-cli
 Resmî: https://github.com/andreafrancia/trash-cli

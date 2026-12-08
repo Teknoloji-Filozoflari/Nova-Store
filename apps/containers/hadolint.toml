@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["brew", "install", "hadolint"]
 install_notes = """
 AUR: paru -S hadolint
+dnf: sudo dnf install hadolint
 brew: brew install hadolint
 nix: nix profile install nixpkgs#hadolint
 Resmî: https://github.com/hadolint/hadolint

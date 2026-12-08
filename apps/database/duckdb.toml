@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "duckdb"]
 install_notes = """
+pacman: sudo pacman -S duckdb
 brew: brew install duckdb
 nix: nix profile install nixpkgs#duckdb
 Resmî: https://duckdb.org/

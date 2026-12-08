@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "offpunk"]
 install_notes = """
 apt: sudo apt install offpunk
+dnf: sudo dnf install offpunk
 pipx: pipx install offpunk
 nix: nix profile install nixpkgs#offpunk
 Resmî: https://offpunk.net/

@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "ramalama"]
 install_notes = """
+pacman: sudo pacman -S ramalama
+dnf: sudo dnf install ramalama
 brew: brew install ramalama
 pipx: pipx install ramalama
 nix: nix profile install nixpkgs#ramalama

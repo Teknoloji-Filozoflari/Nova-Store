@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "translate-shell"]
 install_notes = """
 pacman: sudo pacman -S translate-shell
 apt: sudo apt install translate-shell
+dnf: sudo dnf install translate-shell
 brew: brew install translate-shell
 nix: nix profile install nixpkgs#translate-shell
 """

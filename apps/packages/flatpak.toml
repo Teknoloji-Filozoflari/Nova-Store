@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "flatpak"]
 install_notes = """
 pacman: sudo pacman -S flatpak
 apt: sudo apt install flatpak
+dnf: sudo dnf install flatpak
 nix: nix profile install nixpkgs#flatpak
 Resmî: https://flatpak.org/
 """

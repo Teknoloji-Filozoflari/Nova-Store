@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nethogs"]
 install_notes = """
 pacman: sudo pacman -S nethogs
 apt: sudo apt install nethogs
+dnf: sudo dnf install nethogs
 nix: nix profile install nixpkgs#nethogs
 Resmî: https://github.com/raboof/nethogs
 """

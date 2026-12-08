@@ -11,7 +11,9 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "gobuster"]
 install_notes = """
+pacman: sudo pacman -S gobuster
 apt: sudo apt install gobuster
+dnf: sudo dnf install gobuster
 brew: brew install gobuster
 nix: nix profile install nixpkgs#gobuster
 Resmî: https://github.com/OJ/gobuster

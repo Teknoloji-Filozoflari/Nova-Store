@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "xonsh"]
 install_notes = """
 pacman: sudo pacman -S xonsh
 apt: sudo apt install xonsh
+dnf: sudo dnf install xonsh
 pipx: pipx install xonsh
 nix: nix profile install nixpkgs#xonsh
 Resmî: https://xon.sh/

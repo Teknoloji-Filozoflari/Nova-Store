@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "clamav"]
 install_notes = """
 pacman: sudo pacman -S clamav
 apt: sudo apt install clamav
+dnf: sudo dnf install clamav
 brew: brew install clamav
 nix: nix profile install nixpkgs#clamav
 Resmî: https://www.clamav.net/

@@ -14,6 +14,8 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["npm", "install", "-g", "eslint"]
 install_notes = """
+pacman: sudo pacman -S eslint
+apt: sudo apt install eslint
 npm: npm install -g eslint
 nix: nix profile install nixpkgs#eslint
 Resmî: https://eslint.org/

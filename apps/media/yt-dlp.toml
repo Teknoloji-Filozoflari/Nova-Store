@@ -15,6 +15,7 @@ pipx: pipx install yt-dlp
 brew: brew install yt-dlp
 apt: sudo apt install yt-dlp
 pacman: sudo pacman -S yt-dlp
+dnf: sudo dnf install yt-dlp
 nix: nix profile install nixpkgs#yt-dlp
 Resmî: https://github.com/yt-dlp/yt-dlp#installation
 """

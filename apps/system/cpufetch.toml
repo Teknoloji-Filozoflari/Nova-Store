@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cpufetch"]
 install_notes = """
 pacman: sudo pacman -S cpufetch
 apt: sudo apt install cpufetch
+dnf: sudo dnf install cpufetch
 brew: brew install cpufetch
 nix: nix profile install nixpkgs#cpufetch
 Resmî: https://github.com/Dr-Noob/cpufetch

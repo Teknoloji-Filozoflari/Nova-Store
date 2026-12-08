@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "remind"]
 install_notes = """
 pacman: sudo pacman -S remind
+apt: sudo apt install remind
+dnf: sudo dnf install remind
 nix: nix profile install nixpkgs#remind
 Resmî: https://dianne.skoll.ca/projects/remind/
 """

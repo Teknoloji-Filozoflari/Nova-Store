@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nano"]
 install_notes = """
 pacman: sudo pacman -S nano
 apt: sudo apt install nano
+dnf: sudo dnf install nano
 brew: brew install nano
 nix: nix profile install nixpkgs#nano
 Resmî: https://www.nano-editor.org/

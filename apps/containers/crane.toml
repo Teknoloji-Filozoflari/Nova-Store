@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "crane"]
 install_notes = """
+pacman: sudo pacman -S crane
 brew: brew install crane
 nix: nix profile install nixpkgs#crane
 Resmî: https://github.com/google/go-containerregistry

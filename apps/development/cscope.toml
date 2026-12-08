@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "cscope"]
 install_notes = """
 pacman: sudo pacman -S cscope
+apt: sudo apt install cscope
+dnf: sudo dnf install cscope
 nix: nix profile install nixpkgs#cscope
 Resmî: https://cscope.sourceforge.net/
 """

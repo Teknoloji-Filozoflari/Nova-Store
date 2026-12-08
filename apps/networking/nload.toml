@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nload"]
 install_notes = """
 pacman: sudo pacman -S nload
 apt: sudo apt install nload
+dnf: sudo dnf install nload
 brew: brew install nload
 nix: nix profile install nixpkgs#nload
 Resmî: https://github.com/rolandriegel/nload

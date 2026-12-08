@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "gdb"]
 install_notes = """
 pacman: sudo pacman -S gdb
 apt: sudo apt install gdb
+dnf: sudo dnf install gdb
 brew: brew install gdb
 nix: nix profile install nixpkgs#gdb
 """

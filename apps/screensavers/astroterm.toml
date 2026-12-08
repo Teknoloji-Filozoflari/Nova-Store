@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "astroterm"]
 install_notes = """
 pacman: sudo pacman -S astroterm
+dnf: sudo dnf install astroterm
 nix: nix profile install nixpkgs#astroterm
 Resmî: https://github.com/da-luce/astroterm
 """

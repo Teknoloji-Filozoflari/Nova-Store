@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "frotz"]
 install_notes = """
 apt: sudo apt install frotz
+dnf: sudo dnf install frotz
 brew: brew install frotz
 nix: nix profile install nixpkgs#frotz
 Resmî: https://gitlab.com/DavidGriffith/frotz

@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "autojump"]
 install_notes = """
 AUR: paru -S autojump
 apt: sudo apt install autojump
+dnf: sudo dnf install autojump
 brew: brew install autojump
 nix: nix profile install nixpkgs#autojump
 """

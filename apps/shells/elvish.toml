@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "elvish"]
 install_notes = """
 pacman: sudo pacman -S elvish
 apt: sudo apt install elvish
+dnf: sudo dnf install elvish
 brew: brew install elvish
 nix: nix profile install nixpkgs#elvish
 Resmî: https://elv.sh/

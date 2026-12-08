@@ -16,5 +16,6 @@ brew: brew install age
 nix: nix profile install nixpkgs#age
 go: go install filippo.io/age/cmd/...@latest
 pacman: sudo pacman -S age
+dnf: sudo dnf install age
 Resmî: https://github.com/FiloSottile/age#installation
 """

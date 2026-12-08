@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "hstr"]
 install_notes = """
 apt: sudo apt install hstr
+dnf: sudo dnf install hstr
 brew: brew install hstr
 nix: nix profile install nixpkgs#hstr
 Resmî: https://github.com/dvorka/hstr

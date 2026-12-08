@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "mpc"]
 install_notes = """
 pacman: sudo pacman -S mpc
+apt: sudo apt install mpc
+dnf: sudo dnf install mpc
 nix: nix profile install nixpkgs#mpc
 Resmî: https://www.musicpd.org/clients/mpc/
 """

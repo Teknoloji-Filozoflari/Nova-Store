@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "gnuchess"]
 install_notes = """
 pacman: sudo pacman -S gnuchess
 apt: sudo apt install gnuchess
+dnf: sudo dnf install gnuchess
 brew: brew install gnu-chess
 nix: nix profile install nixpkgs#gnuchess
 Resmî: https://www.gnu.org/software/chess/

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "hyfetch"]
 install_notes = """
 pacman: sudo pacman -S hyfetch
 apt: sudo apt install hyfetch
+dnf: sudo dnf install hyfetch
 brew: brew install hyfetch
 pipx: pipx install hyfetch
 nix: nix profile install nixpkgs#hyfetch

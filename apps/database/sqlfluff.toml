@@ -11,6 +11,8 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "sqlfluff"]
 install_notes = """
+pacman: sudo pacman -S sqlfluff
+apt: sudo apt install sqlfluff
 brew: brew install sqlfluff
 pipx: pipx install sqlfluff
 nix: nix profile install nixpkgs#sqlfluff

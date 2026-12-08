@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "tty-solitaire"]
 install_notes = """
 pacman: sudo pacman -S tty-solitaire
+apt: sudo apt install tty-solitaire
 brew: brew install tty-solitaire
 nix: nix profile install nixpkgs#tty-solitaire
 """

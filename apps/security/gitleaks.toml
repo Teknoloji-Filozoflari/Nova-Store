@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "gitleaks"]
 install_notes = """
 pacman: sudo pacman -S gitleaks
+apt: sudo apt install gitleaks
+dnf: sudo dnf install gitleaks
 brew: brew install gitleaks
 nix: nix profile install nixpkgs#gitleaks
 Resmî: https://github.com/gitleaks/gitleaks

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "sl"]
 install_notes = """
 pacman: sudo pacman -S sl
 apt: sudo apt install sl
+dnf: sudo dnf install sl
 brew: brew install sl
 nix: nix profile install nixpkgs#sl
 """

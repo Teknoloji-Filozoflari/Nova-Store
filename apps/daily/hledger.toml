@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "hledger"]
 install_notes = """
 pacman: sudo pacman -S hledger
+apt: sudo apt install hledger
+dnf: sudo dnf install hledger
 brew: brew install hledger
 nix: nix profile install nixpkgs#hledger
 Resmî: https://hledger.org/

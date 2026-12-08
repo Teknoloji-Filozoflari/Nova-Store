@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "shfmt"]
 install_notes = """
 pacman: sudo pacman -S shfmt
+apt: sudo apt install shfmt
 nix: nix profile install nixpkgs#shfmt
 go: go install mvdan.cc/sh/v3/cmd/shfmt@latest
 brew: brew install shfmt

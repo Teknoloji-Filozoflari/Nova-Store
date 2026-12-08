@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "playerctl"]
 install_notes = """
 pacman: sudo pacman -S playerctl
+apt: sudo apt install playerctl
+dnf: sudo dnf install playerctl
 nix: nix profile install nixpkgs#playerctl
 Resmî: https://github.com/altdesktop/playerctl
 """

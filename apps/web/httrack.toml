@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "httrack"]
 install_notes = """
 pacman: sudo pacman -S httrack
 apt: sudo apt install httrack
+dnf: sudo dnf install httrack
 brew: brew install httrack
 nix: nix profile install nixpkgs#httrack
 Resmî: https://www.httrack.com/

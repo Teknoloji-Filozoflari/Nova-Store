@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "profanity"]
 install_notes = """
 pacman: sudo pacman -S profanity
 apt: sudo apt install profanity
+dnf: sudo dnf install profanity
 nix: nix profile install nixpkgs#profanity
 Resmî: https://profanity-im.github.io/
 """

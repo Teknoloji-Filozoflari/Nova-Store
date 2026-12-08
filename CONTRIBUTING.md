@@ -61,7 +61,10 @@ Türkçe adım adım rehber: [docs/kendi-aracini-ekle.md](docs/kendi-aracini-ekl
 - First program must match the method (`pacman`/`sudo`, `pipx`, `cargo`, …).
 - Never start with `sh` / `bash` / `curl` / `wget`. Put those under `manual`.
 
-Arch hosts: prefer `pacman` when the package exists in official repos.
+Arch hosts: prefer `pacman` when the package exists in official repos (core/extra).
+If it is only in the AUR, never write `pacman:`; add an `AUR: paru -S NAME` line to
+`install_notes` instead. Nova shows that line to Arch users and does not build AUR
+packages itself. The `Package names` workflow checks AUR lines against the AUR RPC.
 
 ## Signed releases
 

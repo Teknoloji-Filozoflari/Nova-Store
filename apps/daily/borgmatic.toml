@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "borgmatic"]
 install_notes = """
 pacman: sudo pacman -S borgmatic
 apt: sudo apt install borgmatic
+dnf: sudo dnf install borgmatic
 pipx: pipx install borgmatic
 nix: nix profile install nixpkgs#borgmatic
 Resmî: https://torsion.org/borgmatic/

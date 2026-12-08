@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ninja"]
 install_notes = """
 pacman: sudo pacman -S ninja
 apt: sudo apt install ninja-build
+dnf: sudo dnf install ninja-build
 brew: brew install ninja
 nix: nix profile install nixpkgs#ninja
 """

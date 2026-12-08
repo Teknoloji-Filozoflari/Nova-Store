@@ -16,5 +16,6 @@ brew: brew install micro
 nix: nix profile install nixpkgs#micro
 curl: curl https://getmic.ro | bash
 pacman: sudo pacman -S micro
+dnf: sudo dnf install micro
 Resmî: https://micro-editor.github.io/
 """

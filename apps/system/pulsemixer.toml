@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "pulsemixer"]
 install_notes = """
 pacman: sudo pacman -S pulsemixer
+apt: sudo apt install pulsemixer
 pipx: pipx install pulsemixer
 nix: nix profile install nixpkgs#pulsemixer
 Resmî: https://github.com/GeorgeFilipkin/pulsemixer

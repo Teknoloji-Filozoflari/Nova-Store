@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "bmon"]
 install_notes = """
 pacman: sudo pacman -S bmon
 apt: sudo apt install bmon
+dnf: sudo dnf install bmon
 brew: brew install bmon
 nix: nix profile install nixpkgs#bmon
 """

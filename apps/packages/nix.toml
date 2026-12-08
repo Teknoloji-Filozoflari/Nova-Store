@@ -12,7 +12,9 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "nix"]
 install_notes = """
 pacman: sudo pacman -S nix
+pacman: sudo pacman -S nix
 apt: sudo apt install nix-bin
+dnf: sudo dnf install nix
 nix: nix profile install nixpkgs#nix
 Resmî betik: https://nixos.org/download/
 """

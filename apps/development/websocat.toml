@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "websocat"]
 install_notes = """
+pacman: sudo pacman -S websocat
 brew: brew install websocat
 cargo: cargo install websocat
 nix: nix profile install nixpkgs#websocat

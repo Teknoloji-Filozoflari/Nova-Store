@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "crictl"]
 install_notes = """
 pacman: sudo pacman -S crictl
+dnf: sudo dnf install cri-tools
 brew: brew install cri-tools
 Resmî: https://github.com/kubernetes-sigs/cri-tools
 """

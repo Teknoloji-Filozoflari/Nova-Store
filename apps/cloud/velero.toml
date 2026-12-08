@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "velero"]
 install_notes = """
+pacman: sudo pacman -S velero
 brew: brew install velero
 nix: nix profile install nixpkgs#velero
 Resmî: https://velero.io/

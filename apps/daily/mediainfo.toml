@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "mediainfo"]
 install_notes = """
 pacman: sudo pacman -S mediainfo
 apt: sudo apt install mediainfo
+dnf: sudo dnf install mediainfo
 brew: brew install media-info
 nix: nix profile install nixpkgs#mediainfo
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "gifsicle"]
 install_notes = """
 pacman: sudo pacman -S gifsicle
 apt: sudo apt install gifsicle
+dnf: sudo dnf install gifsicle
 brew: brew install gifsicle
 nix: nix profile install nixpkgs#gifsicle
 Resmî: https://www.lcdf.org/gifsicle/

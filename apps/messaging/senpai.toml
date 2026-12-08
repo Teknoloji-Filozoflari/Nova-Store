@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "senpai"]
 install_notes = """
 pacman: sudo pacman -S senpai
+dnf: sudo dnf install senpai
 nix: nix profile install nixpkgs#senpai
 Resmî: https://git.sr.ht/~delthas/senpai
 """

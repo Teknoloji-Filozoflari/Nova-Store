@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "timew"]
 install_notes = """
 pacman: sudo pacman -S timew
 apt: sudo apt install timewarrior
+dnf: sudo dnf install timew
 nix: nix profile install nixpkgs#timewarrior
 Resmî: https://timewarrior.net/
 """

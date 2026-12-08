@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-crypt"]
 install_notes = """
 pacman: sudo pacman -S git-crypt
 apt: sudo apt install git-crypt
+dnf: sudo dnf install git-crypt
 brew: brew install git-crypt
 nix: nix profile install nixpkgs#git-crypt
 Resmî: https://www.agwa.name/projects/git-crypt/

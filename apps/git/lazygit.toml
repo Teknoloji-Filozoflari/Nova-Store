@@ -12,6 +12,8 @@ trust_class = "B"
 version = "0.66.2"
 
 install_notes = """
+pacman: sudo pacman -S lazygit
+dnf: sudo dnf install lazygit
 nix: nix profile install nixpkgs#lazygit
 """
 

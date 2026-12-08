@@ -11,6 +11,9 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "trivy"]
 install_notes = """
+pacman: sudo pacman -S trivy
+apt: sudo apt install trivy
+dnf: sudo dnf install trivy
 brew: brew install trivy
 nix: nix profile install nixpkgs#trivy
 Resmî: https://trivy.dev/latest/getting-started/installation/

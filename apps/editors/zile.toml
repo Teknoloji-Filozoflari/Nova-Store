@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "zile"]
 install_notes = """
 AUR: paru -S zile
 apt: sudo apt install zile
+dnf: sudo dnf install zile
 brew: brew install zile
 nix: nix profile install nixpkgs#zile
 Resmî: https://www.gnu.org/software/zile/

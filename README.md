@@ -146,7 +146,7 @@ Git TUIs, diff tools, and VCS helpers.
 | [gitoxide](https://github.com/Byron/gitoxide) | Rust ile yazılmış hızlı Git uygulaması (gix). | A | `pacman` |
 | [gitsign](https://github.com/sigstore/gitsign) | Commit'leri Sigstore ile anahtarsız imzalar. | A | `brew` |
 | [gitu](https://github.com/altsem/gitu) | Magit esinli TUI Git istemcisi. | A | `pacman` |
-| [gitui](https://github.com/extrawurst/gitui) | Rust ile yazılmış hızlı Git terminal arayüzü. | A | `pacman` |
+| [gitui](https://github.com/gitui-org/gitui) | Rust ile yazılmış hızlı Git terminal arayüzü. | A | `pacman` |
 | [glab](https://gitlab.com/gitlab-org/cli) | GitLab resmi CLI. | A | `pacman` |
 | [jj](https://github.com/jj-vcs/jj) | Jujutsu: Git uyumlu, basit ve güçlü sürüm kontrol sistemi. | A | `pacman` |
 | [lazygit](https://github.com/jesseduffield/lazygit) | Git işlemleri için klavye odaklı terminal arayüzü. | B | `download_archive` |
@@ -427,7 +427,7 @@ Dashboards and system overview panels.
 | [GoAccess](https://goaccess.io/) | Gerçek zamanlı web günlük analizcisi. | A | `pacman` |
 | [gonzo](https://github.com/control-theory/gonzo) | k9s esinli gerçek zamanlı log analiz TUI'si. | A | `brew` |
 | [gotop](https://github.com/xxxserxxx/gotop) | Grafiksel sistem izleyici. | D | `manual` |
-| [hwatch](https://github.com/black-desk/hwatch) | Modern watch alternatifi (geçmiş/diff). | C | `cargo` |
+| [hwatch](https://github.com/blacknon/hwatch) | Modern watch alternatifi (geçmiş/diff). | C | `cargo` |
 | [iftop](https://www.ex-parrot.com/pdw/iftop/) | Ağ bant genişliği izleyici. | A | `pacman` |
 | [iotop](https://github.com/Tomas-M/iotop) | I/O kullanım izleyici. | A | `pacman` |
 | [nethogs](https://github.com/raboof/nethogs) | Süreç bazlı ağ kullanımı. | A | `pacman` |
@@ -475,7 +475,7 @@ DNS, bandwidth, traceroute, and network diagnostics.
 | [oryx](https://github.com/pythops/oryx) | eBPF ile ağ trafiği dinleme TUI'si. | A | `pacman` |
 | [q](https://github.com/natesales/q) | DoH, DoT ve DoQ destekli DNS sorgu aracı. | A | `brew` |
 | [rustnet](https://github.com/domcyrus/rustnet) | eBPF ve paket incelemesiyle gerçek zamanlı ağ izleme TUI'si. | A | `pacman` |
-| [rustscan](https://github.com/bee-san/RustScan) | Hızlı modern port tarayıcı. | A | `pacman` |
+| [rustscan](https://github.com/RustScan/RustScan) | Hızlı modern port tarayıcı. | A | `pacman` |
 | [socat](https://github.com/3ndG4me/socat) | Çok amaçlı röle (netcat++). | A | `pacman` |
 | [speedtest-cli](https://github.com/sivel/speedtest-cli) | Ookla hız testi CLI. | A | `pacman` |
 | [step](https://smallstep.com/cli/) | Sertifika ve PKI işlemleri için smallstep CLI. | A | `pacman` |
@@ -667,7 +667,7 @@ Audio, video, and image terminal tools.
 | [musikcube](https://musikcube.com/) | Terminal müzik çalar ve akış sunucusu. | A | `brew` |
 | [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp) | MPD için özellikli müzik istemcisi. | A | `pacman` |
 | [ncspot](https://github.com/hrkfdn/ncspot) | Spotify için ncurses istemcisi. | C | `cargo` |
-| [oxipng](https://github.com/shssoichiro/oxipng) | PNG dosyalarını kayıpsız küçültür. | A | `pacman` |
+| [oxipng](https://github.com/oxipng/oxipng) | PNG dosyalarını kayıpsız küçültür. | A | `pacman` |
 | [playerctl](https://github.com/altdesktop/playerctl) | MPRIS medya oynatıcı denetleyicisi (Spotify, VLC, …). | A | `pacman` |
 | [pngquant](https://pngquant.org/) | PNG dosyalarını kayıplı ama göze fark ettirmeden küçültür. | A | `pacman` |
 | [spotDL](https://github.com/spotDL/spotify-downloader) | Spotify listelerindeki şarkıları eşleşen kaynaklardan indirir. | C | `pipx` |
@@ -770,7 +770,7 @@ Terminal games and playful diversions.
 | [Brogue CE](https://github.com/tmewett/BrogueCE) | Zarif tasarımlı roguelike zindan oyunu. | D | `manual` |
 | [bsdgames](https://github.com/vattam/BSDGames) | Klasik BSD terminal oyunları seti. | A | `pacman` |
 | [Cataclysm: DDA](https://cataclysmdda.org/) | Kıyamet sonrası hayatta kalma roguelike oyunu. | A | `pacman` |
-| [chess-tui](https://github.com/thomas-daniels/chess-tui) | Terminal satranç arayüzü. | C | `cargo` |
+| [chess-tui](https://github.com/thomas-mauran/chess-tui) | Terminal satranç arayüzü. | C | `cargo` |
 | [cowsay](https://github.com/tnalpgge/rank-amateur-cowsay) | Konuşan inek ASCII sanatı. | A | `pacman` |
 | [Dungeon Crawl Stone Soup](https://crawl.develz.org/) | Roguelike macera (crawl). | A | `apt` |
 | [fortune](https://www.ibiblio.org/pub/linux/games/amusements/fortune/) | Rastgele özlü sözler. | A | `pacman` |

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cmake"]
 install_notes = """
 pacman: sudo pacman -S cmake
 apt: sudo apt install cmake
+dnf: sudo dnf install cmake
 brew: brew install cmake
 nix: nix profile install nixpkgs#cmake
 """

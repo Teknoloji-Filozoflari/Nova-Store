@@ -15,6 +15,7 @@ brew: brew install fd
 apt: sudo apt install fd-find  # ikili adı bazen fdfind
 cargo: cargo install fd-find
 pacman: sudo pacman -S fd
+dnf: sudo dnf install fd-find
 nix: nix profile install nixpkgs#fd
 Resmî: https://github.com/sharkdp/fd#installation
 """

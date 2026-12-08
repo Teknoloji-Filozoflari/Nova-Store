@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "asciinema"]
 install_notes = """
 pacman: sudo pacman -S asciinema
 apt: sudo apt install asciinema
+dnf: sudo dnf install asciinema
 brew: brew install asciinema
 nix: nix profile install nixpkgs#asciinema
 """

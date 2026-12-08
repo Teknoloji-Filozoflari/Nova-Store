@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["pipx", "install", "iredis"]
 install_notes = """
+apt: sudo apt install iredis
 pipx: pipx install iredis
 uv: uv tool install iredis
 nix: nix profile install nixpkgs#iredis

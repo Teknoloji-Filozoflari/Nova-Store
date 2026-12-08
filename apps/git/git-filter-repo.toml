@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "git-filter-repo"]
 install_notes = """
 pacman: sudo pacman -S git-filter-repo
 apt: sudo apt install git-filter-repo
+dnf: sudo dnf install git-filter-repo
 brew: brew install git-filter-repo
 pipx: pipx install git-filter-repo
 nix: nix profile install nixpkgs#git-filter-repo

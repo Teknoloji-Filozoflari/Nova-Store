@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "vhs"]
 install_notes = """
 pacman: sudo pacman -S vhs
+dnf: sudo dnf install vhs
 brew: brew install vhs
 nix: nix profile install nixpkgs#vhs
 Resmî: https://github.com/charmbracelet/vhs

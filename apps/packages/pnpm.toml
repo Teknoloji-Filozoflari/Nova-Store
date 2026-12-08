@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "pnpm"]
 install_notes = """
 pacman: sudo pacman -S pnpm
+dnf: sudo dnf install pnpm
 brew: brew install pnpm
 npm: npm install -g pnpm
 nix: nix profile install nixpkgs#pnpm

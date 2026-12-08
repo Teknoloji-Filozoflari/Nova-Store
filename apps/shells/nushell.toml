@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "nushell"]
 install_notes = """
 pacman: sudo pacman -S nushell
+dnf: sudo dnf install nushell
 brew: brew install nushell
 cargo: cargo install nu
 nix: nix profile install nixpkgs#nushell

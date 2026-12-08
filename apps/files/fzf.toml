@@ -14,6 +14,9 @@ trust_class = "B"
 version = "0.74.5"
 
 install_notes = """
+pacman: sudo pacman -S fzf
+apt: sudo apt install fzf
+dnf: sudo dnf install fzf
 nix: nix profile install nixpkgs#fzf
 """
 

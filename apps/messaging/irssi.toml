@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install irssi
 brew: brew install irssi
 pacman: sudo pacman -S irssi
+dnf: sudo dnf install irssi
 nix: nix profile install nixpkgs#irssi
 Resmî: https://irssi.org/download/
 """

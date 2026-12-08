@@ -13,6 +13,7 @@ install_command = ["sudo", "apt", "install", "-y", "stockfish"]
 install_notes = """
 AUR: paru -S stockfish
 apt: sudo apt install stockfish
+dnf: sudo dnf install stockfish
 brew: brew install stockfish
 nix: nix profile install nixpkgs#stockfish
 Resmî: https://stockfishchess.org/

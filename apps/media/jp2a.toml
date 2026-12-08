@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "jp2a"]
 install_notes = """
 pacman: sudo pacman -S jp2a
+apt: sudo apt install jp2a
 nix: nix profile install nixpkgs#jp2a
 Resmî: https://github.com/cslarsen/jp2a
 """

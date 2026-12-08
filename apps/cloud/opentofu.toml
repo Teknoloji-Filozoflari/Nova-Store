@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "opentofu"]
 install_notes = """
 pacman: sudo pacman -S opentofu
+dnf: sudo dnf install opentofu
 brew: brew install opentofu
 nix: nix profile install nixpkgs#opentofu
 Resmî: https://opentofu.org/

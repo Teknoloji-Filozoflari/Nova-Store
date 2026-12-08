@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "codespell"]
 install_notes = """
 pacman: sudo pacman -S codespell
 apt: sudo apt install codespell
+dnf: sudo dnf install codespell
 brew: brew install codespell
 pipx: pipx install codespell
 nix: nix profile install nixpkgs#codespell

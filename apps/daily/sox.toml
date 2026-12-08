@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "sox"]
 install_notes = """
 pacman: sudo pacman -S sox
 apt: sudo apt install sox
+dnf: sudo dnf install sox
 brew: brew install sox
 nix: nix profile install nixpkgs#sox
 """

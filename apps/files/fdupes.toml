@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "fdupes"]
 install_notes = """
 pacman: sudo pacman -S fdupes
 apt: sudo apt install fdupes
+dnf: sudo dnf install fdupes
 nix: nix profile install nixpkgs#fdupes
 Resmî: https://github.com/adrianlopezroche/fdupes
 """

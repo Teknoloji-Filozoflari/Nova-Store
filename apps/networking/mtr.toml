@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install mtr
 brew: brew install mtr
 pacman: sudo pacman -S mtr
+dnf: sudo dnf install mtr
 nix: nix profile install nixpkgs#mtr
 Resmî: https://github.com/traviscross/mtr
 """

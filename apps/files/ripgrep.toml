@@ -12,6 +12,9 @@ trust_class = "B"
 version = "15.2.0"
 
 install_notes = """
+pacman: sudo pacman -S ripgrep
+apt: sudo apt install ripgrep
+dnf: sudo dnf install ripgrep
 nix: nix profile install nixpkgs#ripgrep
 """
 

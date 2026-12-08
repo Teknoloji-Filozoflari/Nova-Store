@@ -14,6 +14,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "binsider"]
 install_notes = """
+pacman: sudo pacman -S binsider
 cargo: cargo install binsider
 nix: nix profile install nixpkgs#binsider
 Resmî: https://binsider.dev/

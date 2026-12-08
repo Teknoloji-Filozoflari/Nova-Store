@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "lsd"]
 install_notes = """
 pacman: sudo pacman -S lsd
+apt: sudo apt install lsd
+dnf: sudo dnf install lsd
 nix: nix profile install nixpkgs#lsd
 Resmî: https://github.com/lsd-rs/lsd
 """

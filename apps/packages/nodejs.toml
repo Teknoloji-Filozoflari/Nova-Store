@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nodejs", "npm"]
 install_notes = """
 pacman: sudo pacman -S nodejs npm
 apt: sudo apt install nodejs npm
+dnf: sudo dnf install nodejs
 brew: brew install node
 nix: nix profile install nixpkgs#nodejs
 Resmî: https://nodejs.org/

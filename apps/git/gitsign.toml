@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "gitsign"]
 install_notes = """
+pacman: sudo pacman -S gitsign
 brew: brew install gitsign
 nix: nix profile install nixpkgs#gitsign
 Resmî: https://github.com/sigstore/gitsign

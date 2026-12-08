@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "notmuch"]
 install_notes = """
 pacman: sudo pacman -S notmuch
+apt: sudo apt install notmuch
+dnf: sudo dnf install notmuch
 nix: nix profile install nixpkgs#notmuch
 Resmî: https://notmuchmail.org/
 """

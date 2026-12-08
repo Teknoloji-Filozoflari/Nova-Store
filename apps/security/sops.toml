@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "sops"]
 install_notes = """
+pacman: sudo pacman -S sops
 brew: brew install sops
 nix: nix profile install nixpkgs#sops
 Resmî: https://github.com/getsops/sops#install

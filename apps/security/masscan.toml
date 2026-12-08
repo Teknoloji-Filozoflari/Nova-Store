@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "masscan"]
 install_notes = """
 pacman: sudo pacman -S masscan
 apt: sudo apt install masscan
+dnf: sudo dnf install masscan
 nix: nix profile install nixpkgs#masscan
 Resmî: https://github.com/robertdavidgraham/masscan
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "borg"]
 install_notes = """
 pacman: sudo pacman -S borg
 apt: sudo apt install borgbackup
+dnf: sudo dnf install borgbackup
 brew: brew install borgbackup
 nix: nix profile install nixpkgs#borgbackup
 Resmî: https://borgbackup.readthedocs.io/

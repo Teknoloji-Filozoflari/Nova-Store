@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "pv"]
 install_notes = """
 pacman: sudo pacman -S pv
 apt: sudo apt install pv
+dnf: sudo dnf install pv
 brew: brew install pv
 nix: nix profile install nixpkgs#pv
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "dmidecode"]
 install_notes = """
 pacman: sudo pacman -S dmidecode
 apt: sudo apt install dmidecode
+dnf: sudo dnf install dmidecode
 nix: nix profile install nixpkgs#dmidecode
 Resmî: https://www.nongnu.org/dmidecode/
 """

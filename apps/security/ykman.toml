@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "yubikey-manager"]
 install_notes = """
 pacman: sudo pacman -S yubikey-manager
 apt: sudo apt install yubikey-manager
+dnf: sudo dnf install yubikey-manager
 brew: brew install ykman
 pipx: pipx install yubikey-manager
 nix: nix profile install nixpkgs#yubikey-manager

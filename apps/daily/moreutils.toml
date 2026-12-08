@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "moreutils"]
 install_notes = """
 pacman: sudo pacman -S moreutils
 apt: sudo apt install moreutils
+dnf: sudo dnf install moreutils
 brew: brew install moreutils
 nix: nix profile install nixpkgs#moreutils
 """

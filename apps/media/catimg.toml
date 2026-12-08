@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "catimg"]
 install_notes = """
 pacman: sudo pacman -S catimg
+apt: sudo apt install catimg
+dnf: sudo dnf install catimg
 nix: nix profile install nixpkgs#catimg
 Resmî: https://github.com/posva/catimg
 """

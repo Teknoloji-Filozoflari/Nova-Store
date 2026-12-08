@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "podman"]
 install_notes = """
 pacman: sudo pacman -S podman
 apt: sudo apt install podman
+dnf: sudo dnf install podman
 nix: nix profile install nixpkgs#podman
 Resmî: https://podman.io/
 """

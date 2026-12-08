@@ -12,6 +12,7 @@ trust_class = "B"
 version = "0.25.2"
 
 install_notes = """
+pacman: sudo pacman -S lazydocker
 nix: nix profile install nixpkgs#lazydocker
 """
 

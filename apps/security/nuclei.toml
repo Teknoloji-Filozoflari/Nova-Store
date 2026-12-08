@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "B"
 version = "3.11.1"
 install_notes = """
+dnf: sudo dnf install nuclei
 nix: nix profile install nixpkgs#nuclei
 Yayın arşivi upstream nuclei_3.11.1_checksums.txt dosyasındaki SHA-256 değerleriyle doğrulanır.
 Şablonları güncelleyin: nuclei -update-templates (şablon deposu: https://github.com/projectdiscovery/nuclei-templates)

@@ -12,6 +12,8 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "toot"]
 install_notes = """
 pacman: sudo pacman -S toot
+apt: sudo apt install toot
+dnf: sudo dnf install toot
 pipx: pipx install toot
 nix: nix profile install nixpkgs#toot
 Resmî: https://github.com/ihabunek/toot

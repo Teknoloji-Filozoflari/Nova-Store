@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "cloc"]
 install_notes = """
 pacman: sudo pacman -S cloc
 apt: sudo apt install cloc
+dnf: sudo dnf install cloc
 brew: brew install cloc
 nix: nix profile install nixpkgs#cloc
 """

@@ -15,4 +15,5 @@ pacman: sudo pacman -S lolcat
 nix: nix profile install nixpkgs#lolcat
 gem: gem install lolcat
 apt: sudo apt install lolcat
+dnf: sudo dnf install lolcat
 """

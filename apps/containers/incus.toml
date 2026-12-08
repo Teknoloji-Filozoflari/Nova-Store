@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "incus"]
 install_notes = """
 pacman: sudo pacman -S incus
 apt: sudo apt install incus
+dnf: sudo dnf install incus
 nix: nix profile install nixpkgs#incus
 Resmî: https://linuxcontainers.org/incus/
 """

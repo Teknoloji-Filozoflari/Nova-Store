@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install mpv
 brew: brew install mpv
 pacman: sudo pacman -S mpv
+dnf: sudo dnf install mpv
 nix: nix profile install nixpkgs#mpv
 Resmî: https://mpv.io/installation/
 """

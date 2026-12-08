@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "ugrep"]
 install_notes = """
 pacman: sudo pacman -S ugrep
 apt: sudo apt install ugrep
+dnf: sudo dnf install ugrep
 brew: brew install ugrep
 nix: nix profile install nixpkgs#ugrep
 Resmî: https://ugrep.com/

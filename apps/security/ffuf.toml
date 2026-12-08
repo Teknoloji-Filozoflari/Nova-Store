@@ -12,6 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "ffuf"]
 install_notes = """
 apt: sudo apt install ffuf
+dnf: sudo dnf install ffuf
 brew: brew install ffuf
 nix: nix profile install nixpkgs#ffuf
 Resmî: https://github.com/ffuf/ffuf

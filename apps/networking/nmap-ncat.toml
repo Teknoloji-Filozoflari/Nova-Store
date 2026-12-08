@@ -13,4 +13,5 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "nmap"]
 install_notes = """
 pacman: sudo pacman -S nmap
 apt: sudo apt install ncat
+dnf: sudo dnf install nmap-ncat
 """

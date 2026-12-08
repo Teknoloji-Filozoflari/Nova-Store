@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "delve"]
 install_notes = """
 pacman: sudo pacman -S delve
 apt: sudo apt install delve
+dnf: sudo dnf install delve
 brew: brew install delve
 nix: nix profile install nixpkgs#delve
 Resmî: https://github.com/go-delve/delve

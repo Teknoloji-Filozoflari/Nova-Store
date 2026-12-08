@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "testssl.sh"]
 install_notes = """
 pacman: sudo pacman -S testssl.sh
 apt: sudo apt install testssl.sh
+dnf: sudo dnf install testssl
 brew: brew install testssl
 Resmî: https://testssl.sh/
 """

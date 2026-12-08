@@ -16,4 +16,5 @@ brew: brew install unzip
 nix: nix profile install nixpkgs#unzip
 Resmî paket yöneticinizden unzip paketini kurun.
 pacman: sudo pacman -S unzip
+dnf: sudo dnf install unzip
 """

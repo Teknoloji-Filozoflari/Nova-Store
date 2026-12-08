@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "fish"]
 install_notes = """
 pacman: sudo pacman -S fish
 apt: sudo apt install fish
+dnf: sudo dnf install fish
 brew: brew install fish
 nix: nix profile install nixpkgs#fish
 Resmî: https://fishshell.com/

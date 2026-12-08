@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install sqlite3
 brew: brew install sqlite
 pacman: sudo pacman -S sqlite
+dnf: sudo dnf install sqlite
 nix: nix profile install nixpkgs#sqlite
 Resmî: https://www.sqlite.org/download.html
 """

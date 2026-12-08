@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "mpd"]
 install_notes = """
 pacman: sudo pacman -S mpd
 apt: sudo apt install mpd
+dnf: sudo dnf install mpd
 brew: brew install mpd
 nix: nix profile install nixpkgs#mpd
 Resmî: https://www.musicpd.org/

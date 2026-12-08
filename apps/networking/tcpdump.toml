@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "tcpdump"]
 install_notes = """
 pacman: sudo pacman -S tcpdump
 apt: sudo apt install tcpdump
+dnf: sudo dnf install tcpdump
 brew: brew install tcpdump
 nix: nix profile install nixpkgs#tcpdump
 """

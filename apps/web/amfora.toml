@@ -11,6 +11,7 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "amfora"]
 install_notes = """
+pacman: sudo pacman -S amfora
 apt: sudo apt install amfora
 brew: brew install amfora
 nix: nix profile install nixpkgs#amfora

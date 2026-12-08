@@ -12,5 +12,7 @@ trust_class = "A"
 install_command = ["sudo", "pacman", "-S", "--noconfirm", "heaptrack"]
 install_notes = """
 pacman: sudo pacman -S heaptrack
+apt: sudo apt install heaptrack
+dnf: sudo dnf install heaptrack
 Resmî: https://github.com/KDE/heaptrack
 """

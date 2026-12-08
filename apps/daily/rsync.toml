@@ -14,6 +14,7 @@ install_notes = """
 apt: sudo apt install rsync
 brew: brew install rsync
 pacman: sudo pacman -S rsync
+dnf: sudo dnf install rsync
 nix: nix profile install nixpkgs#rsync
 Resmî: https://rsync.samba.org/
 """

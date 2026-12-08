@@ -16,6 +16,7 @@ Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-St
 """
 install_command = ["cargo", "install", "bandwhich"]
 install_notes = """
+pacman: sudo pacman -S bandwhich
 cargo: cargo install bandwhich
 brew: brew install bandwhich
 nix: nix profile install nixpkgs#bandwhich

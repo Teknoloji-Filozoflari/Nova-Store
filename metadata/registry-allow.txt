@@ -1,0 +1,6 @@
+# app_id:package pairs whose registry entry points at another repository than
+# the app's `source`, checked by hand (scripts/check_registries.py).
+mdcat:mdcat          # crates.io crate handed over to the maintained fork BIRSAx2/mdcat
+tldr:tldr            # official tldr-pages clients (node / python)
+pyright:pyright      # PyPI wrapper that installs Microsoft's pyright
+isd:isd-tui          # project moved from kainctl/isd to isd-project/isd

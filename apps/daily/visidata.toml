@@ -14,5 +14,6 @@ install_notes = """
 pacman: sudo pacman -S visidata
 pipx: pipx install visidata
 apt: sudo apt install visidata
+dnf: sudo dnf install visidata
 Resmî: https://www.visidata.org/
 """

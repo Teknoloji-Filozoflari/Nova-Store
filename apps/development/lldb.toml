@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "lldb"]
 install_notes = """
 pacman: sudo pacman -S lldb
 apt: sudo apt install lldb
+dnf: sudo dnf install lldb
 brew: brew install llvm
 nix: nix profile install nixpkgs#lldb
 """

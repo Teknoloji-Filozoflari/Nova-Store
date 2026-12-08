@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "libqalculate"]
 install_notes = """
 pacman: sudo pacman -S libqalculate
 apt: sudo apt install qalc
+dnf: sudo dnf install libqalculate
 nix: nix profile install nixpkgs#libqalculate
 Resmî: https://qalculate.github.io/
 """

@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "subfinder"]
 install_notes = """
+dnf: sudo dnf install subfinder
 brew: brew install subfinder
 nix: nix profile install nixpkgs#subfinder
 Resmî: https://github.com/projectdiscovery/subfinder

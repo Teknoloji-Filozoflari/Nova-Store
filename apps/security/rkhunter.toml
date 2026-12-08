@@ -11,6 +11,8 @@ privilege = "elevated"
 trust_class = "A"
 install_command = ["sudo", "apt", "install", "-y", "rkhunter"]
 install_notes = """
+pacman: sudo pacman -S rkhunter
 apt: sudo apt install rkhunter
+dnf: sudo dnf install rkhunter
 Resmî: https://rkhunter.sourceforge.net/
 """

@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "python-pipx"]
 install_notes = """
 pacman: sudo pacman -S python-pipx
 apt: sudo apt install pipx
+dnf: sudo dnf install pipx
 brew: brew install pipx
 nix: nix profile install nixpkgs#pipx
 Resmî: https://pipx.pypa.io/

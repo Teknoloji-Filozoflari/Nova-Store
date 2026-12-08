@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "syncthing"]
 install_notes = """
 pacman: sudo pacman -S syncthing
 apt: sudo apt install syncthing
+dnf: sudo dnf install syncthing
 brew: brew install syncthing
 nix: nix profile install nixpkgs#syncthing
 Resmî: https://syncthing.net/

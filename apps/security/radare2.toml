@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "radare2"]
 install_notes = """
 pacman: sudo pacman -S radare2
 apt: sudo apt install radare2
+dnf: sudo dnf install radare2
 brew: brew install radare2
 nix: nix profile install nixpkgs#radare2
 Resmî: https://www.radare.org/

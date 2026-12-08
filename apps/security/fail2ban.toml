@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "fail2ban"]
 install_notes = """
 pacman: sudo pacman -S fail2ban
 apt: sudo apt install fail2ban
+dnf: sudo dnf install fail2ban
 nix: nix profile install nixpkgs#fail2ban
 Resmî: https://github.com/fail2ban/fail2ban
 """

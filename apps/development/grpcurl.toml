@@ -11,6 +11,7 @@ privilege = "user"
 trust_class = "A"
 install_command = ["brew", "install", "grpcurl"]
 install_notes = """
+dnf: sudo dnf install grpcurl
 brew: brew install grpcurl
 nix: nix profile install nixpkgs#grpcurl
 Resmî: https://github.com/fullstorydev/grpcurl

@@ -7,6 +7,8 @@ has the package manager (see .github/workflows/packages.yml) and passed in
 with --available, one name per line.
 
 Usage:
+  python3 scripts/check_packages.py --manager aur
+      check every `AUR: paru -S NAME` line against the AUR RPC
   python3 scripts/check_packages.py --list pacman
       print "app_id<TAB>package" for every pacman name in the catalog
   python3 scripts/check_packages.py --manager pacman --available pacman.txt
@@ -36,11 +38,23 @@ ROOT = Path(__file__).resolve().parents[1]
 SKIP = {
     "sudo", "apt", "apt-get", "dnf", "pacman", "brew", "install", "-S", "-Sy",
     "-y", "--noconfirm", "--needed", "--cask", "nix", "profile", "/",
+    "paru", "yay",
 }
-NOTE_LINE = re.compile(r"^\s*(apt|dnf|pacman|brew|nix)\s*:\s*(.+)$", re.I)
+NOTE_LINE = re.compile(r"^\s*(apt|dnf|pacman|brew|nix|aur)\s*:\s*(.+)$", re.I)
+
+
+AUR_GIT = re.compile(r"aur\.archlinux\.org/([A-Za-z0-9@._+-]+?)\.git$")
 
 
 def names_from_argv(manager: str, argv: list[str]) -> list[str]:
+    if manager == "aur":
+        # `paru -S NAME` / `yay -S NAME` (first name after -S only: the rest of
+        # the line may be prose such as "veya yay -S NAME"), or a bootstrap
+        # `git clone https://aur.archlinux.org/NAME.git`.
+        if "-S" in argv:
+            rest = [a for a in argv[argv.index("-S") + 1 :] if not a.startswith("-")]
+            return rest[:1]
+        return [m.group(1) for a in argv if (m := AUR_GIT.search(a))][:1]
     if manager == "nix":
         return [a.split("#", 1)[1] for a in argv if a.startswith("nixpkgs#")]
     out = []
@@ -78,6 +92,32 @@ def catalog_names(manager: str) -> list[tuple[str, str]]:
     return found
 
 
+def suggest_missing(manager: str, available: set[str]) -> None:
+    """Apps that have no `manager` line yet, but whose package name on another
+    distro (or whose id) exists in `available`: print a ready-to-add note line."""
+    templates = {
+        "apt": "apt: sudo apt install {}",
+        "dnf": "dnf: sudo dnf install {}",
+        "pacman": "pacman: sudo pacman -S {}",
+    }
+    have = {a for a, _ in catalog_names(manager)}
+    other: dict[str, list[str]] = {}
+    for mgr in ("pacman", "apt", "dnf", "brew"):
+        if mgr == manager:
+            continue
+        for app_id, name in catalog_names(mgr):
+            other.setdefault(app_id, []).append(name)
+    for path in sorted((ROOT / "apps").glob("*/*.toml")):
+        with path.open("rb") as fh:
+            app = tomllib.load(fh)
+        if app["id"] in have or not app.get("install_method") or app["install_method"] == "manual":
+            continue
+        cands = other.get(app["id"], []) + [app["id"], app.get("executable", "")]
+        hit = next((c for c in dict.fromkeys(cands) if c and c in available), None)
+        if hit:
+            print(f"SUGGEST\t{app['id']}\t{templates[manager].format(hit)}")
+
+
 def aur_names(names: list[str]) -> set[str]:
     found: set[str] = set()
     for i in range(0, len(names), 100):
@@ -91,9 +131,10 @@ def aur_names(names: list[str]) -> set[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--list", metavar="MANAGER", help="print app id and package name pairs")
-    parser.add_argument("--manager", choices=["apt", "dnf", "pacman", "brew", "nix"])
+    parser.add_argument("--manager", choices=["apt", "dnf", "pacman", "brew", "nix", "aur"])
     parser.add_argument("--available", type=Path, help="file with existing package names, one per line")
     parser.add_argument("--suggest", action="store_true", help="print close matches for missing names")
+    parser.add_argument("--suggest-missing", action="store_true", help="print note lines for apps that lack this manager")
     parser.add_argument("--aur", action="store_true", help="for pacman: also say whether a missing name is in the AUR")
     args = parser.parse_args()
 
@@ -101,11 +142,18 @@ def main() -> int:
         for app_id, name in catalog_names(args.list):
             print(f"{app_id}\t{name}")
         return 0
-    if not (args.manager and args.available):
+    if args.manager == "aur" and not args.available:
+        # `AUR: paru -S NAME` lines: ask the AUR RPC whether NAME exists.
+        pairs = catalog_names("aur")
+        available = aur_names(sorted({n for _, n in pairs})) if pairs else set()
+    elif not (args.manager and args.available):
         parser.error("--manager and --available go together")
-
-    available = set(args.available.read_text(encoding="utf-8").split())
-    pairs = catalog_names(args.manager)
+    else:
+        available = set(args.available.read_text(encoding="utf-8").split())
+        pairs = catalog_names(args.manager)
+    if args.suggest_missing:
+        suggest_missing(args.manager, available)
+        return 0
     missing = [(a, n) for a, n in pairs if n not in available]
     in_aur: set[str] = set()
     if args.aur and missing:

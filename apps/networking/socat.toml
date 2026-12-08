@@ -13,6 +13,7 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "socat"]
 install_notes = """
 pacman: sudo pacman -S socat
 apt: sudo apt install socat
+dnf: sudo dnf install socat
 brew: brew install socat
 nix: nix profile install nixpkgs#socat
 """

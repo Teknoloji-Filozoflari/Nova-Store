@@ -13,5 +13,6 @@ install_command = ["sudo", "pacman", "-S", "--noconfirm", "bsd-games"]
 install_notes = """
 pacman: sudo pacman -S bsd-games
 apt: sudo apt install bsdgames
+dnf: sudo dnf install bsd-games
 Resmî: bsd-games paketi
 """
