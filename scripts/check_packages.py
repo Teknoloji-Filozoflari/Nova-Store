@@ -43,7 +43,18 @@ SKIP = {
 NOTE_LINE = re.compile(r"^\s*(apt|dnf|pacman|brew|nix|aur)\s*:\s*(.+)$", re.I)
 
 
+AUR_GIT = re.compile(r"aur\.archlinux\.org/([A-Za-z0-9@._+-]+?)\.git$")
+
+
 def names_from_argv(manager: str, argv: list[str]) -> list[str]:
+    if manager == "aur":
+        # `paru -S NAME` / `yay -S NAME` (first name after -S only: the rest of
+        # the line may be prose such as "veya yay -S NAME"), or a bootstrap
+        # `git clone https://aur.archlinux.org/NAME.git`.
+        if "-S" in argv:
+            rest = [a for a in argv[argv.index("-S") + 1 :] if not a.startswith("-")]
+            return rest[:1]
+        return [m.group(1) for a in argv if (m := AUR_GIT.search(a))][:1]
     if manager == "nix":
         return [a.split("#", 1)[1] for a in argv if a.startswith("nixpkgs#")]
     out = []
