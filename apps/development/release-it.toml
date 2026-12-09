@@ -1,0 +1,17 @@
+id = "release-it"
+name = "release-it"
+description = "Sürüm numarası, etiket ve paket yayınlamayı otomatikleştirir."
+category = "development"
+source = "https://github.com/release-it/release-it"
+license = "MIT"
+executable = "release-it"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "release-it"]
+install_notes = """
+brew: brew install release-it
+npm: npm install -g release-it
+Resmî: https://github.com/release-it/release-it
+"""

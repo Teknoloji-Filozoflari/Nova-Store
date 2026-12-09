@@ -1,0 +1,17 @@
+id = "lazyssh"
+name = "lazyssh"
+description = "SSH sunucularını yöneten terminal arayüzü."
+category = "networking"
+source = "https://github.com/Adembc/lazyssh"
+license = "Apache-2.0"
+executable = "lazyssh"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "lazyssh"]
+install_notes = """
+brew: brew install lazyssh
+nix: nix profile install nixpkgs#lazyssh
+Resmî: https://github.com/Adembc/lazyssh
+"""

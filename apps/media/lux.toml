@@ -1,0 +1,17 @@
+id = "lux"
+name = "lux"
+description = "Pek çok siteden video indiren hızlı komut satırı aracı."
+category = "media"
+source = "https://github.com/iawia002/lux"
+license = "MIT"
+executable = "lux"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "lux"]
+install_notes = """
+brew: brew install lux
+nix: nix profile install nixpkgs#lux
+Resmî: https://github.com/iawia002/lux
+"""

@@ -1,0 +1,17 @@
+id = "cronboard"
+name = "cronboard"
+description = "Cron görevlerini terminal panelinden yönetir."
+category = "system"
+source = "https://github.com/antoniorodr/cronboard"
+license = "Apache-2.0"
+executable = "cronboard"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "cronboard"]
+install_notes = """
+brew: brew install cronboard
+pipx: pipx install cronboard
+Resmî: https://github.com/antoniorodr/cronboard
+"""

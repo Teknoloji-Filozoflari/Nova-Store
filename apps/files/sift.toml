@@ -1,0 +1,16 @@
+id = "sift"
+name = "sift"
+description = "grep'e hızlı ve güçlü bir alternatif."
+category = "files"
+source = "https://github.com/svent/sift"
+license = "GPL-3.0"
+executable = "sift"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sift"]
+install_notes = """
+brew: brew install sift
+Resmî: https://github.com/svent/sift
+"""

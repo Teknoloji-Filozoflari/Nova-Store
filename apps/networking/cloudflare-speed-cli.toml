@@ -1,0 +1,18 @@
+id = "cloudflare-speed-cli"
+name = "cloudflare-speed-cli"
+description = "Cloudflare üzerinden internet hız testi yapar."
+category = "networking"
+source = "https://github.com/kavehtehrani/cloudflare-speed-cli"
+license = "GPL-3.0-only"
+executable = "cloudflare-speed-cli"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "cloudflare-speed-cli"]
+install_notes = """
+brew: brew install cloudflare-speed-cli
+cargo: cargo install --locked cloudflare-speed-cli
+nix: nix profile install nixpkgs#cloudflare-speed-cli
+Resmî: https://github.com/kavehtehrani/cloudflare-speed-cli
+"""

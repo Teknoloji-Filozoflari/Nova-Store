@@ -1,0 +1,16 @@
+id = "roapi"
+name = "roapi"
+description = "CSV, JSON ve Parquet dosyalarından kodsuz API sunar."
+category = "database"
+source = "https://github.com/roapi/roapi"
+license = "Apache-2.0"
+executable = "roapi"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "roapi"]
+install_notes = """
+brew: brew install roapi
+Resmî: https://github.com/roapi/roapi
+"""

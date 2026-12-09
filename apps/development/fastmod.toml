@@ -1,0 +1,18 @@
+id = "fastmod"
+name = "fastmod"
+description = "Kod tabanında etkileşimli toplu bul ve değiştir yapar."
+category = "development"
+source = "https://github.com/facebookincubator/fastmod"
+license = "Apache-2.0"
+executable = "fastmod"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "fastmod"]
+install_notes = """
+brew: brew install fastmod
+cargo: cargo install --locked fastmod
+nix: nix profile install nixpkgs#fastmod
+Resmî: https://github.com/facebookincubator/fastmod
+"""

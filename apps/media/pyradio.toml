@@ -1,0 +1,20 @@
+id = "pyradio"
+name = "pyradio"
+description = "Terminalde internet radyosu dinler."
+category = "media"
+source = "https://github.com/coderholic/pyradio"
+license = "MIT"
+executable = "pyradio"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "pyradio"]
+install_notes = """
+pipx: pipx install pyradio
+nix: nix profile install nixpkgs#pyradio
+Resmî: https://github.com/coderholic/pyradio
+"""

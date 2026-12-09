@@ -1,0 +1,15 @@
+id = "rclip"
+name = "rclip"
+description = "Görselleri yazdığın tarife göre yerelde arar."
+category = "media"
+source = "https://github.com/yurijmikhalevich/rclip"
+license = "MIT"
+executable = "rclip"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#rclip
+Resmî: https://github.com/yurijmikhalevich/rclip
+"""

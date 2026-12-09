@@ -1,0 +1,20 @@
+id = "sharing"
+name = "sharing"
+description = "Dosya ve klasörleri QR kod ile ağdaki cihazlarla paylaşır."
+category = "networking"
+source = "https://github.com/parvardegr/sharing"
+license = "MIT"
+executable = "sharing"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "easy-sharing"]
+install_notes = """
+npm: npm install -g easy-sharing
+nix: nix profile install nixpkgs#sharing
+Resmî: https://github.com/parvardegr/sharing
+"""

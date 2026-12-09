@@ -1,0 +1,16 @@
+id = "rsnapshot"
+name = "rsnapshot"
+description = "rsync ile anlık görüntü tarzında yedek alır."
+category = "files"
+source = "https://github.com/rsnapshot/rsnapshot"
+license = "GPL-2.0"
+executable = "rsnapshot"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "rsnapshot"]
+install_notes = """
+brew: brew install rsnapshot
+Resmî: https://github.com/rsnapshot/rsnapshot
+"""

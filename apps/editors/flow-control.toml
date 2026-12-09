@@ -1,0 +1,17 @@
+id = "flow-control"
+name = "flow-control"
+description = "Programcılar için hızlı terminal metin düzenleyicisi."
+category = "editors"
+source = "https://github.com/neurocyte/flow"
+license = "MIT"
+executable = "flow"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "flow-control"]
+install_notes = """
+brew: brew install flow-control
+nix: nix profile install nixpkgs#flow-control
+Resmî: https://github.com/neurocyte/flow
+"""

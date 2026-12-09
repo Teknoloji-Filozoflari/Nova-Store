@@ -1,0 +1,17 @@
+id = "bookokrat"
+name = "bookokrat"
+description = "EPUB ve PDF kitapları terminalde okur."
+category = "media"
+source = "https://github.com/bugzmanov/bookokrat"
+license = "AGPL-3.0-only"
+executable = "bookokrat"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "bookokrat"]
+install_notes = """
+brew: brew install bookokrat
+cargo: cargo install --locked bookokrat
+Resmî: https://github.com/bugzmanov/bookokrat
+"""

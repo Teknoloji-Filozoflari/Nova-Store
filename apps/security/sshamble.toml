@@ -1,0 +1,15 @@
+id = "sshamble"
+name = "sshamble"
+description = "SSH sunucularını güvenlik açıklarına karşı test eder."
+category = "security"
+source = "https://github.com/runZeroInc/sshamble"
+license = "BSD-2-Clause"
+executable = "sshamble"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#sshamble
+Resmî: https://github.com/runZeroInc/sshamble
+"""

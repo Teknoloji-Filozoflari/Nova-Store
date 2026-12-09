@@ -1,0 +1,17 @@
+id = "sshs"
+name = "sshs"
+description = "SSH ayarlarındaki sunuculara terminal arayüzünden bağlanır."
+category = "networking"
+source = "https://github.com/quantumsheep/sshs"
+license = "MIT"
+executable = "sshs"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sshs"]
+install_notes = """
+brew: brew install sshs
+nix: nix profile install nixpkgs#sshs
+Resmî: https://github.com/quantumsheep/sshs
+"""

@@ -1,0 +1,15 @@
+id = "ssh-chat"
+name = "ssh-chat"
+description = "SSH üzerinden çalışan sohbet sunucusu."
+category = "messaging"
+source = "https://github.com/shazow/ssh-chat"
+license = "MIT"
+executable = "ssh-chat"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#ssh-chat
+Resmî: https://github.com/shazow/ssh-chat
+"""

@@ -1,0 +1,15 @@
+id = "cliamp"
+name = "cliamp"
+description = "Winamp'tan esinlenen terminal müzik çalar."
+category = "media"
+source = "https://github.com/bjarneo/cliamp"
+license = "MIT"
+executable = "cliamp"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#cliamp
+Resmî: https://github.com/bjarneo/cliamp
+"""

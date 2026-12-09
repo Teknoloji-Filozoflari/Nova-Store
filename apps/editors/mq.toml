@@ -1,0 +1,16 @@
+id = "mq"
+name = "mq"
+description = "Markdown belgelerini jq tarzında sorgular."
+category = "editors"
+source = "https://github.com/harehare/mq"
+license = "MIT"
+executable = "mq"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "mq"]
+install_notes = """
+brew: brew install mq
+Resmî: https://github.com/harehare/mq
+"""

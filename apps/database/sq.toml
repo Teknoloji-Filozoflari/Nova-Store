@@ -1,0 +1,16 @@
+id = "sq"
+name = "sq"
+description = "Farklı veritabanları ve dosyalar üzerinde jq tarzı sorgu çalıştırır."
+category = "database"
+source = "https://github.com/neilotoole/sq"
+license = "MIT"
+executable = "sq"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sq"]
+install_notes = """
+brew: brew install sq
+Resmî: https://github.com/neilotoole/sq
+"""

@@ -1,0 +1,15 @@
+id = "sshm"
+name = "sshm"
+description = "SSH sunucularını yöneten şık terminal aracı."
+category = "networking"
+source = "https://github.com/Gu1llaum-3/sshm"
+license = "MIT"
+executable = "sshm"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#sshm
+Resmî: https://github.com/Gu1llaum-3/sshm
+"""

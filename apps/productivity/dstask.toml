@@ -1,0 +1,17 @@
+id = "dstask"
+name = "dstask"
+description = "Git ile eşitlenen terminal görev yöneticisi."
+category = "productivity"
+source = "https://github.com/naggie/dstask"
+license = "MIT"
+executable = "dstask"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "dstask"]
+install_notes = """
+brew: brew install dstask
+nix: nix profile install nixpkgs#dstask
+Resmî: https://github.com/naggie/dstask
+"""

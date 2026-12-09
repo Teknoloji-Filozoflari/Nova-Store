@@ -1,0 +1,19 @@
+id = "tgt"
+name = "tgt"
+description = "Telegram için terminal istemcisi."
+category = "messaging"
+source = "https://github.com/FedericoBruzzone/tgt"
+license = "Apache-2.0"
+executable = "tgt"
+install_method = "cargo"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["cargo", "install", "--locked", "tgt"]
+install_notes = """
+cargo: cargo install --locked tgt
+Resmî: https://github.com/FedericoBruzzone/tgt
+"""

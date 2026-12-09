@@ -1,0 +1,18 @@
+id = "bup"
+name = "bup"
+description = "Git paket biçimini kullanan verimli yedekleme sistemi."
+category = "files"
+source = "https://github.com/bup/bup"
+license = "GPL-2.0-or-later"
+executable = "bup"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "bup"]
+install_notes = """
+apt: sudo apt install bup
+brew: brew install bup
+nix: nix profile install nixpkgs#bup
+Resmî: https://github.com/bup/bup
+"""

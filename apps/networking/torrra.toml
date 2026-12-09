@@ -1,0 +1,17 @@
+id = "torrra"
+name = "torrra"
+description = "Terminalden torrent arayıp indirir."
+category = "networking"
+source = "https://github.com/stabldev/torrra"
+license = "MIT"
+executable = "torrra"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "torrra"]
+install_notes = """
+brew: brew install torrra
+pipx: pipx install torrra
+Resmî: https://github.com/stabldev/torrra
+"""

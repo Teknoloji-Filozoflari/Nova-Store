@@ -1,0 +1,15 @@
+id = "urlhunter"
+name = "urlhunter"
+description = "Kısaltılmış bağlantılarda açığa çıkmış URL'leri arar."
+category = "security"
+source = "https://github.com/utkusen/urlhunter"
+license = "MIT"
+executable = "urlhunter"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#urlhunter
+Resmî: https://github.com/utkusen/urlhunter
+"""

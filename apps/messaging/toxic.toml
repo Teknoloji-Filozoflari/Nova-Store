@@ -1,0 +1,16 @@
+id = "toxic"
+name = "toxic"
+description = "Tox ağı için terminal sohbet istemcisi."
+category = "messaging"
+source = "https://github.com/JFreegman/toxic"
+license = "GPL-3.0"
+executable = "toxic"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "toxic"]
+install_notes = """
+apt: sudo apt install toxic
+Resmî: https://github.com/JFreegman/toxic
+"""

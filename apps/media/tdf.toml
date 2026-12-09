@@ -1,0 +1,17 @@
+id = "tdf"
+name = "tdf"
+description = "PDF dosyalarını terminalde görüntüler."
+category = "media"
+source = "https://github.com/itsjunetime/tdf"
+license = "AGPL-3.0-only"
+executable = "tdf"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tdf"]
+install_notes = """
+brew: brew install tdf
+nix: nix profile install nixpkgs#tdf
+Resmî: https://github.com/itsjunetime/tdf
+"""

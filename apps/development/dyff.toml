@@ -1,0 +1,17 @@
+id = "dyff"
+name = "dyff"
+description = "YAML dosyaları arasındaki farkları anlamlı biçimde gösterir."
+category = "development"
+source = "https://github.com/homeport/dyff"
+license = "MIT"
+executable = "dyff"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "dyff"]
+install_notes = """
+brew: brew install dyff
+nix: nix profile install nixpkgs#dyff
+Resmî: https://github.com/homeport/dyff
+"""

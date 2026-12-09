@@ -1,0 +1,17 @@
+id = "gowall"
+name = "gowall"
+description = "Duvar kâğıtlarını seçtiğin renk temasına dönüştürür."
+category = "media"
+source = "https://github.com/Achno/gowall"
+license = "MIT"
+executable = "gowall"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gowall"]
+install_notes = """
+brew: brew install gowall
+nix: nix profile install nixpkgs#gowall
+Resmî: https://github.com/Achno/gowall
+"""

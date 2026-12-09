@@ -1,0 +1,17 @@
+id = "logdy"
+name = "logdy"
+description = "Günlükleri canlı olarak web arayüzünde izler."
+category = "development"
+source = "https://github.com/logdyhq/logdy-core"
+license = "Apache-2.0"
+executable = "logdy"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "logdy"]
+install_notes = """
+brew: brew install logdy
+nix: nix profile install nixpkgs#logdy
+Resmî: https://github.com/logdyhq/logdy-core
+"""

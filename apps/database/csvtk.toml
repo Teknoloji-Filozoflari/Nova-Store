@@ -1,0 +1,17 @@
+id = "csvtk"
+name = "csvtk"
+description = "CSV ve TSV dosyaları için hızlı araç takımı."
+category = "database"
+source = "https://github.com/shenwei356/csvtk"
+license = "MIT"
+executable = "csvtk"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "csvtk"]
+install_notes = """
+brew: brew install csvtk
+nix: nix profile install nixpkgs#csvtk
+Resmî: https://github.com/shenwei356/csvtk
+"""

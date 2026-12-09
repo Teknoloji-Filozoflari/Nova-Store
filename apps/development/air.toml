@@ -1,0 +1,15 @@
+id = "air"
+name = "air"
+description = "Go projelerinde dosya değişince uygulamayı otomatik yeniden başlatır."
+category = "development"
+source = "https://github.com/air-verse/air"
+license = "GPL-3.0-only"
+executable = "air"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#air
+Resmî: https://github.com/air-verse/air
+"""

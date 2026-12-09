@@ -1,0 +1,18 @@
+id = "xq"
+name = "xq"
+description = "XML ve HTML'i güzelleştirir ve içinden veri çeker."
+category = "database"
+source = "https://github.com/sibprogrammer/xq"
+license = "MIT"
+executable = "xq"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "xq"]
+install_notes = """
+apt: sudo apt install xq
+brew: brew install xq
+nix: nix profile install nixpkgs#xq-xml
+Resmî: https://github.com/sibprogrammer/xq
+"""

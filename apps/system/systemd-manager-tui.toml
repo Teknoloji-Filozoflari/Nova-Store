@@ -1,0 +1,20 @@
+id = "systemd-manager-tui"
+name = "systemd-manager-tui"
+description = "systemd servislerini terminal arayüzünden yönetir."
+category = "system"
+source = "https://github.com/matheus-git/systemd-manager-tui"
+license = "MIT"
+executable = "systemd-manager-tui"
+install_method = "cargo"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["cargo", "install", "--locked", "systemd-manager-tui"]
+install_notes = """
+cargo: cargo install --locked systemd-manager-tui
+nix: nix profile install nixpkgs#systemd-manager-tui
+Resmî: https://github.com/matheus-git/systemd-manager-tui
+"""

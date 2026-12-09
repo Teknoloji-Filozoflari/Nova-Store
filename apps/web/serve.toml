@@ -1,0 +1,20 @@
+id = "serve"
+name = "serve"
+description = "Bir klasörü tek komutla statik web sunucusu olarak yayınlar."
+category = "web"
+source = "https://github.com/vercel/serve"
+license = "MIT"
+executable = "serve"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "serve"]
+install_notes = """
+npm: npm install -g serve
+nix: nix profile install nixpkgs#serve
+Resmî: https://github.com/vercel/serve
+"""

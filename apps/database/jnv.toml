@@ -1,0 +1,18 @@
+id = "jnv"
+name = "jnv"
+description = "JSON verisini jq filtresiyle etkileşimli olarak süzer."
+category = "database"
+source = "https://github.com/ynqa/jnv"
+license = "MIT"
+executable = "jnv"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "jnv"]
+install_notes = """
+brew: brew install jnv
+cargo: cargo install --locked jnv
+nix: nix profile install nixpkgs#jnv
+Resmî: https://github.com/ynqa/jnv
+"""

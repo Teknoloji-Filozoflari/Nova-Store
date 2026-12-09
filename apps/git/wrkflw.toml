@@ -1,0 +1,18 @@
+id = "wrkflw"
+name = "wrkflw"
+description = "GitHub Actions iş akışlarını yerelde doğrular ve çalıştırır."
+category = "git"
+source = "https://github.com/bahdotsh/wrkflw"
+license = "MIT"
+executable = "wrkflw"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "wrkflw"]
+install_notes = """
+brew: brew install wrkflw
+cargo: cargo install --locked wrkflw
+nix: nix profile install nixpkgs#wrkflw
+Resmî: https://github.com/bahdotsh/wrkflw
+"""

@@ -1,0 +1,16 @@
+id = "lftp"
+name = "lftp"
+description = "FTP, SFTP ve HTTP için gelişmiş dosya aktarım istemcisi."
+category = "networking"
+source = "https://github.com/lavv17/lftp"
+license = "GPL-3.0"
+executable = "lftp"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "lftp"]
+install_notes = """
+brew: brew install lftp
+Resmî: https://github.com/lavv17/lftp
+"""

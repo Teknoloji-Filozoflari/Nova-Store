@@ -1,0 +1,17 @@
+id = "jira-cli"
+name = "jira-cli"
+description = "Jira kayıtlarını terminalden listeler, açar ve günceller."
+category = "productivity"
+source = "https://github.com/ankitpokhrel/jira-cli"
+license = "MIT"
+executable = "jira"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "jira-cli"]
+install_notes = """
+brew: brew install jira-cli
+nix: nix profile install nixpkgs#jira-cli-go
+Resmî: https://github.com/ankitpokhrel/jira-cli
+"""

@@ -1,0 +1,18 @@
+id = "ttyplot"
+name = "ttyplot"
+description = "Gelen verilerden terminalde canlı grafik çizer."
+category = "panels"
+source = "https://github.com/tenox7/ttyplot"
+license = "Apache-2.0"
+executable = "ttyplot"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ttyplot"]
+install_notes = """
+apt: sudo apt install ttyplot
+brew: brew install ttyplot
+nix: nix profile install nixpkgs#ttyplot
+Resmî: https://github.com/tenox7/ttyplot
+"""

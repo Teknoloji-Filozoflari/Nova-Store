@@ -1,0 +1,18 @@
+id = "gron"
+name = "gron"
+description = "JSON'u satır satır yazarak grep ile aranabilir hâle getirir."
+category = "database"
+source = "https://github.com/tomnomnom/gron"
+license = "MIT"
+executable = "gron"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gron"]
+install_notes = """
+apt: sudo apt install gron
+brew: brew install gron
+nix: nix profile install nixpkgs#gron
+Resmî: https://github.com/tomnomnom/gron
+"""

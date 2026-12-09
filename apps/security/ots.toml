@@ -1,0 +1,16 @@
+id = "ots"
+name = "ots"
+description = "Şifreli sırları tek kullanımlık bağlantıyla paylaşır."
+category = "security"
+source = "https://github.com/sniptt-official/ots"
+license = "Apache-2.0"
+executable = "ots"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ots"]
+install_notes = """
+brew: brew install ots
+Resmî: https://github.com/sniptt-official/ots
+"""

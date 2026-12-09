@@ -1,0 +1,16 @@
+id = "darkhttpd"
+name = "darkhttpd"
+description = "Tek dosyalık küçük statik web sunucusu."
+category = "web"
+source = "https://github.com/emikulic/darkhttpd"
+license = "ISC"
+executable = "darkhttpd"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "darkhttpd"]
+install_notes = """
+brew: brew install darkhttpd
+Resmî: https://github.com/emikulic/darkhttpd
+"""

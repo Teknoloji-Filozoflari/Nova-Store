@@ -1,0 +1,17 @@
+id = "wuzz"
+name = "wuzz"
+description = "HTTP isteklerini etkileşimli olarak hazırlayıp incelemeye yarar."
+category = "networking"
+source = "https://github.com/asciimoo/wuzz"
+license = "AGPL-3.0-only"
+executable = "wuzz"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "wuzz"]
+install_notes = """
+apt: sudo apt install wuzz
+nix: nix profile install nixpkgs#wuzz
+Resmî: https://github.com/asciimoo/wuzz
+"""

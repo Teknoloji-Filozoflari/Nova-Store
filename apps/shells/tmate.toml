@@ -1,0 +1,17 @@
+id = "tmate"
+name = "tmate"
+description = "Terminal oturumunu anında başkalarıyla paylaşır."
+category = "shells"
+source = "https://github.com/tmate-io/tmate"
+license = "MIT"
+executable = "tmate"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tmate"]
+install_notes = """
+brew: brew install tmate
+nix: nix profile install nixpkgs#tmate
+Resmî: https://github.com/tmate-io/tmate
+"""

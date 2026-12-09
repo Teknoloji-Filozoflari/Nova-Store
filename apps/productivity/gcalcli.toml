@@ -1,0 +1,19 @@
+id = "gcalcli"
+name = "gcalcli"
+description = "Google Takvim'i terminalden görüntüler ve düzenler."
+category = "productivity"
+source = "https://github.com/insanum/gcalcli"
+license = "MIT"
+executable = "gcalcli"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gcalcli"]
+install_notes = """
+apt: sudo apt install gcalcli
+brew: brew install gcalcli
+pipx: pipx install gcalcli
+nix: nix profile install nixpkgs#gcalcli
+Resmî: https://github.com/insanum/gcalcli
+"""

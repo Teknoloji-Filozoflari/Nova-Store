@@ -1,0 +1,17 @@
+id = "bob"
+name = "bob"
+description = "Neovim sürümlerini kurar ve aralarında geçiş yapar."
+category = "editors"
+source = "https://github.com/MordechaiHadad/bob"
+license = "MIT"
+executable = "bob"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "bob"]
+install_notes = """
+brew: brew install bob
+nix: nix profile install nixpkgs#bob-nvim
+Resmî: https://github.com/MordechaiHadad/bob
+"""

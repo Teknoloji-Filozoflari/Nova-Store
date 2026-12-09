@@ -1,0 +1,19 @@
+id = "kalker"
+name = "kalker"
+description = "Matematik sözdizimli bilimsel hesap makinesi."
+category = "daily"
+source = "https://github.com/PaddiM8/kalker"
+license = "MIT"
+executable = "kalker"
+install_method = "cargo"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["cargo", "install", "--locked", "kalker"]
+install_notes = """
+cargo: cargo install --locked kalker
+Resmî: https://github.com/PaddiM8/kalker
+"""

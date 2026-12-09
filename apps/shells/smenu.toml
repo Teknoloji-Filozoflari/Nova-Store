@@ -1,0 +1,18 @@
+id = "smenu"
+name = "smenu"
+description = "Betiklerde kullanılabilecek etkileşimli terminal menüsü oluşturur."
+category = "shells"
+source = "https://github.com/p-gen/smenu"
+license = "MPL-2.0"
+executable = "smenu"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "smenu"]
+install_notes = """
+apt: sudo apt install smenu
+brew: brew install smenu
+nix: nix profile install nixpkgs#smenu
+Resmî: https://github.com/p-gen/smenu
+"""

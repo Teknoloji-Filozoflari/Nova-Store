@@ -1,0 +1,16 @@
+id = "shellspec"
+name = "shellspec"
+description = "Kabuk betikleri için BDD test çatısı."
+category = "development"
+source = "https://github.com/shellspec/shellspec"
+license = "MIT"
+executable = "shellspec"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "shellspec"]
+install_notes = """
+brew: brew install shellspec
+Resmî: https://github.com/shellspec/shellspec
+"""

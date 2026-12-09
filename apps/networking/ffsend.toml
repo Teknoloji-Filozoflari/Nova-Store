@@ -1,0 +1,16 @@
+id = "ffsend"
+name = "ffsend"
+description = "Dosyaları uçtan uca şifreli bağlantıyla paylaşır."
+category = "networking"
+source = "https://github.com/timvisee/ffsend"
+license = "GPL-3.0"
+executable = "ffsend"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ffsend"]
+install_notes = """
+brew: brew install ffsend
+Resmî: https://github.com/timvisee/ffsend
+"""

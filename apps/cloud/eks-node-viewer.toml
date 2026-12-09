@@ -1,0 +1,15 @@
+id = "eks-node-viewer"
+name = "eks-node-viewer"
+description = "EKS kümesindeki düğümlerin kullanımını görselleştirir."
+category = "cloud"
+source = "https://github.com/awslabs/eks-node-viewer"
+license = "Apache-2.0"
+executable = "eks-node-viewer"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#eks-node-viewer
+Resmî: https://github.com/awslabs/eks-node-viewer
+"""

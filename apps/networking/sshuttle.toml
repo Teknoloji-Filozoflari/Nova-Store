@@ -1,0 +1,18 @@
+id = "sshuttle"
+name = "sshuttle"
+description = "SSH bağlantısı üzerinden basit bir VPN gibi trafik yönlendirir."
+category = "networking"
+source = "https://github.com/sshuttle/sshuttle"
+license = "LGPL-2.1-or-later"
+executable = "sshuttle"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sshuttle"]
+install_notes = """
+apt: sudo apt install sshuttle
+brew: brew install sshuttle
+nix: nix profile install nixpkgs#sshuttle
+Resmî: https://github.com/sshuttle/sshuttle
+"""

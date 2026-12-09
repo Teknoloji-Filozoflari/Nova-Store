@@ -1,0 +1,18 @@
+id = "bats"
+name = "bats-core"
+description = "Bash betikleri için test çatısı."
+category = "development"
+source = "https://github.com/bats-core/bats-core"
+license = "MIT"
+executable = "bats"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "bats-core"]
+install_notes = """
+apt: sudo apt install bats
+brew: brew install bats-core
+nix: nix profile install nixpkgs#bats
+Resmî: https://github.com/bats-core/bats-core
+"""

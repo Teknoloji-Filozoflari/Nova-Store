@@ -1,0 +1,17 @@
+id = "ttyd"
+name = "ttyd"
+description = "Terminalini web tarayıcısı üzerinden paylaşır."
+category = "networking"
+source = "https://github.com/tsl0922/ttyd"
+license = "MIT"
+executable = "ttyd"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ttyd"]
+install_notes = """
+brew: brew install ttyd
+nix: nix profile install nixpkgs#ttyd
+Resmî: https://github.com/tsl0922/ttyd
+"""

@@ -1,0 +1,20 @@
+id = "socialscan"
+name = "socialscan"
+description = "Bir kullanıcı adı veya e-postanın sitelerde kayıtlı olup olmadığını kontrol eder."
+category = "security"
+source = "https://github.com/iojw/socialscan"
+license = "MPL-2.0"
+executable = "socialscan"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "socialscan"]
+install_notes = """
+pipx: pipx install socialscan
+nix: nix profile install nixpkgs#socialscan
+Resmî: https://github.com/iojw/socialscan
+"""

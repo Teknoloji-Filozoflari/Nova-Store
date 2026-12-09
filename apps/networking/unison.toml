@@ -1,0 +1,16 @@
+id = "unison"
+name = "unison"
+description = "İki klasörü iki yönlü eşitleyen dosya eşitleme aracı."
+category = "networking"
+source = "https://github.com/bcpierce00/unison"
+license = "GPL-3.0"
+executable = "unison"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "unison"]
+install_notes = """
+brew: brew install unison
+Resmî: https://github.com/bcpierce00/unison
+"""

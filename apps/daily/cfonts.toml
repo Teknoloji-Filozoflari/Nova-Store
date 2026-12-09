@@ -1,0 +1,18 @@
+id = "cfonts"
+name = "cfonts"
+description = "Terminalde büyük ve renkli yazılar üretir."
+category = "daily"
+source = "https://github.com/dominikwilkowski/cfonts"
+license = "GPL-3.0-or-later"
+executable = "cfonts"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "cfonts"]
+install_notes = """
+brew: brew install cfonts
+cargo: cargo install --locked cfonts
+nix: nix profile install nixpkgs#cfonts
+Resmî: https://github.com/dominikwilkowski/cfonts
+"""

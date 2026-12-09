@@ -1,0 +1,17 @@
+id = "shallow-backup"
+name = "shallow-backup"
+description = "Ayar dosyalarını ve paket listelerini git ile yedekler."
+category = "files"
+source = "https://github.com/alichtman/shallow-backup"
+license = "MIT"
+executable = "shallow-backup"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "shallow-backup"]
+install_notes = """
+brew: brew install shallow-backup
+pipx: pipx install shallow-backup
+Resmî: https://github.com/alichtman/shallow-backup
+"""

@@ -1,0 +1,15 @@
+id = "surge"
+name = "surge"
+description = "Hızlı terminal indirme yöneticisi."
+category = "networking"
+source = "https://github.com/SurgeDM/Surge"
+license = "MIT"
+executable = "surge"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#surge-downloader
+Resmî: https://github.com/SurgeDM/Surge
+"""

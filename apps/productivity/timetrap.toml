@@ -1,0 +1,15 @@
+id = "timetrap"
+name = "timetrap"
+description = "Komut satırından çalışma süresi takibi yapar."
+category = "productivity"
+source = "https://github.com/samg/timetrap"
+license = "MIT"
+executable = "t"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#timetrap
+Resmî: https://github.com/samg/timetrap
+"""

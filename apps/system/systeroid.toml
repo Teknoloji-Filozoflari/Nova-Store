@@ -1,0 +1,20 @@
+id = "systeroid"
+name = "systeroid"
+description = "sysctl ayarlarını terminal arayüzüyle inceler ve değiştirir."
+category = "system"
+source = "https://github.com/orhun/systeroid"
+license = "Apache-2.0 OR MIT"
+executable = "systeroid"
+install_method = "cargo"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["cargo", "install", "--locked", "systeroid"]
+install_notes = """
+cargo: cargo install --locked systeroid
+nix: nix profile install nixpkgs#systeroid
+Resmî: https://github.com/orhun/systeroid
+"""

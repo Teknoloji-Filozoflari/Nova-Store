@@ -1,0 +1,18 @@
+id = "sshx"
+name = "sshx"
+description = "Terminali web üzerinden başkalarıyla canlı ve ortak kullanır."
+category = "networking"
+source = "https://github.com/ekzhang/sshx"
+license = "MIT"
+executable = "sshx"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sshx"]
+install_notes = """
+brew: brew install sshx
+cargo: cargo install --locked sshx
+nix: nix profile install nixpkgs#sshx
+Resmî: https://github.com/ekzhang/sshx
+"""

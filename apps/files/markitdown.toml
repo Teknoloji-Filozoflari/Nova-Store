@@ -1,0 +1,20 @@
+id = "markitdown"
+name = "markitdown"
+description = "PDF, Word, Excel ve PowerPoint gibi belgeleri Markdown'a dönüştürür."
+category = "files"
+source = "https://github.com/microsoft/markitdown"
+license = "MIT"
+executable = "markitdown"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "markitdown[all]"]
+install_notes = """
+pipx: pipx install markitdown[all]
+nix: nix profile install nixpkgs#markitdown
+Resmî: https://github.com/microsoft/markitdown
+"""

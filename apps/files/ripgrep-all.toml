@@ -1,0 +1,18 @@
+id = "ripgrep-all"
+name = "ripgrep-all"
+description = "ripgrep'i PDF, e-kitap, Office belgesi ve arşivlerin içinde de arattırır."
+category = "files"
+source = "https://github.com/phiresky/ripgrep-all"
+license = "AGPL-3.0-or-later"
+executable = "rga"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ripgrep-all"]
+install_notes = """
+brew: brew install ripgrep-all
+cargo: cargo install --locked ripgrep-all
+nix: nix profile install nixpkgs#ripgrep-all
+Resmî: https://github.com/phiresky/ripgrep-all
+"""

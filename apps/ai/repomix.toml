@@ -1,0 +1,20 @@
+id = "repomix"
+name = "repomix"
+description = "Bir kod deposunu yapay zekâya verilecek tek bir dosyada toplar."
+category = "ai"
+source = "https://github.com/yamadashy/repomix"
+license = "MIT"
+executable = "repomix"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "repomix"]
+install_notes = """
+npm: npm install -g repomix
+nix: nix profile install nixpkgs#repomix
+Resmî: https://github.com/yamadashy/repomix
+"""

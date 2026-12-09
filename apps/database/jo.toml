@@ -1,0 +1,18 @@
+id = "jo"
+name = "jo"
+description = "Kabuktan kolayca JSON çıktısı üretir."
+category = "database"
+source = "https://github.com/jpmens/jo"
+license = "GPL-2.0-or-later"
+executable = "jo"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "jo"]
+install_notes = """
+apt: sudo apt install jo
+brew: brew install jo
+nix: nix profile install nixpkgs#jo
+Resmî: https://github.com/jpmens/jo
+"""

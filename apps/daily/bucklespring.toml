@@ -1,0 +1,17 @@
+id = "bucklespring"
+name = "bucklespring"
+description = "Klavyene eski IBM klavye sesi ekler."
+category = "daily"
+source = "https://github.com/zevv/bucklespring"
+license = "GPL-2.0-only"
+executable = "buckle"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "bucklespring"]
+install_notes = """
+apt: sudo apt install bucklespring
+nix: nix profile install nixpkgs#bucklespring
+Resmî: https://github.com/zevv/bucklespring
+"""

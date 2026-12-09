@@ -1,0 +1,19 @@
+id = "vivid"
+name = "vivid"
+description = "Temalı LS_COLORS renk ayarları üretir."
+category = "files"
+source = "https://github.com/sharkdp/vivid"
+license = "Apache-2.0 OR MIT"
+executable = "vivid"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "vivid"]
+install_notes = """
+apt: sudo apt install vivid
+brew: brew install vivid
+cargo: cargo install --locked vivid
+nix: nix profile install nixpkgs#vivid
+Resmî: https://github.com/sharkdp/vivid
+"""

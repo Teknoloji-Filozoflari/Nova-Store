@@ -1,0 +1,18 @@
+id = "gojq"
+name = "gojq"
+description = "Go ile yazılmış jq uyarlaması."
+category = "database"
+source = "https://github.com/itchyny/gojq"
+license = "MIT"
+executable = "gojq"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gojq"]
+install_notes = """
+apt: sudo apt install gojq
+brew: brew install gojq
+nix: nix profile install nixpkgs#gojq
+Resmî: https://github.com/itchyny/gojq
+"""

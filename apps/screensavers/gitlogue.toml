@@ -1,0 +1,18 @@
+id = "gitlogue"
+name = "gitlogue"
+description = "Git commit geçmişini terminalde yazılıyormuş gibi canlandırır."
+category = "screensavers"
+source = "https://github.com/unhappychoice/gitlogue"
+license = "ISC"
+executable = "gitlogue"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gitlogue"]
+install_notes = """
+brew: brew install gitlogue
+cargo: cargo install --locked gitlogue
+nix: nix profile install nixpkgs#gitlogue
+Resmî: https://github.com/unhappychoice/gitlogue
+"""

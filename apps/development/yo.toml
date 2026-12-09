@@ -1,0 +1,18 @@
+id = "yo"
+name = "yo"
+description = "Yeoman şablonlarıyla yeni proje oluşturur."
+category = "development"
+source = "https://github.com/yeoman/yo"
+license = "BSD-2-Clause"
+executable = "yo"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "yo"]
+install_notes = """
+brew: brew install yo
+npm: npm install -g yo
+nix: nix profile install nixpkgs#yo
+Resmî: https://github.com/yeoman/yo
+"""

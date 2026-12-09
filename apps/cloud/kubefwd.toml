@@ -1,0 +1,16 @@
+id = "kubefwd"
+name = "kubefwd"
+description = "Kubernetes servislerini toplu olarak yerel makineye yönlendirir."
+category = "cloud"
+source = "https://github.com/txn2/kubefwd"
+license = "Apache-2.0"
+executable = "kubefwd"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kubefwd"]
+install_notes = """
+brew: brew install kubefwd
+Resmî: https://github.com/txn2/kubefwd
+"""

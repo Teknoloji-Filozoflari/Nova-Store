@@ -1,0 +1,15 @@
+id = "quickemu"
+name = "quickemu"
+description = "Windows, macOS ve Linux sanal makinelerini tek komutla indirip çalıştırır."
+category = "containers"
+source = "https://github.com/quickemu-project/quickemu"
+license = "MIT"
+executable = "quickemu"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#quickemu
+Resmî: https://github.com/quickemu-project/quickemu
+"""

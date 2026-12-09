@@ -1,0 +1,16 @@
+id = "zrok"
+name = "zrok"
+description = "Yerel servisleri ve dosyaları güvenli biçimde internete açar."
+category = "networking"
+source = "https://github.com/openziti/zrok"
+license = "Apache-2.0"
+executable = "zrok"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "zrok"]
+install_notes = """
+brew: brew install zrok
+Resmî: https://github.com/openziti/zrok
+"""

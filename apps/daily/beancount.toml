@@ -1,0 +1,18 @@
+id = "beancount"
+name = "beancount"
+description = "Düz metin dosyalarıyla çift taraflı muhasebe tutar."
+category = "daily"
+source = "https://github.com/beancount/beancount"
+license = "GPL-2.0-only"
+executable = "bean-check"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "beancount"]
+install_notes = """
+brew: brew install beancount
+pipx: pipx install beancount
+nix: nix profile install nixpkgs#beancount
+Resmî: https://github.com/beancount/beancount
+"""

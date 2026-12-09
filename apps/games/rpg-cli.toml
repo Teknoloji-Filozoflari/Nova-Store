@@ -1,0 +1,17 @@
+id = "rpg-cli"
+name = "rpg-cli"
+description = "Dosya sistemini zindana çeviren terminal RPG oyunu."
+category = "games"
+source = "https://github.com/facundoolano/rpg-cli"
+license = "MIT"
+executable = "rpg-cli"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "rpg-cli"]
+install_notes = """
+brew: brew install rpg-cli
+nix: nix profile install nixpkgs#rpg-cli
+Resmî: https://github.com/facundoolano/rpg-cli
+"""

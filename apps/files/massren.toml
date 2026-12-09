@@ -1,0 +1,17 @@
+id = "massren"
+name = "massren"
+description = "Çok sayıda dosyayı metin düzenleyicinde yeniden adlandırır."
+category = "files"
+source = "https://github.com/laurent22/massren"
+license = "MIT"
+executable = "massren"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "massren"]
+install_notes = """
+brew: brew install massren
+nix: nix profile install nixpkgs#massren
+Resmî: https://github.com/laurent22/massren
+"""

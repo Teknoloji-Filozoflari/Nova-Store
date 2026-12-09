@@ -1,0 +1,18 @@
+id = "jid"
+name = "jid"
+description = "JSON içinde etkileşimli olarak adım adım gezinmeyi sağlar."
+category = "database"
+source = "https://github.com/simeji/jid"
+license = "MIT"
+executable = "jid"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "jid"]
+install_notes = """
+apt: sudo apt install jid
+brew: brew install jid
+nix: nix profile install nixpkgs#jid
+Resmî: https://github.com/simeji/jid
+"""

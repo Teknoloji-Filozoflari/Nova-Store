@@ -1,0 +1,15 @@
+id = "mop"
+name = "mop"
+description = "Borsa verilerini terminalde canlı izler."
+category = "daily"
+source = "https://github.com/mop-tracker/mop"
+license = "MIT"
+executable = "mop"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#mop
+Resmî: https://github.com/mop-tracker/mop
+"""

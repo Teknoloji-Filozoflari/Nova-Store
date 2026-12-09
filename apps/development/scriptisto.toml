@@ -1,0 +1,18 @@
+id = "scriptisto"
+name = "scriptisto"
+description = "Derlenen dillerle de shebang betikleri yazmayı sağlar."
+category = "development"
+source = "https://github.com/igor-petruk/scriptisto"
+license = "Apache-2.0"
+executable = "scriptisto"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "scriptisto"]
+install_notes = """
+brew: brew install scriptisto
+cargo: cargo install --locked scriptisto
+nix: nix profile install nixpkgs#scriptisto
+Resmî: https://github.com/igor-petruk/scriptisto
+"""
