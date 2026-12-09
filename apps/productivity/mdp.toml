@@ -1,0 +1,18 @@
+id = "mdp"
+name = "mdp"
+description = "Markdown dosyasından terminalde sunum yapar."
+category = "productivity"
+source = "https://github.com/visit1985/mdp"
+license = "GPL-3.0"
+executable = "mdp"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "mdp"]
+install_notes = """
+apt: sudo apt install mdp
+brew: brew install mdp
+nix: nix profile install nixpkgs#mdp
+Resmî: https://github.com/visit1985/mdp
+"""

@@ -1,0 +1,16 @@
+id = "vet"
+name = "vet"
+description = "Açık kaynak bağımlılıklarını zararlı paketlere karşı denetler."
+category = "security"
+source = "https://github.com/safedep/vet"
+license = "Apache-2.0"
+executable = "vet"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "vet"]
+install_notes = """
+brew: brew install vet
+Resmî: https://github.com/safedep/vet
+"""

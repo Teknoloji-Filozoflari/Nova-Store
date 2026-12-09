@@ -1,0 +1,17 @@
+id = "clipboard"
+name = "clipboard"
+description = "Terminalden kopyala, kes ve yapıştır yapan pano yöneticisi."
+category = "daily"
+source = "https://github.com/Slackadays/Clipboard"
+license = "GPL-3.0-only"
+executable = "cb"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "clipboard"]
+install_notes = """
+brew: brew install clipboard
+nix: nix profile install nixpkgs#clipboard-jh
+Resmî: https://github.com/Slackadays/Clipboard
+"""

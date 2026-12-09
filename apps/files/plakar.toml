@@ -1,0 +1,16 @@
+id = "plakar"
+name = "plakar"
+description = "Şifreli ve tekilleştirilmiş yedekleme aracı."
+category = "files"
+source = "https://github.com/PlakarKorp/plakar"
+license = "ISC"
+executable = "plakar"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "plakar"]
+install_notes = """
+brew: brew install plakar
+Resmî: https://github.com/PlakarKorp/plakar
+"""

@@ -1,0 +1,16 @@
+id = "ov"
+name = "ov"
+description = "Özellikli terminal metin görüntüleyici ve sayfalayıcı."
+category = "files"
+source = "https://github.com/noborus/ov"
+license = "MIT"
+executable = "ov"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ov"]
+install_notes = """
+brew: brew install ov
+Resmî: https://github.com/noborus/ov
+"""

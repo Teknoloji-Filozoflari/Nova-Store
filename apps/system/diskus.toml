@@ -1,0 +1,18 @@
+id = "diskus"
+name = "diskus"
+description = "du -sh'ye hızlı ve sade bir alternatif."
+category = "system"
+source = "https://github.com/sharkdp/diskus"
+license = "Apache-2.0 OR MIT"
+executable = "diskus"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "diskus"]
+install_notes = """
+brew: brew install diskus
+cargo: cargo install --locked diskus
+nix: nix profile install nixpkgs#diskus
+Resmî: https://github.com/sharkdp/diskus
+"""

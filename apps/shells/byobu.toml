@@ -1,0 +1,16 @@
+id = "byobu"
+name = "byobu"
+description = "tmux veya screen üzerine kolaylıklar ekleyen terminal çoklayıcı."
+category = "shells"
+source = "https://github.com/dustinkirkland/byobu"
+license = "GPL-3.0"
+executable = "byobu"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "byobu"]
+install_notes = """
+brew: brew install byobu
+Resmî: https://github.com/dustinkirkland/byobu
+"""

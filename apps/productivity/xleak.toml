@@ -1,0 +1,18 @@
+id = "xleak"
+name = "xleak"
+description = "Excel dosyalarını terminalde görüntüler."
+category = "productivity"
+source = "https://github.com/bgreenwell/xleak"
+license = "MIT"
+executable = "xleak"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "xleak"]
+install_notes = """
+brew: brew install xleak
+cargo: cargo install --locked xleak
+nix: nix profile install nixpkgs#xleak
+Resmî: https://github.com/bgreenwell/xleak
+"""

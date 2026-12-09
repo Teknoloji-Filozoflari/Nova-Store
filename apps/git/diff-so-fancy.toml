@@ -1,0 +1,17 @@
+id = "diff-so-fancy"
+name = "diff-so-fancy"
+description = "Git diff çıktısını daha okunaklı ve renkli gösterir."
+category = "git"
+source = "https://github.com/so-fancy/diff-so-fancy"
+license = "MIT"
+executable = "diff-so-fancy"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "diff-so-fancy"]
+install_notes = """
+brew: brew install diff-so-fancy
+nix: nix profile install nixpkgs#diff-so-fancy
+Resmî: https://github.com/so-fancy/diff-so-fancy
+"""

@@ -1,0 +1,18 @@
+id = "reflex"
+name = "reflex"
+description = "Dosyalar değişince istediğin komutu çalıştırır."
+category = "development"
+source = "https://github.com/cespare/reflex"
+license = "MIT"
+executable = "reflex"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "reflex"]
+install_notes = """
+apt: sudo apt install reflex
+brew: brew install reflex
+nix: nix profile install nixpkgs#reflex
+Resmî: https://github.com/cespare/reflex
+"""

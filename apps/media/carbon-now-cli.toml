@@ -1,0 +1,20 @@
+id = "carbon-now-cli"
+name = "carbon-now-cli"
+description = "Kod parçalarından şık görseller üretir."
+category = "media"
+source = "https://github.com/mixn/carbon-now-cli"
+license = "MIT"
+executable = "carbon-now"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "carbon-now-cli"]
+install_notes = """
+npm: npm install -g carbon-now-cli
+nix: nix profile install nixpkgs#carbon-now-cli
+Resmî: https://github.com/mixn/carbon-now-cli
+"""

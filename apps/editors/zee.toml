@@ -1,0 +1,15 @@
+id = "zee"
+name = "zee"
+description = "Rust ile yazılmış modern terminal metin düzenleyicisi."
+category = "editors"
+source = "https://github.com/zee-editor/zee"
+license = "MIT"
+executable = "zee"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#zee
+Resmî: https://github.com/zee-editor/zee
+"""

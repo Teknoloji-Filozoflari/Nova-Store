@@ -1,0 +1,15 @@
+id = "colorls"
+name = "colorls"
+description = "ls çıktısını renk ve simgelerle süsler."
+category = "files"
+source = "https://github.com/athityakumar/colorls"
+license = "MIT"
+executable = "colorls"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#colorls
+Resmî: https://github.com/athityakumar/colorls
+"""

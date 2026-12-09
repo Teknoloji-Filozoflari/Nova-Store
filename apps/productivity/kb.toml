@@ -1,0 +1,20 @@
+id = "kb"
+name = "kb"
+description = "Terminalde küçük bir bilgi bankası tutar."
+category = "productivity"
+source = "https://github.com/gnebbia/kb"
+license = "GPL-3.0-or-later"
+executable = "kb"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "kb-manager"]
+install_notes = """
+pipx: pipx install kb-manager
+nix: nix profile install nixpkgs#kb
+Resmî: https://github.com/gnebbia/kb
+"""

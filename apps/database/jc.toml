@@ -1,0 +1,18 @@
+id = "jc"
+name = "jc"
+description = "Yaygın komutların çıktısını JSON'a çevirir."
+category = "database"
+source = "https://github.com/kellyjonbrazil/jc"
+license = "MIT"
+executable = "jc"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "jc"]
+install_notes = """
+apt: sudo apt install jc
+brew: brew install jc
+nix: nix profile install nixpkgs#jc
+Resmî: https://github.com/kellyjonbrazil/jc
+"""

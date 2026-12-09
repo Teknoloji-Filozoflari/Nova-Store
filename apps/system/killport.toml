@@ -1,0 +1,18 @@
+id = "killport"
+name = "killport"
+description = "Belirli bir portu kullanan süreci sonlandırır."
+category = "system"
+source = "https://github.com/jkfran/killport"
+license = "MIT"
+executable = "killport"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "killport"]
+install_notes = """
+brew: brew install killport
+cargo: cargo install --locked killport
+nix: nix profile install nixpkgs#killport
+Resmî: https://github.com/jkfran/killport
+"""

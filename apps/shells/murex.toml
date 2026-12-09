@@ -1,0 +1,16 @@
+id = "murex"
+name = "murex"
+description = "Yapısal veriyi anlayan akıllı bir kabuk."
+category = "shells"
+source = "https://github.com/lmorg/murex"
+license = "GPL-2.0"
+executable = "murex"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "murex"]
+install_notes = """
+brew: brew install murex
+Resmî: https://github.com/lmorg/murex
+"""

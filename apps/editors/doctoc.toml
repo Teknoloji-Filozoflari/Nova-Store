@@ -1,0 +1,20 @@
+id = "doctoc"
+name = "doctoc"
+description = "Markdown dosyalarına otomatik içindekiler tablosu ekler."
+category = "editors"
+source = "https://github.com/thlorenz/doctoc"
+license = "MIT"
+executable = "doctoc"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "doctoc"]
+install_notes = """
+npm: npm install -g doctoc
+nix: nix profile install nixpkgs#doctoc
+Resmî: https://github.com/thlorenz/doctoc
+"""

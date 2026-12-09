@@ -1,0 +1,15 @@
+id = "basalt"
+name = "basalt"
+description = "Obsidian notlarını terminalden yönetir."
+category = "productivity"
+source = "https://github.com/erikjuhani/basalt"
+license = "MIT"
+executable = "basalt"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#basalt
+Resmî: https://github.com/erikjuhani/basalt
+"""

@@ -1,0 +1,18 @@
+id = "t-rec"
+name = "t-rec"
+description = "Terminal kaydını GIF veya MP4 olarak çeker."
+category = "media"
+source = "https://github.com/sassman/t-rec-rs"
+license = "GPL-3.0-only"
+executable = "t-rec"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "t-rec"]
+install_notes = """
+brew: brew install t-rec
+cargo: cargo install --locked t-rec
+nix: nix profile install nixpkgs#t-rec
+Resmî: https://github.com/sassman/t-rec-rs
+"""

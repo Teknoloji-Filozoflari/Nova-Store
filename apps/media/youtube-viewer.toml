@@ -1,0 +1,15 @@
+id = "youtube-viewer"
+name = "youtube-viewer"
+description = "Hafif terminal YouTube istemcisi."
+category = "media"
+source = "https://github.com/trizen/youtube-viewer"
+license = "Artistic-2.0"
+executable = "youtube-viewer"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#youtube-viewer
+Resmî: https://github.com/trizen/youtube-viewer
+"""

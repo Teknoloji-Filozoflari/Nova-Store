@@ -1,0 +1,18 @@
+id = "yank"
+name = "yank"
+description = "Terminal çıktısından seçtiğin parçayı panoya kopyalar."
+category = "daily"
+source = "https://github.com/mptre/yank"
+license = "MIT"
+executable = "yank"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "yank"]
+install_notes = """
+apt: sudo apt install yank
+brew: brew install yank
+nix: nix profile install nixpkgs#yank
+Resmî: https://github.com/mptre/yank
+"""

@@ -1,0 +1,18 @@
+id = "imgp"
+name = "imgp"
+description = "Görselleri toplu olarak yeniden boyutlandırır ve döndürür."
+category = "media"
+source = "https://github.com/jarun/imgp"
+license = "GPL-3.0-or-later"
+executable = "imgp"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "imgp"]
+install_notes = """
+apt: sudo apt install imgp
+brew: brew install imgp
+nix: nix profile install nixpkgs#imgp
+Resmî: https://github.com/jarun/imgp
+"""

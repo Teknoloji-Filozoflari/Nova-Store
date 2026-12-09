@@ -1,0 +1,20 @@
+id = "decktape"
+name = "decktape"
+description = "HTML sunumlarını PDF'ye aktarır."
+category = "productivity"
+source = "https://github.com/astefanutti/decktape"
+license = "MIT"
+executable = "decktape"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "decktape"]
+install_notes = """
+npm: npm install -g decktape
+nix: nix profile install nixpkgs#decktape
+Resmî: https://github.com/astefanutti/decktape
+"""

@@ -1,0 +1,18 @@
+id = "jiratui"
+name = "jiratui"
+description = "Jira için terminal arayüzü."
+category = "productivity"
+source = "https://github.com/whyisdifficult/jiratui"
+license = "MIT"
+executable = "jiratui"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "jiratui"]
+install_notes = """
+brew: brew install jiratui
+pipx: pipx install jiratui
+nix: nix profile install nixpkgs#jiratui
+Resmî: https://github.com/whyisdifficult/jiratui
+"""

@@ -1,0 +1,18 @@
+id = "grex"
+name = "grex"
+description = "Verdiğin örnek metinlerden düzenli ifade (regex) üretir."
+category = "development"
+source = "https://github.com/pemistahl/grex"
+license = "Apache-2.0"
+executable = "grex"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "grex"]
+install_notes = """
+brew: brew install grex
+cargo: cargo install --locked grex
+nix: nix profile install nixpkgs#grex
+Resmî: https://github.com/pemistahl/grex
+"""

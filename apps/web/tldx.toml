@@ -1,0 +1,17 @@
+id = "tldx"
+name = "tldx"
+description = "Alan adlarının boşta olup olmadığını toplu olarak kontrol eder."
+category = "web"
+source = "https://github.com/brandonyoungdev/tldx"
+license = "Apache-2.0"
+executable = "tldx"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tldx"]
+install_notes = """
+brew: brew install tldx
+nix: nix profile install nixpkgs#tldx
+Resmî: https://github.com/brandonyoungdev/tldx
+"""

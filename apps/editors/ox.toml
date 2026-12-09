@@ -1,0 +1,17 @@
+id = "ox"
+name = "ox"
+description = "Basit ve esnek terminal metin düzenleyicisi."
+category = "editors"
+source = "https://github.com/curlpipe/ox"
+license = "GPL-2.0-only"
+executable = "ox"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "ox"]
+install_notes = """
+brew: brew install ox
+nix: nix profile install nixpkgs#ox
+Resmî: https://github.com/curlpipe/ox
+"""

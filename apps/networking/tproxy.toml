@@ -1,0 +1,17 @@
+id = "tproxy"
+name = "tproxy"
+description = "TCP bağlantılarını vekil olarak dinleyip analiz eder."
+category = "networking"
+source = "https://github.com/kevwan/tproxy"
+license = "MIT"
+executable = "tproxy"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tproxy"]
+install_notes = """
+brew: brew install tproxy
+nix: nix profile install nixpkgs#tproxy
+Resmî: https://github.com/kevwan/tproxy
+"""

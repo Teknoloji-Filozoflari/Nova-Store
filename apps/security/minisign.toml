@@ -1,0 +1,16 @@
+id = "minisign"
+name = "minisign"
+description = "Dosyaları basitçe imzalar ve imzaları doğrular."
+category = "security"
+source = "https://github.com/jedisct1/minisign"
+license = "ISC"
+executable = "minisign"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "minisign"]
+install_notes = """
+brew: brew install minisign
+Resmî: https://github.com/jedisct1/minisign
+"""

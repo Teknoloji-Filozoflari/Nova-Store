@@ -1,0 +1,18 @@
+id = "sngrep"
+name = "sngrep"
+description = "SIP mesaj akışlarını terminalde gösterir."
+category = "networking"
+source = "https://github.com/irontec/sngrep"
+license = "GPL-3.0-or-later"
+executable = "sngrep"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sngrep"]
+install_notes = """
+apt: sudo apt install sngrep
+brew: brew install sngrep
+nix: nix profile install nixpkgs#sngrep
+Resmî: https://github.com/irontec/sngrep
+"""

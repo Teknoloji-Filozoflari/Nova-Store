@@ -1,0 +1,17 @@
+id = "autorestic"
+name = "autorestic"
+description = "restic yedeklerini ayar dosyasıyla kolayca yönetir."
+category = "files"
+source = "https://github.com/cupcakearmy/autorestic"
+license = "Apache-2.0"
+executable = "autorestic"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "autorestic"]
+install_notes = """
+brew: brew install autorestic
+nix: nix profile install nixpkgs#autorestic
+Resmî: https://github.com/cupcakearmy/autorestic
+"""

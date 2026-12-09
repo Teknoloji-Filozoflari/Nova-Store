@@ -1,0 +1,18 @@
+id = "mackup"
+name = "mackup"
+description = "Uygulama ayarlarını yedekler ve bilgisayarlar arasında eşitler."
+category = "system"
+source = "https://github.com/lra/mackup"
+license = "GPL-3.0-or-later"
+executable = "mackup"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "mackup"]
+install_notes = """
+brew: brew install mackup
+pipx: pipx install mackup
+nix: nix profile install nixpkgs#mackup
+Resmî: https://github.com/lra/mackup
+"""

@@ -1,0 +1,18 @@
+id = "concord"
+name = "concord"
+description = "Discord için terminal istemcisi."
+category = "messaging"
+source = "https://github.com/chojs23/concord"
+license = "GPL-3.0-only"
+executable = "concord"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "concord"]
+install_notes = """
+brew: brew install concord
+cargo: cargo install --locked concord
+nix: nix profile install nixpkgs#concord-tui
+Resmî: https://github.com/chojs23/concord
+"""

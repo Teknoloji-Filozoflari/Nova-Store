@@ -1,0 +1,16 @@
+id = "trzsz-ssh"
+name = "trzsz-ssh"
+description = "Dosya aktarımı ve sunucu seçimi gibi eklerle gelen ssh istemcisi."
+category = "networking"
+source = "https://github.com/trzsz/trzsz-ssh"
+license = "MIT"
+executable = "tssh"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "trzsz-ssh"]
+install_notes = """
+brew: brew install trzsz-ssh
+Resmî: https://github.com/trzsz/trzsz-ssh
+"""

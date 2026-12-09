@@ -1,0 +1,16 @@
+id = "godap"
+name = "godap"
+description = "LDAP dizinlerini gezmek için terminal arayüzü."
+category = "networking"
+source = "https://github.com/Macmod/godap"
+license = "MIT"
+executable = "godap"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "godap"]
+install_notes = """
+brew: brew install godap
+Resmî: https://github.com/Macmod/godap
+"""

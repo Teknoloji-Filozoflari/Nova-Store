@@ -1,0 +1,17 @@
+id = "blink"
+name = "Blink"
+description = "Küçük ve hızlı bir x86-64 Linux öykünücüsü."
+category = "development"
+source = "https://github.com/jart/blink"
+license = "ISC"
+executable = "blink"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "blink"]
+install_notes = """
+brew: brew install blink
+nix: nix profile install nixpkgs#blink
+Resmî: https://github.com/jart/blink
+"""

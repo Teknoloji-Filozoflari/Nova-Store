@@ -1,0 +1,18 @@
+id = "zbar"
+name = "zbar"
+description = "Görsellerdeki barkod ve QR kodları okur."
+category = "media"
+source = "https://github.com/mchehab/zbar"
+license = "LGPL-2.1"
+executable = "zbarimg"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "zbar"]
+install_notes = """
+apt: sudo apt install zbar-tools
+brew: brew install zbar
+nix: nix profile install nixpkgs#zbar
+Resmî: https://github.com/mchehab/zbar
+"""

@@ -1,0 +1,15 @@
+id = "tdl"
+name = "tdl"
+description = "Telegram'dan toplu dosya indirme ve aktarma aracı."
+category = "messaging"
+source = "https://github.com/iyear/tdl"
+license = "AGPL-3.0-only"
+executable = "tdl"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#tdl
+Resmî: https://github.com/iyear/tdl
+"""

@@ -1,0 +1,19 @@
+id = "gita"
+name = "gita"
+description = "Birden çok git deposunu tek yerden yönetir."
+category = "git"
+source = "https://github.com/nosarthur/gita"
+license = "MIT"
+executable = "gita"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gita"]
+install_notes = """
+apt: sudo apt install gita
+brew: brew install gita
+pipx: pipx install gita
+nix: nix profile install nixpkgs#gita
+Resmî: https://github.com/nosarthur/gita
+"""

@@ -1,0 +1,18 @@
+id = "sshfs"
+name = "sshfs"
+description = "Uzak bir sunucudaki klasörü SSH ile yerel klasör gibi bağlar."
+category = "files"
+source = "https://github.com/libfuse/sshfs"
+license = "GPL-2.0-or-later"
+executable = "sshfs"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "sshfs"]
+install_notes = """
+apt: sudo apt install sshfs
+brew: brew install sshfs
+nix: nix profile install nixpkgs#sshfs
+Resmî: https://github.com/libfuse/sshfs
+"""

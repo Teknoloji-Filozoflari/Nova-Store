@@ -1,0 +1,17 @@
+id = "epr"
+name = "epr"
+description = "EPUB kitaplarını terminalde okur."
+category = "media"
+source = "https://github.com/wustho/epr"
+license = "MIT"
+executable = "epr"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "epr"]
+install_notes = """
+brew: brew install epr
+nix: nix profile install nixpkgs#epr
+Resmî: https://github.com/wustho/epr
+"""

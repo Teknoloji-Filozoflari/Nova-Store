@@ -1,0 +1,18 @@
+id = "marp-cli"
+name = "Marp CLI"
+description = "Markdown'dan HTML, PDF ve PowerPoint sunumu üretir."
+category = "productivity"
+source = "https://github.com/marp-team/marp-cli"
+license = "MIT"
+executable = "marp"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "marp-cli"]
+install_notes = """
+brew: brew install marp-cli
+npm: npm install -g @marp-team/marp-cli
+nix: nix profile install nixpkgs#marp-cli
+Resmî: https://github.com/marp-team/marp-cli
+"""

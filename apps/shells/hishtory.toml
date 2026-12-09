@@ -1,0 +1,17 @@
+id = "hishtory"
+name = "hishtory"
+description = "Kabuk geçmişini bağlamıyla kaydeder, arar ve cihazlar arasında eşitler."
+category = "shells"
+source = "https://github.com/ddworken/hishtory"
+license = "MIT"
+executable = "hishtory"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "hishtory"]
+install_notes = """
+brew: brew install hishtory
+nix: nix profile install nixpkgs#hishtory
+Resmî: https://github.com/ddworken/hishtory
+"""

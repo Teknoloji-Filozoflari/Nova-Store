@@ -1,0 +1,17 @@
+id = "numbat"
+name = "numbat"
+description = "Birim destekli bilimsel hesap makinesi ve dili."
+category = "daily"
+source = "https://github.com/sharkdp/numbat"
+license = "Apache-2.0 OR MIT"
+executable = "numbat"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "numbat"]
+install_notes = """
+brew: brew install numbat
+cargo: cargo install --locked numbat
+Resmî: https://github.com/sharkdp/numbat
+"""

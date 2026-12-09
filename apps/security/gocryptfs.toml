@@ -1,0 +1,17 @@
+id = "gocryptfs"
+name = "gocryptfs"
+description = "Klasörleri şifreli olarak saklayan dosya sistemi."
+category = "security"
+source = "https://github.com/rfjakob/gocryptfs"
+license = "MIT"
+executable = "gocryptfs"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gocryptfs"]
+install_notes = """
+apt: sudo apt install gocryptfs
+brew: brew install gocryptfs
+Resmî: https://github.com/rfjakob/gocryptfs
+"""

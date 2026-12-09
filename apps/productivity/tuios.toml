@@ -1,0 +1,17 @@
+id = "tuios"
+name = "tuios"
+description = "Terminal içinde döşemeli pencere yöneticisi."
+category = "productivity"
+source = "https://github.com/Gaurav-Gosain/tuios"
+license = "MIT"
+executable = "tuios"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "tuios"]
+install_notes = """
+brew: brew install tuios
+nix: nix profile install nixpkgs#tuios
+Resmî: https://github.com/Gaurav-Gosain/tuios
+"""

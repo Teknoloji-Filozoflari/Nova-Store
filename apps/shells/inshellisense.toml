@@ -1,0 +1,18 @@
+id = "inshellisense"
+name = "inshellisense"
+description = "Kabukta IDE benzeri komut tamamlama önerileri gösterir."
+category = "shells"
+source = "https://github.com/microsoft/inshellisense"
+license = "MIT"
+executable = "is"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "inshellisense"]
+install_notes = """
+brew: brew install inshellisense
+npm: npm install -g @microsoft/inshellisense
+nix: nix profile install nixpkgs#inshellisense
+Resmî: https://github.com/microsoft/inshellisense
+"""

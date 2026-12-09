@@ -1,0 +1,18 @@
+id = "kew"
+name = "kew"
+description = "Terminalde hızlı ve şık müzik çalar."
+category = "media"
+source = "https://github.com/ravachol/kew"
+license = "GPL-2.0-only"
+executable = "kew"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "kew"]
+install_notes = """
+apt: sudo apt install kew
+brew: brew install kew
+nix: nix profile install nixpkgs#kew
+Resmî: https://github.com/ravachol/kew
+"""

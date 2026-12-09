@@ -1,0 +1,16 @@
+id = "rtorrent"
+name = "rtorrent"
+description = "Terminalde çalışan BitTorrent istemcisi."
+category = "networking"
+source = "https://github.com/rakshasa/rtorrent"
+license = "GPL-2.0"
+executable = "rtorrent"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "rtorrent"]
+install_notes = """
+brew: brew install rtorrent
+Resmî: https://github.com/rakshasa/rtorrent
+"""

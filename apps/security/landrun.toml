@@ -1,0 +1,17 @@
+id = "landrun"
+name = "landrun"
+description = "Programları Landlock ile yetkisiz bir kum havuzunda çalıştırır."
+category = "security"
+source = "https://github.com/Zouuup/landrun"
+license = "MIT"
+executable = "landrun"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "landrun"]
+install_notes = """
+brew: brew install landrun
+nix: nix profile install nixpkgs#landrun
+Resmî: https://github.com/Zouuup/landrun
+"""

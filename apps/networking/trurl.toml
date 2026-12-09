@@ -1,0 +1,17 @@
+id = "trurl"
+name = "trurl"
+description = "URL'leri ayrıştırır ve parçalarını düzenler."
+category = "networking"
+source = "https://github.com/curl/trurl"
+license = "curl"
+executable = "trurl"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "trurl"]
+install_notes = """
+apt: sudo apt install trurl
+brew: brew install trurl
+Resmî: https://github.com/curl/trurl
+"""

@@ -1,0 +1,15 @@
+id = "ops"
+name = "ops"
+description = "Uygulamaları unikernel olarak derleyip çalıştırır."
+category = "cloud"
+source = "https://github.com/nanovms/ops"
+license = "MIT"
+executable = "ops"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#ops
+Resmî: https://github.com/nanovms/ops
+"""

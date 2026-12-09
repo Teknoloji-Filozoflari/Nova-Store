@@ -1,0 +1,18 @@
+id = "terminal-image-viewer"
+name = "TerminalImageViewer"
+description = "Görselleri terminalde renkli olarak gösterir."
+category = "media"
+source = "https://github.com/stefanhaustein/TerminalImageViewer"
+license = "Apache-2.0"
+executable = "tiv"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "terminalimageviewer"]
+install_notes = """
+apt: sudo apt install tiv
+brew: brew install terminalimageviewer
+nix: nix profile install nixpkgs#tiv
+Resmî: https://github.com/stefanhaustein/TerminalImageViewer
+"""

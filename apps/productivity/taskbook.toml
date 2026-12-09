@@ -1,0 +1,15 @@
+id = "taskbook"
+name = "taskbook"
+description = "Terminalde görev, pano ve not tutmaya yarar."
+category = "productivity"
+source = "https://github.com/klaudiosinani/taskbook"
+license = "MIT"
+executable = "tb"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#taskbook
+Resmî: https://github.com/klaudiosinani/taskbook
+"""

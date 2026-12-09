@@ -1,0 +1,20 @@
+id = "sqlit"
+name = "sqlit"
+description = "SQL veritabanlarına bağlanmak için kullanımı kolay terminal arayüzü."
+category = "database"
+source = "https://github.com/Maxteabag/sqlit"
+license = "MIT"
+executable = "sqlit"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "sqlit-tui"]
+install_notes = """
+pipx: pipx install sqlit-tui
+nix: nix profile install nixpkgs#sqlit-tui
+Resmî: https://github.com/Maxteabag/sqlit
+"""

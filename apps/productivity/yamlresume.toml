@@ -1,0 +1,17 @@
+id = "yamlresume"
+name = "yamlresume"
+description = "YAML dosyasından özgeçmiş (PDF) üretir."
+category = "productivity"
+source = "https://github.com/yamlresume/yamlresume"
+license = "MIT"
+executable = "yamlresume"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "yamlresume"]
+install_notes = """
+brew: brew install yamlresume
+npm: npm install -g yamlresume
+Resmî: https://github.com/yamlresume/yamlresume
+"""

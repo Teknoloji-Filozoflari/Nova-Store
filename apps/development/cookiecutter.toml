@@ -1,0 +1,18 @@
+id = "cookiecutter"
+name = "cookiecutter"
+description = "Hazır şablonlardan yeni proje iskeleti oluşturur."
+category = "development"
+source = "https://github.com/cookiecutter/cookiecutter"
+license = "BSD-3-Clause"
+executable = "cookiecutter"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "cookiecutter"]
+install_notes = """
+apt: sudo apt install cookiecutter
+brew: brew install cookiecutter
+pipx: pipx install cookiecutter
+Resmî: https://github.com/cookiecutter/cookiecutter
+"""

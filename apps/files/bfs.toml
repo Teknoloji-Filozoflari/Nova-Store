@@ -1,0 +1,18 @@
+id = "bfs"
+name = "bfs"
+description = "find komutunun genişlik öncelikli, hızlı bir benzeri."
+category = "files"
+source = "https://github.com/tavianator/bfs"
+license = "0BSD"
+executable = "bfs"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "bfs"]
+install_notes = """
+apt: sudo apt install bfs
+brew: brew install bfs
+nix: nix profile install nixpkgs#bfs
+Resmî: https://github.com/tavianator/bfs
+"""

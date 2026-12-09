@@ -1,0 +1,16 @@
+id = "qrcp"
+name = "qrcp"
+description = "QR kod ile bilgisayardan telefona Wi-Fi üzerinden dosya aktarır."
+category = "networking"
+source = "https://github.com/claudiodangelis/qrcp"
+license = "MIT"
+executable = "qrcp"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "qrcp"]
+install_notes = """
+brew: brew install qrcp
+Resmî: https://github.com/claudiodangelis/qrcp
+"""

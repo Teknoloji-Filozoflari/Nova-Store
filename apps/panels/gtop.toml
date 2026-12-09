@@ -1,0 +1,18 @@
+id = "gtop"
+name = "gtop"
+description = "Terminalde grafikli sistem izleme paneli."
+category = "panels"
+source = "https://github.com/aksakalli/gtop"
+license = "MIT"
+executable = "gtop"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "gtop"]
+install_notes = """
+brew: brew install gtop
+npm: npm install -g gtop
+nix: nix profile install nixpkgs#gtop
+Resmî: https://github.com/aksakalli/gtop
+"""

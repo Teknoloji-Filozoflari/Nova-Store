@@ -1,0 +1,18 @@
+id = "write-good"
+name = "write-good"
+description = "İngilizce metinlerdeki zayıf ifadeleri işaretler."
+category = "editors"
+source = "https://github.com/btford/write-good"
+license = "MIT"
+executable = "write-good"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "write-good"]
+install_notes = """
+brew: brew install write-good
+npm: npm install -g write-good
+nix: nix profile install nixpkgs#write-good
+Resmî: https://github.com/btford/write-good
+"""

@@ -1,0 +1,20 @@
+id = "pm2"
+name = "pm2"
+description = "Node.js uygulamalarını arka planda çalıştırır, yeniden başlatır ve izler."
+category = "development"
+source = "https://github.com/Unitech/pm2"
+license = "AGPL-3.0-only"
+executable = "pm2"
+install_method = "npm"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["npm", "install", "-g", "pm2"]
+install_notes = """
+npm: npm install -g pm2
+nix: nix profile install nixpkgs#pm2
+Resmî: https://github.com/Unitech/pm2
+"""

@@ -1,0 +1,18 @@
+id = "csvkit"
+name = "csvkit"
+description = "CSV dosyalarını dönüştürmek ve incelemek için araç takımı."
+category = "database"
+source = "https://github.com/wireservice/csvkit"
+license = "MIT"
+executable = "csvlook"
+install_method = "apt"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "elevated"
+trust_class = "A"
+install_command = ["sudo", "apt", "install", "-y", "csvkit"]
+install_notes = """
+apt: sudo apt install csvkit
+pipx: pipx install csvkit
+nix: nix profile install nixpkgs#csvkit
+Resmî: https://github.com/wireservice/csvkit
+"""

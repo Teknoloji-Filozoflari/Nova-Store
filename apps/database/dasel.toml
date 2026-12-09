@@ -1,0 +1,18 @@
+id = "dasel"
+name = "dasel"
+description = "JSON, YAML, TOML, XML ve CSV verisini tek sözdizimiyle sorgular ve düzenler."
+category = "database"
+source = "https://github.com/TomWright/dasel"
+license = "MIT"
+executable = "dasel"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "dasel"]
+install_notes = """
+apt: sudo apt install dasel
+brew: brew install dasel
+nix: nix profile install nixpkgs#dasel
+Resmî: https://github.com/TomWright/dasel
+"""

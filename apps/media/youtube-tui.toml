@@ -1,0 +1,19 @@
+id = "youtube-tui"
+name = "YouTube TUI"
+description = "Şık bir terminal YouTube arayüzü."
+category = "media"
+source = "https://github.com/Siriusmart/youtube-tui"
+license = "GPL-3.0"
+executable = "youtube-tui"
+install_method = "cargo"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["cargo", "install", "--locked", "youtube-tui"]
+install_notes = """
+cargo: cargo install --locked youtube-tui
+Resmî: https://github.com/Siriusmart/youtube-tui
+"""

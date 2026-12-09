@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T19:50:02Z",
+  "generated_at": "2026-12-09T05:52:17Z",
   "apps": [
     {
       "id": "2048",
@@ -198,6 +198,50 @@
       "installs": 75235
     },
     {
+      "id": "agent-deck",
+      "name": "agent-deck",
+      "description": "Yapay zekâ kodlama ajanlarının oturumlarını tek ekranda yönetir.",
+      "category": "ai",
+      "source": "https://github.com/asheshgoplani/agent-deck",
+      "license": "MIT",
+      "executable": "agent-deck",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "agent-deck"
+      ],
+      "install_notes": "brew: brew install agent-deck\nResmî: https://github.com/asheshgoplani/agent-deck\n"
+    },
+    {
+      "id": "agg",
+      "name": "agg",
+      "description": "asciinema kayıtlarını GIF'e dönüştürür.",
+      "category": "media",
+      "source": "https://github.com/asciinema/agg",
+      "license": "Apache-2.0",
+      "executable": "agg",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "agg"
+      ],
+      "install_notes": "brew: brew install agg\nnix: nix profile install nixpkgs#asciinema-agg\nResmî: https://github.com/asciinema/agg\n"
+    },
+    {
       "id": "aichat",
       "name": "aichat",
       "description": "Çok modellı AI CLI sohbet aracı.",
@@ -244,6 +288,23 @@
         "aider-chat"
       ],
       "install_notes": "pipx: pipx install aider-chat\nnix: nix profile install nixpkgs#aider-chat\npip: python3 -m pip install aider-chat\nResmî: https://aider.chat/\n"
+    },
+    {
+      "id": "air",
+      "name": "air",
+      "description": "Go projelerinde dosya değişince uygulamayı otomatik yeniden başlatır.",
+      "category": "development",
+      "source": "https://github.com/air-verse/air",
+      "license": "GPL-3.0-only",
+      "executable": "air",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#air\nResmî: https://github.com/air-verse/air\n"
     },
     {
       "id": "alpine",
@@ -677,6 +738,28 @@
       "installs": 94514
     },
     {
+      "id": "asn",
+      "name": "asn",
+      "description": "IP, ASN ve BGP bilgilerini sorgular.",
+      "category": "networking",
+      "source": "https://github.com/nitefood/asn",
+      "license": "MIT",
+      "executable": "asn",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "asn"
+      ],
+      "install_notes": "apt: sudo apt install asn\nbrew: brew install asn\nnix: nix profile install nixpkgs#asn\nResmî: https://github.com/nitefood/asn\n"
+    },
+    {
       "id": "ast-grep",
       "name": "ast-grep",
       "description": "AST tabanlı yapısal kod arama, lint ve yeniden yazma (sg).",
@@ -915,6 +998,28 @@
       "installs": 9503
     },
     {
+      "id": "autorestic",
+      "name": "autorestic",
+      "description": "restic yedeklerini ayar dosyasıyla kolayca yönetir.",
+      "category": "files",
+      "source": "https://github.com/cupcakearmy/autorestic",
+      "license": "Apache-2.0",
+      "executable": "autorestic",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "autorestic"
+      ],
+      "install_notes": "brew: brew install autorestic\nnix: nix profile install nixpkgs#autorestic\nResmî: https://github.com/cupcakearmy/autorestic\n"
+    },
+    {
       "id": "aws-cli",
       "name": "AWS CLI",
       "description": "Amazon Web Services hizmetlerini terminalden yönetir.",
@@ -1064,6 +1169,23 @@
       "installs": 3359
     },
     {
+      "id": "basalt",
+      "name": "basalt",
+      "description": "Obsidian notlarını terminalden yönetir.",
+      "category": "productivity",
+      "source": "https://github.com/erikjuhani/basalt",
+      "license": "MIT",
+      "executable": "basalt",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#basalt\nResmî: https://github.com/erikjuhani/basalt\n"
+    },
+    {
       "id": "bash",
       "name": "Bash",
       "description": "Çoğu Linux dağıtımında varsayılan kabuk.",
@@ -1190,6 +1312,28 @@
       "installs": 206744
     },
     {
+      "id": "bats",
+      "name": "bats-core",
+      "description": "Bash betikleri için test çatısı.",
+      "category": "development",
+      "source": "https://github.com/bats-core/bats-core",
+      "license": "MIT",
+      "executable": "bats",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "bats-core"
+      ],
+      "install_notes": "apt: sudo apt install bats\nbrew: brew install bats-core\nnix: nix profile install nixpkgs#bats\nResmî: https://github.com/bats-core/bats-core\n"
+    },
+    {
       "id": "bazel",
       "name": "bazel",
       "description": "Google Bazel derleme aracı.",
@@ -1238,6 +1382,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S bc\napt: sudo apt install bc\ndnf: sudo dnf install bc\nbrew: brew install bc\nnix: nix profile install nixpkgs#bc\nResmî: https://www.gnu.org/software/bc/\n",
       "installs": 31419
+    },
+    {
+      "id": "beancount",
+      "name": "beancount",
+      "description": "Düz metin dosyalarıyla çift taraflı muhasebe tutar.",
+      "category": "daily",
+      "source": "https://github.com/beancount/beancount",
+      "license": "GPL-2.0-only",
+      "executable": "bean-check",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "beancount"
+      ],
+      "install_notes": "brew: brew install beancount\npipx: pipx install beancount\nnix: nix profile install nixpkgs#beancount\nResmî: https://github.com/beancount/beancount\n"
     },
     {
       "id": "beets",
@@ -1299,6 +1465,28 @@
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#bench\nResmî: https://github.com/gabriel439/bench\n",
       "stars": 910
+    },
+    {
+      "id": "bfs",
+      "name": "bfs",
+      "description": "find komutunun genişlik öncelikli, hızlı bir benzeri.",
+      "category": "files",
+      "source": "https://github.com/tavianator/bfs",
+      "license": "0BSD",
+      "executable": "bfs",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "bfs"
+      ],
+      "install_notes": "apt: sudo apt install bfs\nbrew: brew install bfs\nnix: nix profile install nixpkgs#bfs\nResmî: https://github.com/tavianator/bfs\n"
     },
     {
       "id": "binsider",
@@ -1424,6 +1612,28 @@
       "stars": 42263
     },
     {
+      "id": "blink",
+      "name": "Blink",
+      "description": "Küçük ve hızlı bir x86-64 Linux öykünücüsü.",
+      "category": "development",
+      "source": "https://github.com/jart/blink",
+      "license": "ISC",
+      "executable": "blink",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "blink"
+      ],
+      "install_notes": "brew: brew install blink\nnix: nix profile install nixpkgs#blink\nResmî: https://github.com/jart/blink\n"
+    },
+    {
       "id": "bluetui",
       "name": "bluetui",
       "description": "Bluetooth cihazlarını yönetmek için TUI.",
@@ -1491,6 +1701,74 @@
       "install_notes": "pacman: sudo pacman -S bmon\napt: sudo apt install bmon\ndnf: sudo dnf install bmon\nbrew: brew install bmon\nnix: nix profile install nixpkgs#bmon\n",
       "stars": 1404,
       "installs": 1514
+    },
+    {
+      "id": "bob",
+      "name": "bob",
+      "description": "Neovim sürümlerini kurar ve aralarında geçiş yapar.",
+      "category": "editors",
+      "source": "https://github.com/MordechaiHadad/bob",
+      "license": "MIT",
+      "executable": "bob",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "bob"
+      ],
+      "install_notes": "brew: brew install bob\nnix: nix profile install nixpkgs#bob-nvim\nResmî: https://github.com/MordechaiHadad/bob\n"
+    },
+    {
+      "id": "bookokrat",
+      "name": "bookokrat",
+      "description": "EPUB ve PDF kitapları terminalde okur.",
+      "category": "media",
+      "source": "https://github.com/bugzmanov/bookokrat",
+      "license": "AGPL-3.0-only",
+      "executable": "bookokrat",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "bookokrat"
+      ],
+      "install_notes": "brew: brew install bookokrat\ncargo: cargo install --locked bookokrat\nResmî: https://github.com/bugzmanov/bookokrat\n"
+    },
+    {
+      "id": "bore",
+      "name": "bore",
+      "description": "Yerel bir portu internete açan basit tünel aracı.",
+      "category": "networking",
+      "source": "https://github.com/ekzhang/bore",
+      "license": "MIT",
+      "executable": "bore",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "bore-cli"
+      ],
+      "install_notes": "cargo: cargo install --locked bore-cli\nnix: nix profile install nixpkgs#bore-cli\nResmî: https://github.com/ekzhang/bore\n"
     },
     {
       "id": "borg",
@@ -1771,6 +2049,30 @@
       "installs": 148338
     },
     {
+      "id": "bucklespring",
+      "name": "bucklespring",
+      "description": "Klavyene eski IBM klavye sesi ekler.",
+      "category": "daily",
+      "source": "https://github.com/zevv/bucklespring",
+      "license": "GPL-2.0-only",
+      "executable": "buckle",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "bucklespring"
+      ],
+      "install_notes": "apt: sudo apt install bucklespring\nnix: nix profile install nixpkgs#bucklespring\nResmî: https://github.com/zevv/bucklespring\n"
+    },
+    {
       "id": "buildah",
       "name": "buildah",
       "description": "OCI imaj oluşturma aracı.",
@@ -1866,6 +2168,50 @@
         "bun"
       ],
       "install_notes": "pacman: sudo pacman -S bun\nnpm: npm install -g bun\nnix: nix profile install nixpkgs#bun\nResmî: https://bun.sh/docs/installation\n"
+    },
+    {
+      "id": "bup",
+      "name": "bup",
+      "description": "Git paket biçimini kullanan verimli yedekleme sistemi.",
+      "category": "files",
+      "source": "https://github.com/bup/bup",
+      "license": "GPL-2.0-or-later",
+      "executable": "bup",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "bup"
+      ],
+      "install_notes": "apt: sudo apt install bup\nbrew: brew install bup\nnix: nix profile install nixpkgs#bup\nResmî: https://github.com/bup/bup\n"
+    },
+    {
+      "id": "byobu",
+      "name": "byobu",
+      "description": "tmux veya screen üzerine kolaylıklar ekleyen terminal çoklayıcı.",
+      "category": "shells",
+      "source": "https://github.com/dustinkirkland/byobu",
+      "license": "GPL-3.0",
+      "executable": "byobu",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "byobu"
+      ],
+      "install_notes": "brew: brew install byobu\nResmî: https://github.com/dustinkirkland/byobu\n"
     },
     {
       "id": "calcure",
@@ -1965,6 +2311,30 @@
       ],
       "install_notes": "brew: brew install carapace\nnix: nix profile install nixpkgs#carapace\nResmî: https://carapace.sh/\n",
       "installs": 26745
+    },
+    {
+      "id": "carbon-now-cli",
+      "name": "carbon-now-cli",
+      "description": "Kod parçalarından şık görseller üretir.",
+      "category": "media",
+      "source": "https://github.com/mixn/carbon-now-cli",
+      "license": "MIT",
+      "executable": "carbon-now",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "carbon-now-cli"
+      ],
+      "install_notes": "npm: npm install -g carbon-now-cli\nnix: nix profile install nixpkgs#carbon-now-cli\nResmî: https://github.com/mixn/carbon-now-cli\n"
     },
     {
       "id": "carbonyl",
@@ -2305,6 +2675,28 @@
       "trust_class": "D",
       "install_notes": "go: go install github.com/iximiuz/cdebug@latest\nResmî: https://github.com/iximiuz/cdebug\n",
       "stars": 1692
+    },
+    {
+      "id": "cfonts",
+      "name": "cfonts",
+      "description": "Terminalde büyük ve renkli yazılar üretir.",
+      "category": "daily",
+      "source": "https://github.com/dominikwilkowski/cfonts",
+      "license": "GPL-3.0-or-later",
+      "executable": "cfonts",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "cfonts"
+      ],
+      "install_notes": "brew: brew install cfonts\ncargo: cargo install --locked cfonts\nnix: nix profile install nixpkgs#cfonts\nResmî: https://github.com/dominikwilkowski/cfonts\n"
     },
     {
       "id": "cgdb",
@@ -2668,6 +3060,46 @@
       "install_notes": "npm: npm install -g @anthropic-ai/claude-code\nnix: nix profile install nixpkgs#claude-code\nResmî: https://code.claude.com/\n"
     },
     {
+      "id": "claude-monitor",
+      "name": "Claude Code Usage Monitor",
+      "description": "Claude Code kullanımını ve kalan kotayı canlı izler.",
+      "category": "ai",
+      "source": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+      "license": "MIT",
+      "executable": "claude-monitor",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "claude-monitor"
+      ],
+      "install_notes": "pipx: pipx install claude-monitor\nnix: nix profile install nixpkgs#claude-monitor\nResmî: https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor\n"
+    },
+    {
+      "id": "cliamp",
+      "name": "cliamp",
+      "description": "Winamp'tan esinlenen terminal müzik çalar.",
+      "category": "media",
+      "source": "https://github.com/bjarneo/cliamp",
+      "license": "MIT",
+      "executable": "cliamp",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#cliamp\nResmî: https://github.com/bjarneo/cliamp\n"
+    },
+    {
       "id": "clickhouse",
       "name": "ClickHouse",
       "description": "Analitik veritabanı ve clickhouse-client istemcisi.",
@@ -2703,6 +3135,45 @@
       "stars": 1742
     },
     {
+      "id": "clipboard",
+      "name": "clipboard",
+      "description": "Terminalden kopyala, kes ve yapıştır yapan pano yöneticisi.",
+      "category": "daily",
+      "source": "https://github.com/Slackadays/Clipboard",
+      "license": "GPL-3.0-only",
+      "executable": "cb",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "clipboard"
+      ],
+      "install_notes": "brew: brew install clipboard\nnix: nix profile install nixpkgs#clipboard-jh\nResmî: https://github.com/Slackadays/Clipboard\n"
+    },
+    {
+      "id": "clipse",
+      "name": "clipse",
+      "description": "Terminal arayüzlü pano geçmişi yöneticisi.",
+      "category": "daily",
+      "source": "https://github.com/savedra1/clipse",
+      "license": "MIT",
+      "executable": "clipse",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#clipse\nResmî: https://github.com/savedra1/clipse\n"
+    },
+    {
       "id": "cloc",
       "name": "cloc",
       "description": "Kod satırı sayacı.",
@@ -2727,6 +3198,28 @@
       "install_notes": "pacman: sudo pacman -S cloc\napt: sudo apt install cloc\ndnf: sudo dnf install cloc\nbrew: brew install cloc\nnix: nix profile install nixpkgs#cloc\n",
       "stars": 23708,
       "installs": 40744
+    },
+    {
+      "id": "cloudflare-speed-cli",
+      "name": "cloudflare-speed-cli",
+      "description": "Cloudflare üzerinden internet hız testi yapar.",
+      "category": "networking",
+      "source": "https://github.com/kavehtehrani/cloudflare-speed-cli",
+      "license": "GPL-3.0-only",
+      "executable": "cloudflare-speed-cli",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "cloudflare-speed-cli"
+      ],
+      "install_notes": "brew: brew install cloudflare-speed-cli\ncargo: cargo install --locked cloudflare-speed-cli\nnix: nix profile install nixpkgs#cloudflare-speed-cli\nResmî: https://github.com/kavehtehrani/cloudflare-speed-cli\n"
     },
     {
       "id": "cloudflared",
@@ -2901,6 +3394,45 @@
       "stars": 4381
     },
     {
+      "id": "colorls",
+      "name": "colorls",
+      "description": "ls çıktısını renk ve simgelerle süsler.",
+      "category": "files",
+      "source": "https://github.com/athityakumar/colorls",
+      "license": "MIT",
+      "executable": "colorls",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#colorls\nResmî: https://github.com/athityakumar/colorls\n"
+    },
+    {
+      "id": "concord",
+      "name": "concord",
+      "description": "Discord için terminal istemcisi.",
+      "category": "messaging",
+      "source": "https://github.com/chojs23/concord",
+      "license": "GPL-3.0-only",
+      "executable": "concord",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "concord"
+      ],
+      "install_notes": "brew: brew install concord\ncargo: cargo install --locked concord\nnix: nix profile install nixpkgs#concord-tui\nResmî: https://github.com/chojs23/concord\n"
+    },
+    {
       "id": "continue-cli",
       "name": "Continue CLI",
       "description": "Continue.dev açık kaynak kod asistanının CLI istemcisi.",
@@ -2923,6 +3455,50 @@
         "@continuedev/cli"
       ],
       "install_notes": "npm: npm i -g @continuedev/cli\nResmî: https://docs.continue.dev/\n"
+    },
+    {
+      "id": "cookcli",
+      "name": "cookcli",
+      "description": "Cooklang tarif dosyalarını yönetir ve sunar.",
+      "category": "daily",
+      "source": "https://github.com/cooklang/cookcli",
+      "license": "MIT",
+      "executable": "cook",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "cookcli"
+      ],
+      "install_notes": "brew: brew install cookcli\ncargo: cargo install --locked cookcli\nResmî: https://github.com/cooklang/cookcli\n"
+    },
+    {
+      "id": "cookiecutter",
+      "name": "cookiecutter",
+      "description": "Hazır şablonlardan yeni proje iskeleti oluşturur.",
+      "category": "development",
+      "source": "https://github.com/cookiecutter/cookiecutter",
+      "license": "BSD-3-Clause",
+      "executable": "cookiecutter",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "cookiecutter"
+      ],
+      "install_notes": "apt: sudo apt install cookiecutter\nbrew: brew install cookiecutter\npipx: pipx install cookiecutter\nResmî: https://github.com/cookiecutter/cookiecutter\n"
     },
     {
       "id": "copilot-cli",
@@ -3153,6 +3729,28 @@
       "installs": 23148
     },
     {
+      "id": "cronboard",
+      "name": "cronboard",
+      "description": "Cron görevlerini terminal panelinden yönetir.",
+      "category": "system",
+      "source": "https://github.com/antoniorodr/cronboard",
+      "license": "Apache-2.0",
+      "executable": "cronboard",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "cronboard"
+      ],
+      "install_notes": "brew: brew install cronboard\npipx: pipx install cronboard\nResmî: https://github.com/antoniorodr/cronboard\n"
+    },
+    {
       "id": "crush",
       "name": "Crush",
       "description": "Charmbracelet'in terminal AI kodlama ajanı.",
@@ -3200,6 +3798,30 @@
       "install_notes": "pacman: sudo pacman -S cscope\napt: sudo apt install cscope\ndnf: sudo dnf install cscope\nnix: nix profile install nixpkgs#cscope\nResmî: https://cscope.sourceforge.net/\n"
     },
     {
+      "id": "csvkit",
+      "name": "csvkit",
+      "description": "CSV dosyalarını dönüştürmek ve incelemek için araç takımı.",
+      "category": "database",
+      "source": "https://github.com/wireservice/csvkit",
+      "license": "MIT",
+      "executable": "csvlook",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "csvkit"
+      ],
+      "install_notes": "apt: sudo apt install csvkit\npipx: pipx install csvkit\nnix: nix profile install nixpkgs#csvkit\nResmî: https://github.com/wireservice/csvkit\n"
+    },
+    {
       "id": "csvlens",
       "name": "csvlens",
       "description": "CSV görüntüleyici TUI.",
@@ -3223,6 +3845,28 @@
       "install_notes": "pacman: sudo pacman -S csvlens\ncargo: cargo install csvlens\nbrew: brew install csvlens\nnix: nix profile install nixpkgs#csvlens\nResmî: https://github.com/YS-L/csvlens\n",
       "stars": 4055,
       "installs": 4418
+    },
+    {
+      "id": "csvtk",
+      "name": "csvtk",
+      "description": "CSV ve TSV dosyaları için hızlı araç takımı.",
+      "category": "database",
+      "source": "https://github.com/shenwei356/csvtk",
+      "license": "MIT",
+      "executable": "csvtk",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "csvtk"
+      ],
+      "install_notes": "brew: brew install csvtk\nnix: nix profile install nixpkgs#csvtk\nResmî: https://github.com/shenwei356/csvtk\n"
     },
     {
       "id": "ctop",
@@ -3301,6 +3945,72 @@
       },
       "stars": 3738,
       "installs": 2476
+    },
+    {
+      "id": "daktilo",
+      "name": "daktilo",
+      "description": "Klavyene daktilo sesi ekler.",
+      "category": "daily",
+      "source": "https://github.com/orhun/daktilo",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "daktilo",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "daktilo"
+      ],
+      "install_notes": "brew: brew install daktilo\ncargo: cargo install --locked daktilo\nnix: nix profile install nixpkgs#daktilo\nResmî: https://github.com/orhun/daktilo\n"
+    },
+    {
+      "id": "darkhttpd",
+      "name": "darkhttpd",
+      "description": "Tek dosyalık küçük statik web sunucusu.",
+      "category": "web",
+      "source": "https://github.com/emikulic/darkhttpd",
+      "license": "ISC",
+      "executable": "darkhttpd",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "darkhttpd"
+      ],
+      "install_notes": "brew: brew install darkhttpd\nResmî: https://github.com/emikulic/darkhttpd\n"
+    },
+    {
+      "id": "dasel",
+      "name": "dasel",
+      "description": "JSON, YAML, TOML, XML ve CSV verisini tek sözdizimiyle sorgular ve düzenler.",
+      "category": "database",
+      "source": "https://github.com/TomWright/dasel",
+      "license": "MIT",
+      "executable": "dasel",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dasel"
+      ],
+      "install_notes": "apt: sudo apt install dasel\nbrew: brew install dasel\nnix: nix profile install nixpkgs#dasel\nResmî: https://github.com/TomWright/dasel\n"
     },
     {
       "id": "dash",
@@ -3426,6 +4136,30 @@
       "installs": 2346
     },
     {
+      "id": "decktape",
+      "name": "decktape",
+      "description": "HTML sunumlarını PDF'ye aktarır.",
+      "category": "productivity",
+      "source": "https://github.com/astefanutti/decktape",
+      "license": "MIT",
+      "executable": "decktape",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "decktape"
+      ],
+      "install_notes": "npm: npm install -g decktape\nnix: nix profile install nixpkgs#decktape\nResmî: https://github.com/astefanutti/decktape\n"
+    },
+    {
       "id": "delta",
       "name": "delta",
       "description": "Git diff'lerini renkli ve okunaklı gösterir; genellikle git yapılandırmasına bağlanır.\n",
@@ -3529,6 +4263,30 @@
       "installs": 109
     },
     {
+      "id": "desktop-tui",
+      "name": "desktop-tui",
+      "description": "Grafik gerektirmeyen terminal masaüstü ortamı.",
+      "category": "shells",
+      "source": "https://github.com/Julien-cpsn/desktop-tui",
+      "license": "MIT",
+      "executable": "desktop-tui",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "desktop-tui"
+      ],
+      "install_notes": "cargo: cargo install --locked desktop-tui\nResmî: https://github.com/Julien-cpsn/desktop-tui\n"
+    },
+    {
       "id": "devbox",
       "name": "Devbox",
       "description": "Nix tabanlı, proje başına yalıtılmış geliştirme ortamı.",
@@ -3610,6 +4368,28 @@
         "words"
       ],
       "install_notes": "pacman: sudo pacman -S dictd\napt: sudo apt install dict\nnix: nix profile install nixpkgs#dict\n"
+    },
+    {
+      "id": "diff-so-fancy",
+      "name": "diff-so-fancy",
+      "description": "Git diff çıktısını daha okunaklı ve renkli gösterir.",
+      "category": "git",
+      "source": "https://github.com/so-fancy/diff-so-fancy",
+      "license": "MIT",
+      "executable": "diff-so-fancy",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "diff-so-fancy"
+      ],
+      "install_notes": "brew: brew install diff-so-fancy\nnix: nix profile install nixpkgs#diff-so-fancy\nResmî: https://github.com/so-fancy/diff-so-fancy\n"
     },
     {
       "id": "difftastic",
@@ -3730,6 +4510,28 @@
       "stars": 3169
     },
     {
+      "id": "diskus",
+      "name": "diskus",
+      "description": "du -sh'ye hızlı ve sade bir alternatif.",
+      "category": "system",
+      "source": "https://github.com/sharkdp/diskus",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "diskus",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "diskus"
+      ],
+      "install_notes": "brew: brew install diskus\ncargo: cargo install --locked diskus\nnix: nix profile install nixpkgs#diskus\nResmî: https://github.com/sharkdp/diskus\n"
+    },
+    {
       "id": "distrobox",
       "name": "distrobox",
       "description": "Herhangi bir Linux dağıtımını terminalde kullanmayı sağlar.",
@@ -3805,6 +4607,28 @@
         "dmidecode"
       ],
       "install_notes": "pacman: sudo pacman -S dmidecode\napt: sudo apt install dmidecode\ndnf: sudo dnf install dmidecode\nnix: nix profile install nixpkgs#dmidecode\nResmî: https://www.nongnu.org/dmidecode/\n"
+    },
+    {
+      "id": "dnote",
+      "name": "dnote",
+      "description": "Terminalden hızlıca not alan ve eşitleyen araç.",
+      "category": "productivity",
+      "source": "https://github.com/dnote/dnote",
+      "license": "Apache-2.0",
+      "executable": "dnote",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dnote"
+      ],
+      "install_notes": "brew: brew install dnote\nResmî: https://github.com/dnote/dnote\n"
     },
     {
       "id": "docker",
@@ -3923,6 +4747,30 @@
       "installs": 50830
     },
     {
+      "id": "doctoc",
+      "name": "doctoc",
+      "description": "Markdown dosyalarına otomatik içindekiler tablosu ekler.",
+      "category": "editors",
+      "source": "https://github.com/thlorenz/doctoc",
+      "license": "MIT",
+      "executable": "doctoc",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "doctoc"
+      ],
+      "install_notes": "npm: npm install -g doctoc\nnix: nix profile install nixpkgs#doctoc\nResmî: https://github.com/thlorenz/doctoc\n"
+    },
+    {
       "id": "dog",
       "name": "dog",
       "description": "Kullanıcı dostu DNS istemcisi; dig alternatifi.",
@@ -4000,6 +4848,50 @@
       "installs": 737
     },
     {
+      "id": "dolt",
+      "name": "dolt",
+      "description": "Git gibi sürüm kontrolü olan SQL veritabanı.",
+      "category": "database",
+      "source": "https://github.com/dolthub/dolt",
+      "license": "Apache-2.0",
+      "executable": "dolt",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dolt"
+      ],
+      "install_notes": "brew: brew install dolt\nnix: nix profile install nixpkgs#dolt\nResmî: https://github.com/dolthub/dolt\n"
+    },
+    {
+      "id": "doxx",
+      "name": "doxx",
+      "description": "Word (.docx) belgelerini terminalde görüntüler.",
+      "category": "files",
+      "source": "https://github.com/bgreenwell/doxx",
+      "license": "MIT",
+      "executable": "doxx",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "doxx"
+      ],
+      "install_notes": "brew: brew install doxx\ncargo: cargo install --locked doxx\nnix: nix profile install nixpkgs#doxx\nResmî: https://github.com/bgreenwell/doxx\n"
+    },
+    {
       "id": "dprint",
       "name": "dprint",
       "description": "Birçok dil için eklentili kod biçimlendirici.",
@@ -4039,6 +4931,28 @@
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#dry\ngo: go install github.com/moncho/dry@latest\nResmî: https://github.com/moncho/dry#installation\n",
       "stars": 3279
+    },
+    {
+      "id": "dstask",
+      "name": "dstask",
+      "description": "Git ile eşitlenen terminal görev yöneticisi.",
+      "category": "productivity",
+      "source": "https://github.com/naggie/dstask",
+      "license": "MIT",
+      "executable": "dstask",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dstask"
+      ],
+      "install_notes": "brew: brew install dstask\nnix: nix profile install nixpkgs#dstask\nResmî: https://github.com/naggie/dstask\n"
     },
     {
       "id": "dte",
@@ -4208,6 +5122,30 @@
       "stars": 15413
     },
     {
+      "id": "dune",
+      "name": "dune",
+      "description": "Rust ile yazılmış eğlenceli bir kabuk.",
+      "category": "shells",
+      "source": "https://github.com/adam-mcdaniel/dune",
+      "license": "MIT",
+      "executable": "dune",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "dune"
+      ],
+      "install_notes": "cargo: cargo install --locked dune\nResmî: https://github.com/adam-mcdaniel/dune\n"
+    },
+    {
       "id": "durdraw",
       "name": "durdraw",
       "description": "ASCII/ANSI sanat çizimi için çok yönlü metin düzenleyici.",
@@ -4258,6 +5196,28 @@
       "install_notes": "pacman: sudo pacman -S dust\ncargo: cargo install du-dust\nbrew: brew install dust\nnix: nix profile install nixpkgs#dust\nResmî: https://github.com/bootandy/dust#installation\n",
       "stars": 12930,
       "installs": 40115
+    },
+    {
+      "id": "dyff",
+      "name": "dyff",
+      "description": "YAML dosyaları arasındaki farkları anlamlı biçimde gösterir.",
+      "category": "development",
+      "source": "https://github.com/homeport/dyff",
+      "license": "MIT",
+      "executable": "dyff",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "dyff"
+      ],
+      "install_notes": "brew: brew install dyff\nnix: nix profile install nixpkgs#dyff\nResmî: https://github.com/homeport/dyff\n"
     },
     {
       "id": "dysk",
@@ -4375,6 +5335,47 @@
       "install_notes": "brew: brew install eget\nnix: nix profile install nixpkgs#eget\nResmî: https://github.com/zyedidia/eget\n",
       "stars": 2118,
       "installs": 1412
+    },
+    {
+      "id": "eilmeldung",
+      "name": "eilmeldung",
+      "description": "Terminal RSS okuyucusu.",
+      "category": "web",
+      "source": "https://github.com/christo-auer/eilmeldung",
+      "license": "GPL-3.0-or-later",
+      "executable": "eilmeldung",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "eilmeldung"
+      ],
+      "install_notes": "cargo: cargo install --locked eilmeldung\nnix: nix profile install nixpkgs#eilmeldung\nResmî: https://github.com/christo-auer/eilmeldung\n"
+    },
+    {
+      "id": "eks-node-viewer",
+      "name": "eks-node-viewer",
+      "description": "EKS kümesindeki düğümlerin kullanımını görselleştirir.",
+      "category": "cloud",
+      "source": "https://github.com/awslabs/eks-node-viewer",
+      "license": "Apache-2.0",
+      "executable": "eks-node-viewer",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#eks-node-viewer\nResmî: https://github.com/awslabs/eks-node-viewer\n"
     },
     {
       "id": "eksctl",
@@ -4540,6 +5541,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S entr\napt: sudo apt install entr\ndnf: sudo dnf install entr\nbrew: brew install entr\nnix: nix profile install nixpkgs#entr\n",
       "installs": 9316
+    },
+    {
+      "id": "epr",
+      "name": "epr",
+      "description": "EPUB kitaplarını terminalde okur.",
+      "category": "media",
+      "source": "https://github.com/wustho/epr",
+      "license": "MIT",
+      "executable": "epr",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "epr"
+      ],
+      "install_notes": "brew: brew install epr\nnix: nix profile install nixpkgs#epr\nResmî: https://github.com/wustho/epr\n"
     },
     {
       "id": "erdtree",
@@ -4862,6 +5885,50 @@
       "installs": 216021
     },
     {
+      "id": "fastmod",
+      "name": "fastmod",
+      "description": "Kod tabanında etkileşimli toplu bul ve değiştir yapar.",
+      "category": "development",
+      "source": "https://github.com/facebookincubator/fastmod",
+      "license": "Apache-2.0",
+      "executable": "fastmod",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "fastmod"
+      ],
+      "install_notes": "brew: brew install fastmod\ncargo: cargo install --locked fastmod\nnix: nix profile install nixpkgs#fastmod\nResmî: https://github.com/facebookincubator/fastmod\n"
+    },
+    {
+      "id": "fclones",
+      "name": "fclones",
+      "description": "Yinelenen dosyaları hızla bulur ve temizler.",
+      "category": "files",
+      "source": "https://github.com/pkolaczk/fclones",
+      "license": "MIT",
+      "executable": "fclones",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "fclones"
+      ],
+      "install_notes": "brew: brew install fclones\ncargo: cargo install --locked fclones\nnix: nix profile install nixpkgs#fclones\nResmî: https://github.com/pkolaczk/fclones\n"
+    },
+    {
       "id": "fd",
       "name": "fd",
       "description": "Kullanıcı dostu, hızlı dosya bulucu; find alternatifi.",
@@ -5008,6 +6075,28 @@
       "installs": 1791234
     },
     {
+      "id": "ffsend",
+      "name": "ffsend",
+      "description": "Dosyaları uçtan uca şifreli bağlantıyla paylaşır.",
+      "category": "networking",
+      "source": "https://github.com/timvisee/ffsend",
+      "license": "GPL-3.0",
+      "executable": "ffsend",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ffsend"
+      ],
+      "install_notes": "brew: brew install ffsend\nResmî: https://github.com/timvisee/ffsend\n"
+    },
+    {
       "id": "ffuf",
       "name": "ffuf",
       "description": "Hızlı web fuzzer; dizin ve parametre keşfi.",
@@ -5150,6 +6239,28 @@
         "flatpak"
       ],
       "install_notes": "pacman: sudo pacman -S flatpak\napt: sudo apt install flatpak\ndnf: sudo dnf install flatpak\nnix: nix profile install nixpkgs#flatpak\nResmî: https://flatpak.org/\n"
+    },
+    {
+      "id": "flow-control",
+      "name": "flow-control",
+      "description": "Programcılar için hızlı terminal metin düzenleyicisi.",
+      "category": "editors",
+      "source": "https://github.com/neurocyte/flow",
+      "license": "MIT",
+      "executable": "flow",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "flow-control"
+      ],
+      "install_notes": "brew: brew install flow-control\nnix: nix profile install nixpkgs#flow-control\nResmî: https://github.com/neurocyte/flow\n"
     },
     {
       "id": "flux",
@@ -5489,6 +6600,28 @@
       "install_notes": "pacman: sudo pacman -S gallery-dl\napt: sudo apt install gallery-dl\nbrew: brew install gallery-dl\npipx: pipx install gallery-dl\nnix: nix profile install nixpkgs#gallery-dl\nResmî: https://github.com/mikf/gallery-dl\n",
       "stars": 20797,
       "installs": 36149
+    },
+    {
+      "id": "gcalcli",
+      "name": "gcalcli",
+      "description": "Google Takvim'i terminalden görüntüler ve düzenler.",
+      "category": "productivity",
+      "source": "https://github.com/insanum/gcalcli",
+      "license": "MIT",
+      "executable": "gcalcli",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gcalcli"
+      ],
+      "install_notes": "apt: sudo apt install gcalcli\nbrew: brew install gcalcli\npipx: pipx install gcalcli\nnix: nix profile install nixpkgs#gcalcli\nResmî: https://github.com/insanum/gcalcli\n"
     },
     {
       "id": "gcloud",
@@ -5883,6 +7016,28 @@
       "installs": 2285
     },
     {
+      "id": "git-secret",
+      "name": "git-secret",
+      "description": "Gizli dosyaları git deposunda şifreli saklar.",
+      "category": "git",
+      "source": "https://github.com/sobolevn/git-secret",
+      "license": "MIT",
+      "executable": "git-secret",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "git-secret"
+      ],
+      "install_notes": "apt: sudo apt install git-secret\nbrew: brew install git-secret\nResmî: https://github.com/sobolevn/git-secret\n"
+    },
+    {
       "id": "git-town",
       "name": "Git Town",
       "description": "Git Town, özellik dallarının oluşturma, senkron, PR önerme, birleştirme ve temizleme adımlarını otomatikleştiren Git komut setidir. Git Flow, GitHub/GitLab Flow ve trunk-based iş akışlarıyla uyumludur; mono-repo ve yığılmış (stacked) değişiklikleri destekler. hack/sync/propose/ship ile çakışma sonrası continue/undo sunar. Nova depo yaşam döngüsü yönetmez; Git Town dal iş akışını hızlandırır.",
@@ -5909,6 +7064,28 @@
       "installs": 3478
     },
     {
+      "id": "gita",
+      "name": "gita",
+      "description": "Birden çok git deposunu tek yerden yönetir.",
+      "category": "git",
+      "source": "https://github.com/nosarthur/gita",
+      "license": "MIT",
+      "executable": "gita",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gita"
+      ],
+      "install_notes": "apt: sudo apt install gita\nbrew: brew install gita\npipx: pipx install gita\nnix: nix profile install nixpkgs#gita\nResmî: https://github.com/nosarthur/gita\n"
+    },
+    {
       "id": "gitleaks",
       "name": "gitleaks",
       "description": "Git depolarında sızdırılmış sır ve anahtar tarayıcısı.",
@@ -5933,6 +7110,52 @@
       "install_notes": "pacman: sudo pacman -S gitleaks\napt: sudo apt install gitleaks\ndnf: sudo dnf install gitleaks\nbrew: brew install gitleaks\nnix: nix profile install nixpkgs#gitleaks\nResmî: https://github.com/gitleaks/gitleaks\n",
       "stars": 31626,
       "installs": 140433
+    },
+    {
+      "id": "gitlogue",
+      "name": "gitlogue",
+      "description": "Git commit geçmişini terminalde yazılıyormuş gibi canlandırır.",
+      "category": "screensavers",
+      "source": "https://github.com/unhappychoice/gitlogue",
+      "license": "ISC",
+      "executable": "gitlogue",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gitlogue"
+      ],
+      "install_notes": "brew: brew install gitlogue\ncargo: cargo install --locked gitlogue\nnix: nix profile install nixpkgs#gitlogue\nResmî: https://github.com/unhappychoice/gitlogue\n"
+    },
+    {
+      "id": "gitmoji-cli",
+      "name": "gitmoji-cli",
+      "description": "Commit mesajlarına etkileşimli olarak gitmoji ekler.",
+      "category": "git",
+      "source": "https://github.com/carloscuesta/gitmoji-cli",
+      "license": "MIT",
+      "executable": "gitmoji",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "gitmoji-cli"
+      ],
+      "install_notes": "npm: npm install -g gitmoji-cli\nnix: nix profile install nixpkgs#gitmoji-cli\nResmî: https://github.com/carloscuesta/gitmoji-cli\n"
     },
     {
       "id": "gitoxide",
@@ -5986,6 +7209,28 @@
       "install_notes": "pacman: sudo pacman -S gitsign\nbrew: brew install gitsign\nnix: nix profile install nixpkgs#gitsign\nResmî: https://github.com/sigstore/gitsign\n",
       "stars": 1140,
       "installs": 461
+    },
+    {
+      "id": "gittype",
+      "name": "gittype",
+      "description": "Kendi kodunu yazarak klavye hızını ölçen oyun.",
+      "category": "games",
+      "source": "https://github.com/unhappychoice/gittype",
+      "license": "MIT",
+      "executable": "gittype",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gittype"
+      ],
+      "install_notes": "brew: brew install gittype\ncargo: cargo install --locked gittype\nnix: nix profile install nixpkgs#gittype\nResmî: https://github.com/unhappychoice/gittype\n"
     },
     {
       "id": "gitu",
@@ -6239,6 +7484,50 @@
       "installs": 7083
     },
     {
+      "id": "gocryptfs",
+      "name": "gocryptfs",
+      "description": "Klasörleri şifreli olarak saklayan dosya sistemi.",
+      "category": "security",
+      "source": "https://github.com/rfjakob/gocryptfs",
+      "license": "MIT",
+      "executable": "gocryptfs",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gocryptfs"
+      ],
+      "install_notes": "apt: sudo apt install gocryptfs\nbrew: brew install gocryptfs\nResmî: https://github.com/rfjakob/gocryptfs\n"
+    },
+    {
+      "id": "godap",
+      "name": "godap",
+      "description": "LDAP dizinlerini gezmek için terminal arayüzü.",
+      "category": "networking",
+      "source": "https://github.com/Macmod/godap",
+      "license": "MIT",
+      "executable": "godap",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "godap"
+      ],
+      "install_notes": "brew: brew install godap\nResmî: https://github.com/Macmod/godap\n"
+    },
+    {
       "id": "goful",
       "name": "goful",
       "description": "Go ile yazılmış TUI dosya yöneticisi.",
@@ -6255,6 +7544,28 @@
       "trust_class": "D",
       "install_notes": "go: go install github.com/anmitsu/goful@latest\nResmî: https://github.com/anmitsu/goful\n",
       "stars": 383
+    },
+    {
+      "id": "gojq",
+      "name": "gojq",
+      "description": "Go ile yazılmış jq uyarlaması.",
+      "category": "database",
+      "source": "https://github.com/itchyny/gojq",
+      "license": "MIT",
+      "executable": "gojq",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gojq"
+      ],
+      "install_notes": "apt: sudo apt install gojq\nbrew: brew install gojq\nnix: nix profile install nixpkgs#gojq\nResmî: https://github.com/itchyny/gojq\n"
     },
     {
       "id": "golangci-lint",
@@ -6415,6 +7726,28 @@
       "stars": 3102
     },
     {
+      "id": "gowall",
+      "name": "gowall",
+      "description": "Duvar kâğıtlarını seçtiğin renk temasına dönüştürür.",
+      "category": "media",
+      "source": "https://github.com/Achno/gowall",
+      "license": "MIT",
+      "executable": "gowall",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gowall"
+      ],
+      "install_notes": "brew: brew install gowall\nnix: nix profile install nixpkgs#gowall\nResmî: https://github.com/Achno/gowall\n"
+    },
+    {
       "id": "gpg-tui",
       "name": "gpg-tui",
       "description": "GnuPG için terminal kullanıcı arayüzü.",
@@ -6513,6 +7846,67 @@
       "install_notes": "apt: sudo apt install greed\nnix: nix profile install nixpkgs#greed\n"
     },
     {
+      "id": "grex",
+      "name": "grex",
+      "description": "Verdiğin örnek metinlerden düzenli ifade (regex) üretir.",
+      "category": "development",
+      "source": "https://github.com/pemistahl/grex",
+      "license": "Apache-2.0",
+      "executable": "grex",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "grex"
+      ],
+      "install_notes": "brew: brew install grex\ncargo: cargo install --locked grex\nnix: nix profile install nixpkgs#grex\nResmî: https://github.com/pemistahl/grex\n"
+    },
+    {
+      "id": "grit",
+      "name": "grit",
+      "description": "Ağaç yapısında görev yöneticisi.",
+      "category": "productivity",
+      "source": "https://github.com/climech/grit",
+      "license": "MIT",
+      "executable": "grit",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#grit\nResmî: https://github.com/climech/grit\n"
+    },
+    {
+      "id": "gron",
+      "name": "gron",
+      "description": "JSON'u satır satır yazarak grep ile aranabilir hâle getirir.",
+      "category": "database",
+      "source": "https://github.com/tomnomnom/gron",
+      "license": "MIT",
+      "executable": "gron",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gron"
+      ],
+      "install_notes": "apt: sudo apt install gron\nbrew: brew install gron\nnix: nix profile install nixpkgs#gron\nResmî: https://github.com/tomnomnom/gron\n"
+    },
+    {
       "id": "grpcurl",
       "name": "grpcurl",
       "description": "gRPC sunucularıyla curl benzeri konuşma aracı.",
@@ -6559,6 +7953,28 @@
       "install_notes": "AUR: paru -S grype\ndnf: sudo dnf install grype\nbrew: brew install grype\nnix: nix profile install nixpkgs#grype\nResmî: https://github.com/anchore/grype\n",
       "stars": 13425,
       "installs": 35940
+    },
+    {
+      "id": "gtop",
+      "name": "gtop",
+      "description": "Terminalde grafikli sistem izleme paneli.",
+      "category": "panels",
+      "source": "https://github.com/aksakalli/gtop",
+      "license": "MIT",
+      "executable": "gtop",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "gtop"
+      ],
+      "install_notes": "brew: brew install gtop\nnpm: npm install -g gtop\nnix: nix profile install nixpkgs#gtop\nResmî: https://github.com/aksakalli/gtop\n"
     },
     {
       "id": "gtrash",
@@ -6978,6 +8394,28 @@
       "installs": 117386
     },
     {
+      "id": "hishtory",
+      "name": "hishtory",
+      "description": "Kabuk geçmişini bağlamıyla kaydeder, arar ve cihazlar arasında eşitler.",
+      "category": "shells",
+      "source": "https://github.com/ddworken/hishtory",
+      "license": "MIT",
+      "executable": "hishtory",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "hishtory"
+      ],
+      "install_notes": "brew: brew install hishtory\nnix: nix profile install nixpkgs#hishtory\nResmî: https://github.com/ddworken/hishtory\n"
+    },
+    {
       "id": "hledger",
       "name": "hledger",
       "description": "Hafif muhasebe (Haskell ledger).",
@@ -7234,6 +8672,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S httrack\napt: sudo apt install httrack\ndnf: sudo dnf install httrack\nbrew: brew install httrack\nnix: nix profile install nixpkgs#httrack\nResmî: https://www.httrack.com/\n",
       "installs": 23909
+    },
+    {
+      "id": "hugo",
+      "name": "hugo",
+      "description": "Markdown dosyalarından hızlı statik web sitesi üretir.",
+      "category": "web",
+      "source": "https://github.com/gohugoio/hugo",
+      "license": "Apache-2.0",
+      "executable": "hugo",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "hugo"
+      ],
+      "install_notes": "brew: brew install hugo\nResmî: https://github.com/gohugoio/hugo\n"
     },
     {
       "id": "hunter",
@@ -7536,6 +8996,28 @@
       "install_notes": "pacman: sudo pacman -S libcaca\napt: sudo apt install caca-utils\n"
     },
     {
+      "id": "imgp",
+      "name": "imgp",
+      "description": "Görselleri toplu olarak yeniden boyutlandırır ve döndürür.",
+      "category": "media",
+      "source": "https://github.com/jarun/imgp",
+      "license": "GPL-3.0-or-later",
+      "executable": "imgp",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "imgp"
+      ],
+      "install_notes": "apt: sudo apt install imgp\nbrew: brew install imgp\nnix: nix profile install nixpkgs#imgp\nResmî: https://github.com/jarun/imgp\n"
+    },
+    {
       "id": "impala",
       "name": "impala",
       "description": "Wi-Fi TUI (iwd).",
@@ -7631,6 +9113,28 @@
       "installs": 11582
     },
     {
+      "id": "inshellisense",
+      "name": "inshellisense",
+      "description": "Kabukta IDE benzeri komut tamamlama önerileri gösterir.",
+      "category": "shells",
+      "source": "https://github.com/microsoft/inshellisense",
+      "license": "MIT",
+      "executable": "is",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "inshellisense"
+      ],
+      "install_notes": "brew: brew install inshellisense\nnpm: npm install -g @microsoft/inshellisense\nnix: nix profile install nixpkgs#inshellisense\nResmî: https://github.com/microsoft/inshellisense\n"
+    },
+    {
       "id": "intel-gpu-tools",
       "name": "intel_gpu_top",
       "description": "Intel GPU kullanımını anlık gösterir.",
@@ -7653,6 +9157,28 @@
         "intel-gpu-tools"
       ],
       "install_notes": "pacman: sudo pacman -S intel-gpu-tools\napt: sudo apt install intel-gpu-tools\nnix: nix profile install nixpkgs#intel-gpu-tools\nResmî: https://gitlab.freedesktop.org/drm/igt-gpu-tools\n"
+    },
+    {
+      "id": "intelli-shell",
+      "name": "IntelliShell",
+      "description": "Kabukta komut önerileri ve şablonlarıyla yardımcı olur.",
+      "category": "shells",
+      "source": "https://github.com/lasantosr/intelli-shell",
+      "license": "Apache-2.0",
+      "executable": "intelli-shell",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "intelli-shell"
+      ],
+      "install_notes": "brew: brew install intelli-shell\ncargo: cargo install --locked intelli-shell\nnix: nix profile install nixpkgs#intelli-shell\nResmî: https://github.com/lasantosr/intelli-shell\n"
     },
     {
       "id": "inxi",
@@ -7875,6 +9401,50 @@
       "install_notes": "pacman: sudo pacman -S isync\napt: sudo apt install isync\ndnf: sudo dnf install isync\nnix: nix profile install nixpkgs#isync\nÇalıştırılabilir: mbsync\nResmî: https://isync.sourceforge.io/\n"
     },
     {
+      "id": "jaq",
+      "name": "jaq",
+      "description": "jq'nun daha hızlı ve tutarlı bir benzeri.",
+      "category": "database",
+      "source": "https://github.com/01mf02/jaq",
+      "license": "MIT",
+      "executable": "jaq",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jaq"
+      ],
+      "install_notes": "brew: brew install jaq\ncargo: cargo install --locked jaq\nnix: nix profile install nixpkgs#jaq\nResmî: https://github.com/01mf02/jaq\n"
+    },
+    {
+      "id": "jc",
+      "name": "jc",
+      "description": "Yaygın komutların çıktısını JSON'a çevirir.",
+      "category": "database",
+      "source": "https://github.com/kellyjonbrazil/jc",
+      "license": "MIT",
+      "executable": "jc",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jc"
+      ],
+      "install_notes": "apt: sudo apt install jc\nbrew: brew install jc\nnix: nix profile install nixpkgs#jc\nResmî: https://github.com/kellyjonbrazil/jc\n"
+    },
+    {
       "id": "jed",
       "name": "JED",
       "description": "Emacs ve WordStar kısayollu programcı editörü.",
@@ -7897,6 +9467,72 @@
         "jed"
       ],
       "install_notes": "apt: sudo apt install jed\ndnf: sudo dnf install jed\nnix: nix profile install nixpkgs#jed\nResmî: https://www.jedsoft.org/jed/\n"
+    },
+    {
+      "id": "jid",
+      "name": "jid",
+      "description": "JSON içinde etkileşimli olarak adım adım gezinmeyi sağlar.",
+      "category": "database",
+      "source": "https://github.com/simeji/jid",
+      "license": "MIT",
+      "executable": "jid",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jid"
+      ],
+      "install_notes": "apt: sudo apt install jid\nbrew: brew install jid\nnix: nix profile install nixpkgs#jid\nResmî: https://github.com/simeji/jid\n"
+    },
+    {
+      "id": "jira-cli",
+      "name": "jira-cli",
+      "description": "Jira kayıtlarını terminalden listeler, açar ve günceller.",
+      "category": "productivity",
+      "source": "https://github.com/ankitpokhrel/jira-cli",
+      "license": "MIT",
+      "executable": "jira",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jira-cli"
+      ],
+      "install_notes": "brew: brew install jira-cli\nnix: nix profile install nixpkgs#jira-cli-go\nResmî: https://github.com/ankitpokhrel/jira-cli\n"
+    },
+    {
+      "id": "jiratui",
+      "name": "jiratui",
+      "description": "Jira için terminal arayüzü.",
+      "category": "productivity",
+      "source": "https://github.com/whyisdifficult/jiratui",
+      "license": "MIT",
+      "executable": "jiratui",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jiratui"
+      ],
+      "install_notes": "brew: brew install jiratui\npipx: pipx install jiratui\nnix: nix profile install nixpkgs#jiratui\nResmî: https://github.com/whyisdifficult/jiratui\n"
     },
     {
       "id": "jj",
@@ -7949,6 +9585,50 @@
       "install_notes": "pacman: sudo pacman -S jless\ncargo: cargo install jless\nbrew: brew install jless\nnix: nix profile install nixpkgs#jless\nResmî: https://github.com/PaulJuliusMartinez/jless\n",
       "stars": 5533,
       "installs": 5857
+    },
+    {
+      "id": "jnv",
+      "name": "jnv",
+      "description": "JSON verisini jq filtresiyle etkileşimli olarak süzer.",
+      "category": "database",
+      "source": "https://github.com/ynqa/jnv",
+      "license": "MIT",
+      "executable": "jnv",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jnv"
+      ],
+      "install_notes": "brew: brew install jnv\ncargo: cargo install --locked jnv\nnix: nix profile install nixpkgs#jnv\nResmî: https://github.com/ynqa/jnv\n"
+    },
+    {
+      "id": "jo",
+      "name": "jo",
+      "description": "Kabuktan kolayca JSON çıktısı üretir.",
+      "category": "database",
+      "source": "https://github.com/jpmens/jo",
+      "license": "GPL-2.0-or-later",
+      "executable": "jo",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "jo"
+      ],
+      "install_notes": "apt: sudo apt install jo\nbrew: brew install jo\nnix: nix profile install nixpkgs#jo\nResmî: https://github.com/jpmens/jo\n"
     },
     {
       "id": "joe",
@@ -8269,6 +9949,30 @@
       "installs": 1427
     },
     {
+      "id": "kalker",
+      "name": "kalker",
+      "description": "Matematik sözdizimli bilimsel hesap makinesi.",
+      "category": "daily",
+      "source": "https://github.com/PaddiM8/kalker",
+      "license": "MIT",
+      "executable": "kalker",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "kalker"
+      ],
+      "install_notes": "cargo: cargo install --locked kalker\nResmî: https://github.com/PaddiM8/kalker\n"
+    },
+    {
       "id": "kaskade",
       "name": "kaskade",
       "description": "Apache Kafka için metin kullanıcı arayüzü.",
@@ -8294,6 +9998,29 @@
       },
       "stars": 1044,
       "installs": 911
+    },
+    {
+      "id": "kb",
+      "name": "kb",
+      "description": "Terminalde küçük bir bilgi bankası tutar.",
+      "category": "productivity",
+      "source": "https://github.com/gnebbia/kb",
+      "license": "GPL-3.0-or-later",
+      "executable": "kb",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "kb-manager"
+      ],
+      "install_notes": "pipx: pipx install kb-manager\nnix: nix profile install nixpkgs#kb\nResmî: https://github.com/gnebbia/kb\n"
     },
     {
       "id": "kdash",
@@ -8343,6 +10070,28 @@
         "keepassxc"
       ],
       "install_notes": "pacman: sudo pacman -S keepassxc\napt: sudo apt install keepassxc\ndnf: sudo dnf install keepassxc\nResmî: https://keepassxc.org/\n"
+    },
+    {
+      "id": "kew",
+      "name": "kew",
+      "description": "Terminalde hızlı ve şık müzik çalar.",
+      "category": "media",
+      "source": "https://github.com/ravachol/kew",
+      "license": "GPL-2.0-only",
+      "executable": "kew",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kew"
+      ],
+      "install_notes": "apt: sudo apt install kew\nbrew: brew install kew\nnix: nix profile install nixpkgs#kew\nResmî: https://github.com/ravachol/kew\n"
     },
     {
       "id": "khal",
@@ -8417,6 +10166,28 @@
       ],
       "install_notes": "cargo: cargo install kibi\nnix: nix profile install nixpkgs#kibi\nResmî: https://github.com/ilai-deutel/kibi\n",
       "stars": 1967
+    },
+    {
+      "id": "killport",
+      "name": "killport",
+      "description": "Belirli bir portu kullanan süreci sonlandırır.",
+      "category": "system",
+      "source": "https://github.com/jkfran/killport",
+      "license": "MIT",
+      "executable": "killport",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "killport"
+      ],
+      "install_notes": "brew: brew install killport\ncargo: cargo install --locked killport\nnix: nix profile install nixpkgs#killport\nResmî: https://github.com/jkfran/killport\n"
     },
     {
       "id": "kind",
@@ -8512,6 +10283,28 @@
       ],
       "install_notes": "brew: brew install kopia\nnix: nix profile install nixpkgs#kopia\nResmî depo: https://kopia.io/docs/installation/\n",
       "installs": 2393
+    },
+    {
+      "id": "krew",
+      "name": "krew",
+      "description": "kubectl eklentilerini bulup kuran eklenti yöneticisi.",
+      "category": "cloud",
+      "source": "https://github.com/kubernetes-sigs/krew",
+      "license": "Apache-2.0",
+      "executable": "kubectl-krew",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "krew"
+      ],
+      "install_notes": "brew: brew install krew\nnix: nix profile install nixpkgs#krew\nResmî: https://github.com/kubernetes-sigs/krew\n"
     },
     {
       "id": "ktop",
@@ -8626,6 +10419,28 @@
       "install_notes": "pacman: sudo pacman -S kubectx\napt: sudo apt install kubectx\nbrew: brew install kubectx\nnix: nix profile install nixpkgs#kubectx\nResmî: https://github.com/ahmetb/kubectx\n",
       "stars": 20249,
       "installs": 50410
+    },
+    {
+      "id": "kubefwd",
+      "name": "kubefwd",
+      "description": "Kubernetes servislerini toplu olarak yerel makineye yönlendirir.",
+      "category": "cloud",
+      "source": "https://github.com/txn2/kubefwd",
+      "license": "Apache-2.0",
+      "executable": "kubefwd",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "kubefwd"
+      ],
+      "install_notes": "brew: brew install kubefwd\nResmî: https://github.com/txn2/kubefwd\n"
     },
     {
       "id": "kubens",
@@ -8772,6 +10587,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S kustomize\ndnf: sudo dnf install kustomize\nbrew: brew install kustomize\nnix: nix profile install nixpkgs#kustomize\nResmî: https://kustomize.io/\n",
       "installs": 165852
+    },
+    {
+      "id": "landrun",
+      "name": "landrun",
+      "description": "Programları Landlock ile yetkisiz bir kum havuzunda çalıştırır.",
+      "category": "security",
+      "source": "https://github.com/Zouuup/landrun",
+      "license": "MIT",
+      "executable": "landrun",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "landrun"
+      ],
+      "install_notes": "brew: brew install landrun\nnix: nix profile install nixpkgs#landrun\nResmî: https://github.com/Zouuup/landrun\n"
     },
     {
       "id": "lavat",
@@ -8922,6 +10759,28 @@
       "stars": 4470
     },
     {
+      "id": "lazyssh",
+      "name": "lazyssh",
+      "description": "SSH sunucularını yöneten terminal arayüzü.",
+      "category": "networking",
+      "source": "https://github.com/Adembc/lazyssh",
+      "license": "Apache-2.0",
+      "executable": "lazyssh",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "lazyssh"
+      ],
+      "install_notes": "brew: brew install lazyssh\nnix: nix profile install nixpkgs#lazyssh\nResmî: https://github.com/Adembc/lazyssh\n"
+    },
+    {
       "id": "ledger",
       "name": "ledger",
       "description": "Çift taraflı muhasebe CLI.",
@@ -9014,6 +10873,28 @@
       },
       "stars": 947,
       "installs": 1015
+    },
+    {
+      "id": "lftp",
+      "name": "lftp",
+      "description": "FTP, SFTP ve HTTP için gelişmiş dosya aktarım istemcisi.",
+      "category": "networking",
+      "source": "https://github.com/lavv17/lftp",
+      "license": "GPL-3.0",
+      "executable": "lftp",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "lftp"
+      ],
+      "install_notes": "brew: brew install lftp\nResmî: https://github.com/lavv17/lftp\n"
     },
     {
       "id": "links",
@@ -9282,6 +11163,28 @@
       "installs": 6434
     },
     {
+      "id": "logdy",
+      "name": "logdy",
+      "description": "Günlükleri canlı olarak web arayüzünde izler.",
+      "category": "development",
+      "source": "https://github.com/logdyhq/logdy-core",
+      "license": "Apache-2.0",
+      "executable": "logdy",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "logdy"
+      ],
+      "install_notes": "brew: brew install logdy\nnix: nix profile install nixpkgs#logdy\nResmî: https://github.com/logdyhq/logdy-core\n"
+    },
+    {
       "id": "lolcat",
       "name": "lolcat",
       "description": "Gökkuşağı renkli cat.",
@@ -9455,6 +11358,50 @@
       "installs": 23054
     },
     {
+      "id": "lux",
+      "name": "lux",
+      "description": "Pek çok siteden video indiren hızlı komut satırı aracı.",
+      "category": "media",
+      "source": "https://github.com/iawia002/lux",
+      "license": "MIT",
+      "executable": "lux",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "lux"
+      ],
+      "install_notes": "brew: brew install lux\nnix: nix profile install nixpkgs#lux\nResmî: https://github.com/iawia002/lux\n"
+    },
+    {
+      "id": "lychee",
+      "name": "lychee",
+      "description": "Web sitelerinde ve belgelerde kırık bağlantıları bulur.",
+      "category": "web",
+      "source": "https://github.com/lycheeverse/lychee",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "lychee",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "lychee"
+      ],
+      "install_notes": "brew: brew install lychee\ncargo: cargo install --locked lychee\nnix: nix profile install nixpkgs#lychee\nResmî: https://github.com/lycheeverse/lychee\n"
+    },
+    {
       "id": "lynis",
       "name": "Lynis",
       "description": "Linux sistem güvenliğini denetler ve öneriler verir.",
@@ -9528,6 +11475,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S macchina\ncargo: cargo install macchina\nnix: nix profile install nixpkgs#macchina\nResmî: https://github.com/Macchina-CLI/macchina\n",
       "stars": 2000
+    },
+    {
+      "id": "mackup",
+      "name": "mackup",
+      "description": "Uygulama ayarlarını yedekler ve bilgisayarlar arasında eşitler.",
+      "category": "system",
+      "source": "https://github.com/lra/mackup",
+      "license": "GPL-3.0-or-later",
+      "executable": "mackup",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "mackup"
+      ],
+      "install_notes": "brew: brew install mackup\npipx: pipx install mackup\nnix: nix profile install nixpkgs#mackup\nResmî: https://github.com/lra/mackup\n"
     },
     {
       "id": "magic-wormhole",
@@ -9629,6 +11598,29 @@
       "installs": 12457
     },
     {
+      "id": "markitdown",
+      "name": "markitdown",
+      "description": "PDF, Word, Excel ve PowerPoint gibi belgeleri Markdown'a dönüştürür.",
+      "category": "files",
+      "source": "https://github.com/microsoft/markitdown",
+      "license": "MIT",
+      "executable": "markitdown",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "markitdown[all]"
+      ],
+      "install_notes": "pipx: pipx install markitdown[all]\nnix: nix profile install nixpkgs#markitdown\nResmî: https://github.com/microsoft/markitdown\n"
+    },
+    {
       "id": "marksman",
       "name": "Marksman",
       "description": "Markdown için editör dil sunucusu (LSP).",
@@ -9651,6 +11643,28 @@
       "install_notes": "pacman: sudo pacman -S marksman\nbrew: brew install marksman\nnix: nix profile install nixpkgs#marksman\nResmî: https://github.com/artempyanykh/marksman\n",
       "stars": 3417,
       "installs": 7028
+    },
+    {
+      "id": "marp-cli",
+      "name": "Marp CLI",
+      "description": "Markdown'dan HTML, PDF ve PowerPoint sunumu üretir.",
+      "category": "productivity",
+      "source": "https://github.com/marp-team/marp-cli",
+      "license": "MIT",
+      "executable": "marp",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "marp-cli"
+      ],
+      "install_notes": "brew: brew install marp-cli\nnpm: npm install -g @marp-team/marp-cli\nnix: nix profile install nixpkgs#marp-cli\nResmî: https://github.com/marp-team/marp-cli\n"
     },
     {
       "id": "masscan",
@@ -9676,6 +11690,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S masscan\napt: sudo apt install masscan\ndnf: sudo dnf install masscan\nnix: nix profile install nixpkgs#masscan\nResmî: https://github.com/robertdavidgraham/masscan\n",
       "stars": 26212
+    },
+    {
+      "id": "massren",
+      "name": "massren",
+      "description": "Çok sayıda dosyayı metin düzenleyicinde yeniden adlandırır.",
+      "category": "files",
+      "source": "https://github.com/laurent22/massren",
+      "license": "MIT",
+      "executable": "massren",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "massren"
+      ],
+      "install_notes": "brew: brew install massren\nnix: nix profile install nixpkgs#massren\nResmî: https://github.com/laurent22/massren\n"
     },
     {
       "id": "mblaze",
@@ -9726,6 +11762,28 @@
       ],
       "install_notes": "apt: sudo apt install mc\nbrew: brew install midnight-commander\npacman: sudo pacman -S mc\ndnf: sudo dnf install mc\nnix: nix profile install nixpkgs#mc\nResmî: https://midnight-commander.org/\n",
       "installs": 20339
+    },
+    {
+      "id": "mcat",
+      "name": "mcat",
+      "description": "Görsel, video, PDF ve Markdown'u terminalde gösterir.",
+      "category": "media",
+      "source": "https://github.com/Skardyy/mcat",
+      "license": "MIT",
+      "executable": "mcat",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "mcat"
+      ],
+      "install_notes": "brew: brew install mcat\ncargo: cargo install --locked mcat\nnix: nix profile install nixpkgs#mcat\nResmî: https://github.com/Skardyy/mcat\n"
     },
     {
       "id": "mcfly",
@@ -9779,6 +11837,28 @@
       "stars": 570
     },
     {
+      "id": "mdbook",
+      "name": "mdbook",
+      "description": "Markdown dosyalarından çevrimiçi kitap ve belge sitesi üretir.",
+      "category": "editors",
+      "source": "https://github.com/rust-lang/mdBook",
+      "license": "MPL-2.0",
+      "executable": "mdbook",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "mdbook"
+      ],
+      "install_notes": "brew: brew install mdbook\ncargo: cargo install --locked mdbook\nnix: nix profile install nixpkgs#mdbook\nResmî: https://github.com/rust-lang/mdBook\n"
+    },
+    {
       "id": "mdcat",
       "name": "mdcat",
       "description": "Markdown dosyalarını terminalde biçimli gösterir.",
@@ -9801,6 +11881,28 @@
       "install_notes": "AUR: paru -S mdcat\nbrew: brew install mdcat\ncargo: cargo install mdcat\nnix: nix profile install nixpkgs#mdcat\nResmî: https://github.com/swsnr/mdcat\n",
       "stars": 2409,
       "installs": 7817
+    },
+    {
+      "id": "mdp",
+      "name": "mdp",
+      "description": "Markdown dosyasından terminalde sunum yapar.",
+      "category": "productivity",
+      "source": "https://github.com/visit1985/mdp",
+      "license": "GPL-3.0",
+      "executable": "mdp",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "mdp"
+      ],
+      "install_notes": "apt: sudo apt install mdp\nbrew: brew install mdp\nnix: nix profile install nixpkgs#mdp\nResmî: https://github.com/visit1985/mdp\n"
     },
     {
       "id": "mediainfo",
@@ -9998,6 +12100,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S minikube\nbrew: brew install minikube\nnix: nix profile install nixpkgs#minikube\nResmî: https://minikube.sigs.k8s.io/\n",
       "installs": 53105
+    },
+    {
+      "id": "minisign",
+      "name": "minisign",
+      "description": "Dosyaları basitçe imzalar ve imzaları doğrular.",
+      "category": "security",
+      "source": "https://github.com/jedisct1/minisign",
+      "license": "ISC",
+      "executable": "minisign",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "minisign"
+      ],
+      "install_notes": "brew: brew install minisign\nResmî: https://github.com/jedisct1/minisign\n"
     },
     {
       "id": "mise",
@@ -10212,6 +12336,23 @@
       "install_notes": "AUR: paru -S moon-buggy\napt: sudo apt install moon-buggy\ndnf: sudo dnf install moon-buggy\nnix: nix profile install nixpkgs#moon-buggy\n"
     },
     {
+      "id": "mop",
+      "name": "mop",
+      "description": "Borsa verilerini terminalde canlı izler.",
+      "category": "daily",
+      "source": "https://github.com/mop-tracker/mop",
+      "license": "MIT",
+      "executable": "mop",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#mop\nResmî: https://github.com/mop-tracker/mop\n"
+    },
+    {
       "id": "moreutils",
       "name": "moreutils",
       "description": "Unix araç kutusu (sponge, ts, parallel...).",
@@ -10335,6 +12476,28 @@
       "installs": 93179
     },
     {
+      "id": "mq",
+      "name": "mq",
+      "description": "Markdown belgelerini jq tarzında sorgular.",
+      "category": "editors",
+      "source": "https://github.com/harehare/mq",
+      "license": "MIT",
+      "executable": "mq",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "mq"
+      ],
+      "install_notes": "brew: brew install mq\nResmî: https://github.com/harehare/mq\n"
+    },
+    {
       "id": "msedit",
       "name": "Microsoft Edit",
       "description": "Microsoft Edit (msedit) basit terminal metin düzenleyicisi.",
@@ -10413,6 +12576,28 @@
       ],
       "install_notes": "AUR: paru -S multitail\napt: sudo apt install multitail\ndnf: sudo dnf install multitail\nbrew: brew install multitail\nnix: nix profile install nixpkgs#multitail\n",
       "installs": 1091
+    },
+    {
+      "id": "murex",
+      "name": "murex",
+      "description": "Yapısal veriyi anlayan akıllı bir kabuk.",
+      "category": "shells",
+      "source": "https://github.com/lmorg/murex",
+      "license": "GPL-2.0",
+      "executable": "murex",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "murex"
+      ],
+      "install_notes": "brew: brew install murex\nResmî: https://github.com/lmorg/murex\n"
     },
     {
       "id": "musikcube",
@@ -11317,6 +13502,28 @@
       "installs": 7117
     },
     {
+      "id": "no-more-secrets",
+      "name": "No More Secrets",
+      "description": "Filmlerdeki şifre çözme efektini metin üzerinde canlandırır.",
+      "category": "screensavers",
+      "source": "https://github.com/bartobri/no-more-secrets",
+      "license": "GPL-3.0",
+      "executable": "nms",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "no-more-secrets"
+      ],
+      "install_notes": "brew: brew install no-more-secrets\nnix: nix profile install nixpkgs#nms\nResmî: https://github.com/bartobri/no-more-secrets\n"
+    },
+    {
       "id": "nodejs",
       "name": "Node.js",
       "description": "JavaScript çalışma ortamı (node ve npm).",
@@ -11359,6 +13566,29 @@
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#nom\nHazır ikili: https://github.com/guyfedwards/nom/releases\nResmî: https://github.com/guyfedwards/nom\n",
       "stars": 760
+    },
+    {
+      "id": "nomadnet",
+      "name": "nomadnet",
+      "description": "Reticulum ağı üzerinde merkezsiz mesajlaşma ve sayfa paylaşımı.",
+      "category": "messaging",
+      "source": "https://github.com/markqvist/NomadNet",
+      "license": "GPL-3.0-only",
+      "executable": "nomadnet",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "nomadnet"
+      ],
+      "install_notes": "pipx: pipx install nomadnet\nnix: nix profile install nixpkgs#nomadnet\nResmî: https://github.com/markqvist/NomadNet\n"
     },
     {
       "id": "notmuch",
@@ -11477,6 +13707,28 @@
       "install_notes": "apt: sudo apt install nudoku\ndnf: sudo dnf install nudoku\nbrew: brew install nudoku\nnix: nix profile install nixpkgs#nudoku\nResmî: https://github.com/jubalh/nudoku\n",
       "stars": 376,
       "installs": 615
+    },
+    {
+      "id": "numbat",
+      "name": "numbat",
+      "description": "Birim destekli bilimsel hesap makinesi ve dili.",
+      "category": "daily",
+      "source": "https://github.com/sharkdp/numbat",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "numbat",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "numbat"
+      ],
+      "install_notes": "brew: brew install numbat\ncargo: cargo install --locked numbat\nResmî: https://github.com/sharkdp/numbat\n"
     },
     {
       "id": "nushell",
@@ -11893,6 +14145,23 @@
       "installs": 100548
     },
     {
+      "id": "ops",
+      "name": "ops",
+      "description": "Uygulamaları unikernel olarak derleyip çalıştırır.",
+      "category": "cloud",
+      "source": "https://github.com/nanovms/ops",
+      "license": "MIT",
+      "executable": "ops",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#ops\nResmî: https://github.com/nanovms/ops\n"
+    },
+    {
       "id": "orbiton",
       "name": "orbiton",
       "description": "Yapılandırılabilir terminal editörü (o).",
@@ -12020,6 +14289,28 @@
       "installs": 2945
     },
     {
+      "id": "ots",
+      "name": "ots",
+      "description": "Şifreli sırları tek kullanımlık bağlantıyla paylaşır.",
+      "category": "security",
+      "source": "https://github.com/sniptt-official/ots",
+      "license": "Apache-2.0",
+      "executable": "ots",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ots"
+      ],
+      "install_notes": "brew: brew install ots\nResmî: https://github.com/sniptt-official/ots\n"
+    },
+    {
       "id": "ouch",
       "name": "ouch",
       "description": "Arşiv sıkıştırma / açma için kullanıcı dostu CLI.",
@@ -12044,6 +14335,50 @@
       "install_notes": "pacman: sudo pacman -S ouch\ncargo: cargo install ouch\nbrew: brew install ouch\nnix: nix profile install nixpkgs#ouch\nResmî: https://github.com/ouch-org/ouch\n",
       "stars": 3986,
       "installs": 3432
+    },
+    {
+      "id": "ov",
+      "name": "ov",
+      "description": "Özellikli terminal metin görüntüleyici ve sayfalayıcı.",
+      "category": "files",
+      "source": "https://github.com/noborus/ov",
+      "license": "MIT",
+      "executable": "ov",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ov"
+      ],
+      "install_notes": "brew: brew install ov\nResmî: https://github.com/noborus/ov\n"
+    },
+    {
+      "id": "ox",
+      "name": "ox",
+      "description": "Basit ve esnek terminal metin düzenleyicisi.",
+      "category": "editors",
+      "source": "https://github.com/curlpipe/ox",
+      "license": "GPL-2.0-only",
+      "executable": "ox",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ox"
+      ],
+      "install_notes": "brew: brew install ox\nnix: nix profile install nixpkgs#ox\nResmî: https://github.com/curlpipe/ox\n"
     },
     {
       "id": "oxipng",
@@ -12229,6 +14564,28 @@
       "installs": 412568
     },
     {
+      "id": "papis",
+      "name": "papis",
+      "description": "Belge ve kaynakça yöneticisi.",
+      "category": "productivity",
+      "source": "https://github.com/papis/papis",
+      "license": "GPL-3.0",
+      "executable": "papis",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "papis"
+      ],
+      "install_notes": "brew: brew install papis\npipx: pipx install papis\nResmî: https://github.com/papis/papis\n"
+    },
+    {
       "id": "parallel",
       "name": "GNU Parallel",
       "description": "İşleri paralel çalıştıran kabuk aracı.",
@@ -12295,6 +14652,50 @@
       ],
       "install_notes": "apt: sudo apt install pass\nbrew: brew install pass\npacman: sudo pacman -S pass\ndnf: sudo dnf install pass\nnix: nix profile install nixpkgs#pass\nResmî: https://www.passwordstore.org/\n",
       "installs": 6011
+    },
+    {
+      "id": "pastel",
+      "name": "pastel",
+      "description": "Renkleri üretir, dönüştürür ve terminalde önizler.",
+      "category": "media",
+      "source": "https://github.com/sharkdp/pastel",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "pastel",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "pastel"
+      ],
+      "install_notes": "brew: brew install pastel\ncargo: cargo install --locked pastel\nnix: nix profile install nixpkgs#pastel\nResmî: https://github.com/sharkdp/pastel\n"
+    },
+    {
+      "id": "patat",
+      "name": "patat",
+      "description": "Markdown'dan terminalde sunum yapar.",
+      "category": "productivity",
+      "source": "https://github.com/jaspervdj/patat",
+      "license": "GPL-2.0-only",
+      "executable": "patat",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "patat"
+      ],
+      "install_notes": "apt: sudo apt install patat\nbrew: brew install patat\nResmî: https://github.com/jaspervdj/patat\n"
     },
     {
       "id": "pdm",
@@ -12368,6 +14769,28 @@
         "perf"
       ],
       "install_notes": "pacman: sudo pacman -S perf\napt: sudo apt install linux-tools-generic\ndnf: sudo dnf install perf\nnix: nix profile install nixpkgs#perf\n"
+    },
+    {
+      "id": "pet",
+      "name": "pet",
+      "description": "Sık kullandığın komutları kaydeden ve arayan parça yöneticisi.",
+      "category": "shells",
+      "source": "https://github.com/knqyf263/pet",
+      "license": "MIT",
+      "executable": "pet",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "pet"
+      ],
+      "install_notes": "brew: brew install pet\nnix: nix profile install nixpkgs#pet\nResmî: https://github.com/knqyf263/pet\n"
     },
     {
       "id": "pfetch",
@@ -12533,6 +14956,28 @@
       "installs": 887
     },
     {
+      "id": "plakar",
+      "name": "plakar",
+      "description": "Şifreli ve tekilleştirilmiş yedekleme aracı.",
+      "category": "files",
+      "source": "https://github.com/PlakarKorp/plakar",
+      "license": "ISC",
+      "executable": "plakar",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "plakar"
+      ],
+      "install_notes": "brew: brew install plakar\nResmî: https://github.com/PlakarKorp/plakar\n"
+    },
+    {
       "id": "plandex",
       "name": "Plandex",
       "description": "Büyük kod tabanları için terminal AI geliştirme aracı.",
@@ -12592,6 +15037,30 @@
       ],
       "install_notes": "pacman: sudo pacman -S playerctl\napt: sudo apt install playerctl\ndnf: sudo dnf install playerctl\nnix: nix profile install nixpkgs#playerctl\nResmî: https://github.com/altdesktop/playerctl\n",
       "stars": 2985
+    },
+    {
+      "id": "pm2",
+      "name": "pm2",
+      "description": "Node.js uygulamalarını arka planda çalıştırır, yeniden başlatır ve izler.",
+      "category": "development",
+      "source": "https://github.com/Unitech/pm2",
+      "license": "AGPL-3.0-only",
+      "executable": "pm2",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "pm2"
+      ],
+      "install_notes": "npm: npm install -g pm2\nnix: nix profile install nixpkgs#pm2\nResmî: https://github.com/Unitech/pm2\n"
     },
     {
       "id": "pngquant",
@@ -13029,6 +15498,28 @@
       "installs": 764
     },
     {
+      "id": "proxelar",
+      "name": "proxelar",
+      "description": "HTTP trafiğini yerelde inceleyen ve değiştiren vekil sunucu.",
+      "category": "networking",
+      "source": "https://github.com/emanuele-em/proxelar",
+      "license": "MIT",
+      "executable": "proxelar",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "proxelar"
+      ],
+      "install_notes": "brew: brew install proxelar\ncargo: cargo install --locked proxelar\nnix: nix profile install nixpkgs#proxelar\nResmî: https://github.com/emanuele-em/proxelar\n"
+    },
+    {
       "id": "prs",
       "name": "prs",
       "description": "GPG ve git senkronlu parola yöneticisi CLI.",
@@ -13259,6 +15750,29 @@
       "installs": 684427
     },
     {
+      "id": "pyradio",
+      "name": "pyradio",
+      "description": "Terminalde internet radyosu dinler.",
+      "category": "media",
+      "source": "https://github.com/coderholic/pyradio",
+      "license": "MIT",
+      "executable": "pyradio",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "pyradio"
+      ],
+      "install_notes": "pipx: pipx install pyradio\nnix: nix profile install nixpkgs#pyradio\nResmî: https://github.com/coderholic/pyradio\n"
+    },
+    {
       "id": "pyright",
       "name": "pyright",
       "description": "Microsoft Python dil sunucusu CLI.",
@@ -13358,6 +15872,28 @@
       "installs": 70630
     },
     {
+      "id": "qrcp",
+      "name": "qrcp",
+      "description": "QR kod ile bilgisayardan telefona Wi-Fi üzerinden dosya aktarır.",
+      "category": "networking",
+      "source": "https://github.com/claudiodangelis/qrcp",
+      "license": "MIT",
+      "executable": "qrcp",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "qrcp"
+      ],
+      "install_notes": "brew: brew install qrcp\nResmî: https://github.com/claudiodangelis/qrcp\n"
+    },
+    {
       "id": "qsv",
       "name": "qsv",
       "description": "CSV/tabular veri işleme araç seti (xsv çatalı).",
@@ -13382,6 +15918,23 @@
       "install_notes": "pacman: sudo pacman -S qsv\ncargo: cargo install qsv\nbrew: brew install qsv\nnix: nix profile install nixpkgs#qsv\nResmî: https://github.com/dathere/qsv\n",
       "stars": 3978,
       "installs": 9374
+    },
+    {
+      "id": "quickemu",
+      "name": "quickemu",
+      "description": "Windows, macOS ve Linux sanal makinelerini tek komutla indirip çalıştırır.",
+      "category": "containers",
+      "source": "https://github.com/quickemu-project/quickemu",
+      "license": "MIT",
+      "executable": "quickemu",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#quickemu\nResmî: https://github.com/quickemu-project/quickemu\n"
     },
     {
       "id": "qwen-code",
@@ -13564,6 +16117,23 @@
       "installs": 1141
     },
     {
+      "id": "rclip",
+      "name": "rclip",
+      "description": "Görselleri yazdığın tarife göre yerelde arar.",
+      "category": "media",
+      "source": "https://github.com/yurijmikhalevich/rclip",
+      "license": "MIT",
+      "executable": "rclip",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#rclip\nResmî: https://github.com/yurijmikhalevich/rclip\n"
+    },
+    {
       "id": "rclone",
       "name": "rclone",
       "description": "Bulut depolama için rsync benzeri senkronizasyon.",
@@ -13614,6 +16184,28 @@
       "stars": 1324
     },
     {
+      "id": "recoverpy",
+      "name": "recoverpy",
+      "description": "Silinmiş veya üzerine yazılmış dosyaları etkileşimli olarak kurtarır.",
+      "category": "files",
+      "source": "https://github.com/PabloLec/RecoverPy",
+      "license": "GPL-3.0",
+      "executable": "recoverpy",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "recoverpy"
+      ],
+      "install_notes": "brew: brew install recoverpy\npipx: pipx install recoverpy\nResmî: https://github.com/PabloLec/RecoverPy\n"
+    },
+    {
       "id": "redis",
       "name": "redis-cli",
       "description": "Redis CLI.",
@@ -13639,6 +16231,28 @@
       "installs": 340975
     },
     {
+      "id": "reflex",
+      "name": "reflex",
+      "description": "Dosyalar değişince istediğin komutu çalıştırır.",
+      "category": "development",
+      "source": "https://github.com/cespare/reflex",
+      "license": "MIT",
+      "executable": "reflex",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "reflex"
+      ],
+      "install_notes": "apt: sudo apt install reflex\nbrew: brew install reflex\nnix: nix profile install nixpkgs#reflex\nResmî: https://github.com/cespare/reflex\n"
+    },
+    {
       "id": "regctl",
       "name": "regctl",
       "description": "Konteyner kayıt defteri CLI.",
@@ -13656,6 +16270,28 @@
       "install_notes": "nix: nix profile install nixpkgs#regctl\nResmî: https://github.com/regclient/regclient/releases\nbrew: brew install regclient\n",
       "stars": 1989,
       "installs": 2352
+    },
+    {
+      "id": "release-it",
+      "name": "release-it",
+      "description": "Sürüm numarası, etiket ve paket yayınlamayı otomatikleştirir.",
+      "category": "development",
+      "source": "https://github.com/release-it/release-it",
+      "license": "MIT",
+      "executable": "release-it",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "release-it"
+      ],
+      "install_notes": "brew: brew install release-it\nnpm: npm install -g release-it\nResmî: https://github.com/release-it/release-it\n"
     },
     {
       "id": "remind",
@@ -13705,6 +16341,30 @@
       ],
       "install_notes": "pacman: sudo pacman -S repgrep\nnix: nix profile install nixpkgs#repgrep\nÇalıştırılabilir: rgr\nResmî: https://github.com/acheronfail/repgrep\n",
       "stars": 550
+    },
+    {
+      "id": "repomix",
+      "name": "repomix",
+      "description": "Bir kod deposunu yapay zekâya verilecek tek bir dosyada toplar.",
+      "category": "ai",
+      "source": "https://github.com/yamadashy/repomix",
+      "license": "MIT",
+      "executable": "repomix",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "repomix"
+      ],
+      "install_notes": "npm: npm install -g repomix\nnix: nix profile install nixpkgs#repomix\nResmî: https://github.com/yamadashy/repomix\n"
     },
     {
       "id": "resterm",
@@ -13759,6 +16419,29 @@
       "installs": 25753
     },
     {
+      "id": "rich-cli",
+      "name": "rich-cli",
+      "description": "Markdown, JSON, CSV ve kodu terminalde renkli gösterir.",
+      "category": "files",
+      "source": "https://github.com/Textualize/rich-cli",
+      "license": "MIT",
+      "executable": "rich",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "rich-cli"
+      ],
+      "install_notes": "pipx: pipx install rich-cli\nnix: nix profile install nixpkgs#rich-cli\nResmî: https://github.com/Textualize/rich-cli\n"
+    },
+    {
       "id": "ripgrep",
       "name": "ripgrep (rg)",
       "description": "Çok hızlı dosya içeriği arama aracı.",
@@ -13799,6 +16482,28 @@
         "checksum_asset_pattern": "ripgrep-{version}-x86_64-unknown-linux-musl.tar.gz.sha256"
       },
       "stars": 70892
+    },
+    {
+      "id": "ripgrep-all",
+      "name": "ripgrep-all",
+      "description": "ripgrep'i PDF, e-kitap, Office belgesi ve arşivlerin içinde de arattırır.",
+      "category": "files",
+      "source": "https://github.com/phiresky/ripgrep-all",
+      "license": "AGPL-3.0-or-later",
+      "executable": "rga",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ripgrep-all"
+      ],
+      "install_notes": "brew: brew install ripgrep-all\ncargo: cargo install --locked ripgrep-all\nnix: nix profile install nixpkgs#ripgrep-all\nResmî: https://github.com/phiresky/ripgrep-all\n"
     },
     {
       "id": "rkhunter",
@@ -13850,6 +16555,28 @@
       "stars": 2489
     },
     {
+      "id": "roapi",
+      "name": "roapi",
+      "description": "CSV, JSON ve Parquet dosyalarından kodsuz API sunar.",
+      "category": "database",
+      "source": "https://github.com/roapi/roapi",
+      "license": "Apache-2.0",
+      "executable": "roapi",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "roapi"
+      ],
+      "install_notes": "brew: brew install roapi\nResmî: https://github.com/roapi/roapi\n"
+    },
+    {
       "id": "robotfindskitten",
       "name": "robotfindskitten",
       "description": "robotfindskitten zen oyunu.",
@@ -13872,6 +16599,50 @@
         "robotfindskitten"
       ],
       "install_notes": "pacman: sudo pacman -S robotfindskitten\napt: sudo apt install robotfindskitten\ndnf: sudo dnf install robotfindskitten\nnix: nix profile install nixpkgs#robotfindskitten\n"
+    },
+    {
+      "id": "rpg-cli",
+      "name": "rpg-cli",
+      "description": "Dosya sistemini zindana çeviren terminal RPG oyunu.",
+      "category": "games",
+      "source": "https://github.com/facundoolano/rpg-cli",
+      "license": "MIT",
+      "executable": "rpg-cli",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "rpg-cli"
+      ],
+      "install_notes": "brew: brew install rpg-cli\nnix: nix profile install nixpkgs#rpg-cli\nResmî: https://github.com/facundoolano/rpg-cli\n"
+    },
+    {
+      "id": "rsnapshot",
+      "name": "rsnapshot",
+      "description": "rsync ile anlık görüntü tarzında yedek alır.",
+      "category": "files",
+      "source": "https://github.com/rsnapshot/rsnapshot",
+      "license": "GPL-2.0",
+      "executable": "rsnapshot",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "rsnapshot"
+      ],
+      "install_notes": "brew: brew install rsnapshot\nResmî: https://github.com/rsnapshot/rsnapshot\n"
     },
     {
       "id": "rsync",
@@ -13897,6 +16668,28 @@
       ],
       "install_notes": "apt: sudo apt install rsync\nbrew: brew install rsync\npacman: sudo pacman -S rsync\ndnf: sudo dnf install rsync\nnix: nix profile install nixpkgs#rsync\nResmî: https://rsync.samba.org/\n",
       "installs": 143468
+    },
+    {
+      "id": "rtorrent",
+      "name": "rtorrent",
+      "description": "Terminalde çalışan BitTorrent istemcisi.",
+      "category": "networking",
+      "source": "https://github.com/rakshasa/rtorrent",
+      "license": "GPL-2.0",
+      "executable": "rtorrent",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "rtorrent"
+      ],
+      "install_notes": "brew: brew install rtorrent\nResmî: https://github.com/rakshasa/rtorrent\n"
     },
     {
       "id": "ruff",
@@ -14171,6 +16964,50 @@
       "installs": 9223
     },
     {
+      "id": "s5cmd",
+      "name": "s5cmd",
+      "description": "S3 ile çok hızlı, paralel dosya aktarımı yapar.",
+      "category": "cloud",
+      "source": "https://github.com/peak/s5cmd",
+      "license": "MIT",
+      "executable": "s5cmd",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "s5cmd"
+      ],
+      "install_notes": "brew: brew install s5cmd\nnix: nix profile install nixpkgs#s5cmd\nResmî: https://github.com/peak/s5cmd\n"
+    },
+    {
+      "id": "sad",
+      "name": "sad",
+      "description": "Dosyalarda önizlemeli bul ve değiştir yapar.",
+      "category": "files",
+      "source": "https://github.com/ms-jpq/sad",
+      "license": "MIT",
+      "executable": "sad",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sad"
+      ],
+      "install_notes": "brew: brew install sad\nnix: nix profile install nixpkgs#sad\nResmî: https://github.com/ms-jpq/sad\n"
+    },
+    {
       "id": "sc-im",
       "name": "sc-im",
       "description": "Terminal elektronik tablo (sc iyileştirmesi).",
@@ -14315,6 +17152,28 @@
       ],
       "install_notes": "pacman: sudo pacman -S screenfetch\napt: sudo apt install screenfetch\ndnf: sudo dnf install screenfetch\nnix: nix profile install nixpkgs#screenfetch\n",
       "stars": 4082
+    },
+    {
+      "id": "scriptisto",
+      "name": "scriptisto",
+      "description": "Derlenen dillerle de shebang betikleri yazmayı sağlar.",
+      "category": "development",
+      "source": "https://github.com/igor-petruk/scriptisto",
+      "license": "Apache-2.0",
+      "executable": "scriptisto",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "scriptisto"
+      ],
+      "install_notes": "brew: brew install scriptisto\ncargo: cargo install --locked scriptisto\nnix: nix profile install nixpkgs#scriptisto\nResmî: https://github.com/igor-petruk/scriptisto\n"
     },
     {
       "id": "sd",
@@ -14467,6 +17326,30 @@
       "stars": 2227
     },
     {
+      "id": "serve",
+      "name": "serve",
+      "description": "Bir klasörü tek komutla statik web sunucusu olarak yayınlar.",
+      "category": "web",
+      "source": "https://github.com/vercel/serve",
+      "license": "MIT",
+      "executable": "serve",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "serve"
+      ],
+      "install_notes": "npm: npm install -g serve\nnix: nix profile install nixpkgs#serve\nResmî: https://github.com/vercel/serve\n"
+    },
+    {
       "id": "sesh",
       "name": "sesh",
       "description": "tmux oturumları arasında akıllıca geçiş yapar.",
@@ -14491,6 +17374,52 @@
       "installs": 9453
     },
     {
+      "id": "shallow-backup",
+      "name": "shallow-backup",
+      "description": "Ayar dosyalarını ve paket listelerini git ile yedekler.",
+      "category": "files",
+      "source": "https://github.com/alichtman/shallow-backup",
+      "license": "MIT",
+      "executable": "shallow-backup",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "shallow-backup"
+      ],
+      "install_notes": "brew: brew install shallow-backup\npipx: pipx install shallow-backup\nResmî: https://github.com/alichtman/shallow-backup\n"
+    },
+    {
+      "id": "sharing",
+      "name": "sharing",
+      "description": "Dosya ve klasörleri QR kod ile ağdaki cihazlarla paylaşır.",
+      "category": "networking",
+      "source": "https://github.com/parvardegr/sharing",
+      "license": "MIT",
+      "executable": "sharing",
+      "install_method": "npm",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "npm",
+        "install",
+        "-g",
+        "easy-sharing"
+      ],
+      "install_notes": "npm: npm install -g easy-sharing\nnix: nix profile install nixpkgs#sharing\nResmî: https://github.com/parvardegr/sharing\n"
+    },
+    {
       "id": "shell-gpt",
       "name": "ShellGPT",
       "description": "ChatGPT destekli kabuk asistanı (sgpt).",
@@ -14513,6 +17442,28 @@
       ],
       "install_notes": "pipx: pipx install shell-gpt\nuv: uv tool install shell-gpt\nnix: nix profile install nixpkgs#shell-gpt\nResmî: https://github.com/TheR1D/shell_gpt\n",
       "stars": 12339
+    },
+    {
+      "id": "shell2http",
+      "name": "shell2http",
+      "description": "Kabuk komutlarını HTTP üzerinden çalıştıran küçük sunucu.",
+      "category": "networking",
+      "source": "https://github.com/msoap/shell2http",
+      "license": "MIT",
+      "executable": "shell2http",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "shell2http"
+      ],
+      "install_notes": "brew: brew install shell2http\nnix: nix profile install nixpkgs#shell2http\nResmî: https://github.com/msoap/shell2http\n"
     },
     {
       "id": "shellcheck",
@@ -14541,6 +17492,28 @@
       "installs": 204191
     },
     {
+      "id": "shellspec",
+      "name": "shellspec",
+      "description": "Kabuk betikleri için BDD test çatısı.",
+      "category": "development",
+      "source": "https://github.com/shellspec/shellspec",
+      "license": "MIT",
+      "executable": "shellspec",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "shellspec"
+      ],
+      "install_notes": "brew: brew install shellspec\nResmî: https://github.com/shellspec/shellspec\n"
+    },
+    {
       "id": "shfmt",
       "name": "shfmt",
       "description": "Kabuk betik biçimlendirici.",
@@ -14565,6 +17538,28 @@
       "install_notes": "pacman: sudo pacman -S shfmt\napt: sudo apt install shfmt\nnix: nix profile install nixpkgs#shfmt\ngo: go install mvdan.cc/sh/v3/cmd/shfmt@latest\nbrew: brew install shfmt\n",
       "stars": 9251,
       "installs": 90767
+    },
+    {
+      "id": "sift",
+      "name": "sift",
+      "description": "grep'e hızlı ve güçlü bir alternatif.",
+      "category": "files",
+      "source": "https://github.com/svent/sift",
+      "license": "GPL-3.0",
+      "executable": "sift",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sift"
+      ],
+      "install_notes": "brew: brew install sift\nResmî: https://github.com/svent/sift\n"
     },
     {
       "id": "signal-cli",
@@ -14787,6 +17782,74 @@
       "installs": 45698
     },
     {
+      "id": "smassh",
+      "name": "smassh",
+      "description": "Terminalde klavye hızı ölçen yazma oyunu.",
+      "category": "games",
+      "source": "https://github.com/kraanzu/smassh",
+      "license": "GPL-3.0-or-later",
+      "executable": "smassh",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "smassh"
+      ],
+      "install_notes": "pipx: pipx install smassh\nnix: nix profile install nixpkgs#smassh\nResmî: https://github.com/kraanzu/smassh\n"
+    },
+    {
+      "id": "smenu",
+      "name": "smenu",
+      "description": "Betiklerde kullanılabilecek etkileşimli terminal menüsü oluşturur.",
+      "category": "shells",
+      "source": "https://github.com/p-gen/smenu",
+      "license": "MPL-2.0",
+      "executable": "smenu",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "smenu"
+      ],
+      "install_notes": "apt: sudo apt install smenu\nbrew: brew install smenu\nnix: nix profile install nixpkgs#smenu\nResmî: https://github.com/p-gen/smenu\n"
+    },
+    {
+      "id": "snallygaster",
+      "name": "snallygaster",
+      "description": "Web sunucularında açıkta kalmış gizli dosyaları tarar.",
+      "category": "security",
+      "source": "https://github.com/hannob/snallygaster",
+      "license": "0BSD",
+      "executable": "snallygaster",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "snallygaster"
+      ],
+      "install_notes": "pipx: pipx install snallygaster\nnix: nix profile install nixpkgs#snallygaster\nResmî: https://github.com/hannob/snallygaster\n"
+    },
+    {
       "id": "snapd",
       "name": "snap",
       "description": "Canonical'ın Snap paketlerini kuran sistem servisi.",
@@ -14809,6 +17872,50 @@
         "snapd"
       ],
       "install_notes": "apt: sudo apt install snapd\ndnf: sudo dnf install snapd\nResmî: https://snapcraft.io/\n"
+    },
+    {
+      "id": "sngrep",
+      "name": "sngrep",
+      "description": "SIP mesaj akışlarını terminalde gösterir.",
+      "category": "networking",
+      "source": "https://github.com/irontec/sngrep",
+      "license": "GPL-3.0-or-later",
+      "executable": "sngrep",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sngrep"
+      ],
+      "install_notes": "apt: sudo apt install sngrep\nbrew: brew install sngrep\nnix: nix profile install nixpkgs#sngrep\nResmî: https://github.com/irontec/sngrep\n"
+    },
+    {
+      "id": "so",
+      "name": "so",
+      "description": "Stack Overflow'da terminalden arama yapar.",
+      "category": "web",
+      "source": "https://github.com/samtay/so",
+      "license": "MIT",
+      "executable": "so",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "so"
+      ],
+      "install_notes": "brew: brew install so\ncargo: cargo install --locked so\nnix: nix profile install nixpkgs#so\nResmî: https://github.com/samtay/so\n"
     },
     {
       "id": "socat",
@@ -14835,6 +17942,29 @@
       "install_notes": "pacman: sudo pacman -S socat\napt: sudo apt install socat\ndnf: sudo dnf install socat\nbrew: brew install socat\nnix: nix profile install nixpkgs#socat\n",
       "stars": 338,
       "installs": 66330
+    },
+    {
+      "id": "socialscan",
+      "name": "socialscan",
+      "description": "Bir kullanıcı adı veya e-postanın sitelerde kayıtlı olup olmadığını kontrol eder.",
+      "category": "security",
+      "source": "https://github.com/iojw/socialscan",
+      "license": "MPL-2.0",
+      "executable": "socialscan",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "socialscan"
+      ],
+      "install_notes": "pipx: pipx install socialscan\nnix: nix profile install nixpkgs#socialscan\nResmî: https://github.com/iojw/socialscan\n"
     },
     {
       "id": "soft-serve",
@@ -14929,6 +18059,30 @@
       "stars": 14027
     },
     {
+      "id": "spotatui",
+      "name": "spotatui",
+      "description": "Spotify'ı terminalden kontrol eden müzik çalar.",
+      "category": "media",
+      "source": "https://github.com/LargeModGames/spotatui",
+      "license": "MIT",
+      "executable": "spotatui",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "spotatui"
+      ],
+      "install_notes": "cargo: cargo install --locked spotatui\nnix: nix profile install nixpkgs#spotatui\nResmî: https://github.com/LargeModGames/spotatui\n"
+    },
+    {
       "id": "spotdl",
       "name": "spotDL",
       "description": "Spotify listelerindeki şarkıları eşleşen kaynaklardan indirir.",
@@ -14979,6 +18133,28 @@
       "installs": 7310
     },
     {
+      "id": "sq",
+      "name": "sq",
+      "description": "Farklı veritabanları ve dosyalar üzerinde jq tarzı sorgu çalıştırır.",
+      "category": "database",
+      "source": "https://github.com/neilotoole/sq",
+      "license": "MIT",
+      "executable": "sq",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sq"
+      ],
+      "install_notes": "brew: brew install sq\nResmî: https://github.com/neilotoole/sq\n"
+    },
+    {
       "id": "sqlfluff",
       "name": "SQLFluff",
       "description": "SQL için linter ve biçimlendirici.",
@@ -15000,6 +18176,29 @@
       ],
       "install_notes": "pacman: sudo pacman -S sqlfluff\napt: sudo apt install sqlfluff\nbrew: brew install sqlfluff\npipx: pipx install sqlfluff\nnix: nix profile install nixpkgs#sqlfluff\nResmî: https://sqlfluff.com/\n",
       "installs": 8032
+    },
+    {
+      "id": "sqlit",
+      "name": "sqlit",
+      "description": "SQL veritabanlarına bağlanmak için kullanımı kolay terminal arayüzü.",
+      "category": "database",
+      "source": "https://github.com/Maxteabag/sqlit",
+      "license": "MIT",
+      "executable": "sqlit",
+      "install_method": "pipx",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "pipx",
+        "install",
+        "sqlit-tui"
+      ],
+      "install_notes": "pipx: pipx install sqlit-tui\nnix: nix profile install nixpkgs#sqlit-tui\nResmî: https://github.com/Maxteabag/sqlit\n"
     },
     {
       "id": "sqlite-utils",
@@ -15100,6 +18299,145 @@
       "installs": 1058
     },
     {
+      "id": "ssh-chat",
+      "name": "ssh-chat",
+      "description": "SSH üzerinden çalışan sohbet sunucusu.",
+      "category": "messaging",
+      "source": "https://github.com/shazow/ssh-chat",
+      "license": "MIT",
+      "executable": "ssh-chat",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#ssh-chat\nResmî: https://github.com/shazow/ssh-chat\n"
+    },
+    {
+      "id": "sshamble",
+      "name": "sshamble",
+      "description": "SSH sunucularını güvenlik açıklarına karşı test eder.",
+      "category": "security",
+      "source": "https://github.com/runZeroInc/sshamble",
+      "license": "BSD-2-Clause",
+      "executable": "sshamble",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#sshamble\nResmî: https://github.com/runZeroInc/sshamble\n"
+    },
+    {
+      "id": "sshfs",
+      "name": "sshfs",
+      "description": "Uzak bir sunucudaki klasörü SSH ile yerel klasör gibi bağlar.",
+      "category": "files",
+      "source": "https://github.com/libfuse/sshfs",
+      "license": "GPL-2.0-or-later",
+      "executable": "sshfs",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sshfs"
+      ],
+      "install_notes": "apt: sudo apt install sshfs\nbrew: brew install sshfs\nnix: nix profile install nixpkgs#sshfs\nResmî: https://github.com/libfuse/sshfs\n"
+    },
+    {
+      "id": "sshm",
+      "name": "sshm",
+      "description": "SSH sunucularını yöneten şık terminal aracı.",
+      "category": "networking",
+      "source": "https://github.com/Gu1llaum-3/sshm",
+      "license": "MIT",
+      "executable": "sshm",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#sshm\nResmî: https://github.com/Gu1llaum-3/sshm\n"
+    },
+    {
+      "id": "sshs",
+      "name": "sshs",
+      "description": "SSH ayarlarındaki sunuculara terminal arayüzünden bağlanır.",
+      "category": "networking",
+      "source": "https://github.com/quantumsheep/sshs",
+      "license": "MIT",
+      "executable": "sshs",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sshs"
+      ],
+      "install_notes": "brew: brew install sshs\nnix: nix profile install nixpkgs#sshs\nResmî: https://github.com/quantumsheep/sshs\n"
+    },
+    {
+      "id": "sshuttle",
+      "name": "sshuttle",
+      "description": "SSH bağlantısı üzerinden basit bir VPN gibi trafik yönlendirir.",
+      "category": "networking",
+      "source": "https://github.com/sshuttle/sshuttle",
+      "license": "LGPL-2.1-or-later",
+      "executable": "sshuttle",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sshuttle"
+      ],
+      "install_notes": "apt: sudo apt install sshuttle\nbrew: brew install sshuttle\nnix: nix profile install nixpkgs#sshuttle\nResmî: https://github.com/sshuttle/sshuttle\n"
+    },
+    {
+      "id": "sshx",
+      "name": "sshx",
+      "description": "Terminali web üzerinden başkalarıyla canlı ve ortak kullanır.",
+      "category": "networking",
+      "source": "https://github.com/ekzhang/sshx",
+      "license": "MIT",
+      "executable": "sshx",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "sshx"
+      ],
+      "install_notes": "brew: brew install sshx\ncargo: cargo install --locked sshx\nnix: nix profile install nixpkgs#sshx\nResmî: https://github.com/ekzhang/sshx\n"
+    },
+    {
       "id": "starship",
       "name": "Starship",
       "description": "Hızlı, özelleştirilebilir kabuk istemi.",
@@ -15121,6 +18459,30 @@
       ],
       "install_notes": "pacman: sudo pacman -S starship\nnix: nix profile install nixpkgs#starship\ncurl: curl -sS https://starship.rs/install.sh | sh\nbrew: brew install starship\nResmî: https://starship.rs/guide/#%F0%9F%9A%80-installation\n",
       "installs": 274336
+    },
+    {
+      "id": "steam-tui",
+      "name": "Steam TUI",
+      "description": "steamcmd için terminal arayüzü.",
+      "category": "games",
+      "source": "https://github.com/dmadisetti/steam-tui",
+      "license": "MIT",
+      "executable": "steam-tui",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "steam-tui"
+      ],
+      "install_notes": "cargo: cargo install --locked steam-tui\nnix: nix profile install nixpkgs#steam-tui\nResmî: https://github.com/dmadisetti/steam-tui\n"
     },
     {
       "id": "step-cli",
@@ -15374,6 +18736,45 @@
       "installs": 8692
     },
     {
+      "id": "surge",
+      "name": "surge",
+      "description": "Hızlı terminal indirme yöneticisi.",
+      "category": "networking",
+      "source": "https://github.com/SurgeDM/Surge",
+      "license": "MIT",
+      "executable": "surge",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#surge-downloader\nResmî: https://github.com/SurgeDM/Surge\n"
+    },
+    {
+      "id": "svgo",
+      "name": "svgo",
+      "description": "SVG dosyalarını gereksiz verilerden arındırıp küçültür.",
+      "category": "media",
+      "source": "https://github.com/svg/svgo",
+      "license": "MIT",
+      "executable": "svgo",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "svgo"
+      ],
+      "install_notes": "brew: brew install svgo\nnpm: npm install -g svgo\nnix: nix profile install nixpkgs#svgo\nResmî: https://github.com/svg/svgo\n"
+    },
+    {
       "id": "syft",
       "name": "syft",
       "description": "Konteyner ve dosya sistemlerinden SBOM üretici (Anchore).",
@@ -15475,6 +18876,54 @@
       "stars": 2121
     },
     {
+      "id": "systemd-manager-tui",
+      "name": "systemd-manager-tui",
+      "description": "systemd servislerini terminal arayüzünden yönetir.",
+      "category": "system",
+      "source": "https://github.com/matheus-git/systemd-manager-tui",
+      "license": "MIT",
+      "executable": "systemd-manager-tui",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "systemd-manager-tui"
+      ],
+      "install_notes": "cargo: cargo install --locked systemd-manager-tui\nnix: nix profile install nixpkgs#systemd-manager-tui\nResmî: https://github.com/matheus-git/systemd-manager-tui\n"
+    },
+    {
+      "id": "systeroid",
+      "name": "systeroid",
+      "description": "sysctl ayarlarını terminal arayüzüyle inceler ve değiştirir.",
+      "category": "system",
+      "source": "https://github.com/orhun/systeroid",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "systeroid",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "systeroid"
+      ],
+      "install_notes": "cargo: cargo install --locked systeroid\nnix: nix profile install nixpkgs#systeroid\nResmî: https://github.com/orhun/systeroid\n"
+    },
+    {
       "id": "sysz",
       "name": "sysz",
       "description": "systemctl için fzf tabanlı TUI.",
@@ -15491,6 +18940,28 @@
       "trust_class": "D",
       "install_notes": "nix: nix profile install nixpkgs#sysz\ncurl: curl -fsSL https://github.com/joehillen/sysz/releases/latest/download/sysz -o ~/.local/bin/sysz && chmod +x ~/.local/bin/sysz\nResmî: https://github.com/joehillen/sysz\n",
       "stars": 1889
+    },
+    {
+      "id": "t-rec",
+      "name": "t-rec",
+      "description": "Terminal kaydını GIF veya MP4 olarak çeker.",
+      "category": "media",
+      "source": "https://github.com/sassman/t-rec-rs",
+      "license": "GPL-3.0-only",
+      "executable": "t-rec",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "t-rec"
+      ],
+      "install_notes": "brew: brew install t-rec\ncargo: cargo install --locked t-rec\nnix: nix profile install nixpkgs#t-rec\nResmî: https://github.com/sassman/t-rec-rs\n"
     },
     {
       "id": "tabiew",
@@ -15592,6 +19063,23 @@
       "installs": 6754
     },
     {
+      "id": "taskbook",
+      "name": "taskbook",
+      "description": "Terminalde görev, pano ve not tutmaya yarar.",
+      "category": "productivity",
+      "source": "https://github.com/klaudiosinani/taskbook",
+      "license": "MIT",
+      "executable": "tb",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#taskbook\nResmî: https://github.com/klaudiosinani/taskbook\n"
+    },
+    {
       "id": "taskell",
       "name": "taskell",
       "description": "Terminal içinde Kanban panosu.",
@@ -15689,6 +19177,45 @@
       "installs": 2494
     },
     {
+      "id": "tdf",
+      "name": "tdf",
+      "description": "PDF dosyalarını terminalde görüntüler.",
+      "category": "media",
+      "source": "https://github.com/itsjunetime/tdf",
+      "license": "AGPL-3.0-only",
+      "executable": "tdf",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tdf"
+      ],
+      "install_notes": "brew: brew install tdf\nnix: nix profile install nixpkgs#tdf\nResmî: https://github.com/itsjunetime/tdf\n"
+    },
+    {
+      "id": "tdl",
+      "name": "tdl",
+      "description": "Telegram'dan toplu dosya indirme ve aktarma aracı.",
+      "category": "messaging",
+      "source": "https://github.com/iyear/tdl",
+      "license": "AGPL-3.0-only",
+      "executable": "tdl",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#tdl\nResmî: https://github.com/iyear/tdl\n"
+    },
+    {
       "id": "tea",
       "name": "tea",
       "description": "Gitea CLI.",
@@ -15756,6 +19283,50 @@
       "stars": 6466
     },
     {
+      "id": "teller",
+      "name": "teller",
+      "description": "Gizli anahtarları farklı kasalardan alıp komutlara güvenle verir.",
+      "category": "security",
+      "source": "https://github.com/tellerops/teller",
+      "license": "Apache-2.0",
+      "executable": "teller",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "teller"
+      ],
+      "install_notes": "brew: brew install teller\ncargo: cargo install --locked teller\nnix: nix profile install nixpkgs#teller\nResmî: https://github.com/tellerops/teller\n"
+    },
+    {
+      "id": "tere",
+      "name": "tere",
+      "description": "Klasörler arasında hızla gezinip cd yapmayı kolaylaştırır.",
+      "category": "files",
+      "source": "https://github.com/mgunyho/tere",
+      "license": "EUPL-1.2",
+      "executable": "tere",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tere"
+      ],
+      "install_notes": "brew: brew install tere\ncargo: cargo install --locked tere\nnix: nix profile install nixpkgs#tere\nResmî: https://github.com/mgunyho/tere\n"
+    },
+    {
       "id": "termframe",
       "name": "termframe",
       "description": "Terminal ekran kaydı / çerçeve aracı.",
@@ -15780,6 +19351,28 @@
       ],
       "install_notes": "cargo: cargo install --locked --git https://github.com/pamburus/termframe.git\nbrew: brew install termframe\nResmî: https://github.com/pamburus/termframe\n",
       "stars": 148
+    },
+    {
+      "id": "terminal-image-viewer",
+      "name": "TerminalImageViewer",
+      "description": "Görselleri terminalde renkli olarak gösterir.",
+      "category": "media",
+      "source": "https://github.com/stefanhaustein/TerminalImageViewer",
+      "license": "Apache-2.0",
+      "executable": "tiv",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "terminalimageviewer"
+      ],
+      "install_notes": "apt: sudo apt install tiv\nbrew: brew install terminalimageviewer\nnix: nix profile install nixpkgs#tiv\nResmî: https://github.com/stefanhaustein/TerminalImageViewer\n"
     },
     {
       "id": "terminal-parrot",
@@ -16041,6 +19634,30 @@
       "installs": 1003
     },
     {
+      "id": "tgt",
+      "name": "tgt",
+      "description": "Telegram için terminal istemcisi.",
+      "category": "messaging",
+      "source": "https://github.com/FedericoBruzzone/tgt",
+      "license": "Apache-2.0",
+      "executable": "tgt",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "tgt"
+      ],
+      "install_notes": "cargo: cargo install --locked tgt\nResmî: https://github.com/FedericoBruzzone/tgt\n"
+    },
+    {
       "id": "thefuck",
       "name": "thefuck",
       "description": "Yanlış komutu düzeltme sihirbazı.",
@@ -16188,6 +19805,23 @@
       "installs": 111728
     },
     {
+      "id": "timetrap",
+      "name": "timetrap",
+      "description": "Komut satırından çalışma süresi takibi yapar.",
+      "category": "productivity",
+      "source": "https://github.com/samg/timetrap",
+      "license": "MIT",
+      "executable": "t",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#timetrap\nResmî: https://github.com/samg/timetrap\n"
+    },
+    {
       "id": "timewarrior",
       "name": "timew",
       "description": "Zaman takibi (Timewarrior).",
@@ -16313,6 +19947,28 @@
       "stars": 64370
     },
     {
+      "id": "tldx",
+      "name": "tldx",
+      "description": "Alan adlarının boşta olup olmadığını toplu olarak kontrol eder.",
+      "category": "web",
+      "source": "https://github.com/brandonyoungdev/tldx",
+      "license": "Apache-2.0",
+      "executable": "tldx",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tldx"
+      ],
+      "install_notes": "brew: brew install tldx\nnix: nix profile install nixpkgs#tldx\nResmî: https://github.com/brandonyoungdev/tldx\n"
+    },
+    {
       "id": "tlp",
       "name": "TLP",
       "description": "Dizüstü bilgisayarlarda pil ömrünü uzatan güç yönetimi.",
@@ -16335,6 +19991,28 @@
         "tlp"
       ],
       "install_notes": "pacman: sudo pacman -S tlp\napt: sudo apt install tlp\ndnf: sudo dnf install tlp\nnix: nix profile install nixpkgs#tlp\nResmî: https://linrunner.de/tlp/\n"
+    },
+    {
+      "id": "tmate",
+      "name": "tmate",
+      "description": "Terminal oturumunu anında başkalarıyla paylaşır.",
+      "category": "shells",
+      "source": "https://github.com/tmate-io/tmate",
+      "license": "MIT",
+      "executable": "tmate",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tmate"
+      ],
+      "install_notes": "brew: brew install tmate\nnix: nix profile install nixpkgs#tmate\nResmî: https://github.com/tmate-io/tmate\n"
     },
     {
       "id": "tmatrix",
@@ -16603,6 +20281,74 @@
       "installs": 51048
     },
     {
+      "id": "torrra",
+      "name": "torrra",
+      "description": "Terminalden torrent arayıp indirir.",
+      "category": "networking",
+      "source": "https://github.com/stabldev/torrra",
+      "license": "MIT",
+      "executable": "torrra",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "torrra"
+      ],
+      "install_notes": "brew: brew install torrra\npipx: pipx install torrra\nResmî: https://github.com/stabldev/torrra\n"
+    },
+    {
+      "id": "toxic",
+      "name": "toxic",
+      "description": "Tox ağı için terminal sohbet istemcisi.",
+      "category": "messaging",
+      "source": "https://github.com/JFreegman/toxic",
+      "license": "GPL-3.0",
+      "executable": "toxic",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "toxic"
+      ],
+      "install_notes": "apt: sudo apt install toxic\nResmî: https://github.com/JFreegman/toxic\n"
+    },
+    {
+      "id": "tproxy",
+      "name": "tproxy",
+      "description": "TCP bağlantılarını vekil olarak dinleyip analiz eder.",
+      "category": "networking",
+      "source": "https://github.com/kevwan/tproxy",
+      "license": "MIT",
+      "executable": "tproxy",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tproxy"
+      ],
+      "install_notes": "brew: brew install tproxy\nnix: nix profile install nixpkgs#tproxy\nResmî: https://github.com/kevwan/tproxy\n"
+    },
+    {
       "id": "translate-shell",
       "name": "trans",
       "description": "Google Translate CLI (translate-shell).",
@@ -16777,6 +20523,72 @@
       "installs": 63542
     },
     {
+      "id": "trurl",
+      "name": "trurl",
+      "description": "URL'leri ayrıştırır ve parçalarını düzenler.",
+      "category": "networking",
+      "source": "https://github.com/curl/trurl",
+      "license": "curl",
+      "executable": "trurl",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "trurl"
+      ],
+      "install_notes": "apt: sudo apt install trurl\nbrew: brew install trurl\nResmî: https://github.com/curl/trurl\n"
+    },
+    {
+      "id": "trzsz-ssh",
+      "name": "trzsz-ssh",
+      "description": "Dosya aktarımı ve sunucu seçimi gibi eklerle gelen ssh istemcisi.",
+      "category": "networking",
+      "source": "https://github.com/trzsz/trzsz-ssh",
+      "license": "MIT",
+      "executable": "tssh",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "trzsz-ssh"
+      ],
+      "install_notes": "brew: brew install trzsz-ssh\nResmî: https://github.com/trzsz/trzsz-ssh\n"
+    },
+    {
+      "id": "ttl",
+      "name": "ttl",
+      "description": "Canlı terminal arayüzlü modern traceroute.",
+      "category": "networking",
+      "source": "https://github.com/lance0/ttl",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "ttl",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ttl"
+      ],
+      "install_notes": "brew: brew install ttl\ncargo: cargo install --locked ttl\nnix: nix profile install nixpkgs#ttl\nResmî: https://github.com/lance0/ttl\n"
+    },
+    {
       "id": "tts",
       "name": "tts",
       "description": "Coqui TTS komut satırı ses sentezi.",
@@ -16876,6 +20688,28 @@
       "installs": 135
     },
     {
+      "id": "ttyd",
+      "name": "ttyd",
+      "description": "Terminalini web tarayıcısı üzerinden paylaşır.",
+      "category": "networking",
+      "source": "https://github.com/tsl0922/ttyd",
+      "license": "MIT",
+      "executable": "ttyd",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ttyd"
+      ],
+      "install_notes": "brew: brew install ttyd\nnix: nix profile install nixpkgs#ttyd\nResmî: https://github.com/tsl0922/ttyd\n"
+    },
+    {
       "id": "ttygif",
       "name": "ttygif",
       "description": "ttyrec → GIF dönüştürücü.",
@@ -16924,6 +20758,50 @@
       "stars": 1622
     },
     {
+      "id": "ttyplot",
+      "name": "ttyplot",
+      "description": "Gelen verilerden terminalde canlı grafik çizer.",
+      "category": "panels",
+      "source": "https://github.com/tenox7/ttyplot",
+      "license": "Apache-2.0",
+      "executable": "ttyplot",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "ttyplot"
+      ],
+      "install_notes": "apt: sudo apt install ttyplot\nbrew: brew install ttyplot\nnix: nix profile install nixpkgs#ttyplot\nResmî: https://github.com/tenox7/ttyplot\n"
+    },
+    {
+      "id": "tuios",
+      "name": "tuios",
+      "description": "Terminal içinde döşemeli pencere yöneticisi.",
+      "category": "productivity",
+      "source": "https://github.com/Gaurav-Gosain/tuios",
+      "license": "MIT",
+      "executable": "tuios",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "tuios"
+      ],
+      "install_notes": "brew: brew install tuios\nnix: nix profile install nixpkgs#tuios\nResmî: https://github.com/Gaurav-Gosain/tuios\n"
+    },
+    {
       "id": "tut",
       "name": "tut",
       "description": "Mastodon için TUI istemcisi.",
@@ -16946,6 +20824,30 @@
       "install_notes": "nix: nix profile install nixpkgs#tut\ngo: go install github.com/RasmusLindroth/tut@latest\nbrew: brew install tut\nResmî: https://github.com/RasmusLindroth/tut#installing\n",
       "stars": 501,
       "installs": 77
+    },
+    {
+      "id": "twin",
+      "name": "twin",
+      "description": "Metin modunda pencere ortamı ve terminal çoklayıcı.",
+      "category": "shells",
+      "source": "https://github.com/cosmos72/twin",
+      "license": "GPL-2.0",
+      "executable": "twin",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "twin"
+      ],
+      "install_notes": "apt: sudo apt install twin\nResmî: https://github.com/cosmos72/twin\n"
     },
     {
       "id": "typescript",
@@ -17114,6 +21016,28 @@
       "stars": 1951
     },
     {
+      "id": "unison",
+      "name": "unison",
+      "description": "İki klasörü iki yönlü eşitleyen dosya eşitleme aracı.",
+      "category": "networking",
+      "source": "https://github.com/bcpierce00/unison",
+      "license": "GPL-3.0",
+      "executable": "unison",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "unison"
+      ],
+      "install_notes": "brew: brew install unison\nResmî: https://github.com/bcpierce00/unison\n"
+    },
+    {
       "id": "units",
       "name": "GNU units",
       "description": "Birimler arasında dönüşüm yapar.",
@@ -17188,6 +21112,45 @@
         "repo": "Owloops/updo"
       },
       "stars": 1152
+    },
+    {
+      "id": "upterm",
+      "name": "upterm",
+      "description": "Terminali güvenli biçimde başkalarıyla paylaşır.",
+      "category": "networking",
+      "source": "https://github.com/owenthereal/upterm",
+      "license": "Apache-2.0",
+      "executable": "upterm",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "upterm"
+      ],
+      "install_notes": "brew: brew install upterm\nResmî: https://github.com/owenthereal/upterm\n"
+    },
+    {
+      "id": "urlhunter",
+      "name": "urlhunter",
+      "description": "Kısaltılmış bağlantılarda açığa çıkmış URL'leri arar.",
+      "category": "security",
+      "source": "https://github.com/utkusen/urlhunter",
+      "license": "MIT",
+      "executable": "urlhunter",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#urlhunter\nResmî: https://github.com/utkusen/urlhunter\n"
     },
     {
       "id": "urlscan",
@@ -17465,6 +21428,28 @@
       "install_notes": "npm: npm install -g vercel\nResmî: https://vercel.com/docs/cli\n"
     },
     {
+      "id": "vet",
+      "name": "vet",
+      "description": "Açık kaynak bağımlılıklarını zararlı paketlere karşı denetler.",
+      "category": "security",
+      "source": "https://github.com/safedep/vet",
+      "license": "Apache-2.0",
+      "executable": "vet",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "vet"
+      ],
+      "install_notes": "brew: brew install vet\nResmî: https://github.com/safedep/vet\n"
+    },
+    {
       "id": "vhs",
       "name": "vhs",
       "description": "Charmbracelet terminal GIF kaydı.",
@@ -17663,6 +21648,28 @@
       "stars": 3320
     },
     {
+      "id": "vivid",
+      "name": "vivid",
+      "description": "Temalı LS_COLORS renk ayarları üretir.",
+      "category": "files",
+      "source": "https://github.com/sharkdp/vivid",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "vivid",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "vivid"
+      ],
+      "install_notes": "apt: sudo apt install vivid\nbrew: brew install vivid\ncargo: cargo install --locked vivid\nnix: nix profile install nixpkgs#vivid\nResmî: https://github.com/sharkdp/vivid\n"
+    },
+    {
       "id": "volta",
       "name": "Volta",
       "description": "Proje başına Node.js ve araç sürümlerini sabitler.",
@@ -17713,6 +21720,23 @@
       "installs": 2086
     },
     {
+      "id": "vtm",
+      "name": "vtm",
+      "description": "Metin tabanlı masaüstü ortamı; pencereler terminal içinde açılır.",
+      "category": "shells",
+      "source": "https://github.com/directvt/vtm",
+      "license": "MIT",
+      "executable": "vtm",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#vtm\nResmî: https://github.com/directvt/vtm\n"
+    },
+    {
       "id": "w3m",
       "name": "w3m",
       "description": "Metin tabanlı web tarayıcı.",
@@ -17737,6 +21761,28 @@
       "install_notes": "apt: sudo apt install w3m\nbrew: brew install w3m\npacman: sudo pacman -S w3m\ndnf: sudo dnf install w3m\nnix: nix profile install nixpkgs#w3m\nResmî: https://w3m.sourceforge.net/\n",
       "stars": 1093,
       "installs": 11594
+    },
+    {
+      "id": "walk",
+      "name": "walk",
+      "description": "Klasörler arasında hızla gezinen terminal dosya yöneticisi.",
+      "category": "files",
+      "source": "https://github.com/antonmedv/walk",
+      "license": "MIT",
+      "executable": "walk",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "walk"
+      ],
+      "install_notes": "brew: brew install walk\nnix: nix profile install nixpkgs#walk\nResmî: https://github.com/antonmedv/walk\n"
     },
     {
       "id": "wander",
@@ -17855,6 +21901,30 @@
       "trust_class": "D",
       "install_notes": "Kaynak: https://github.com/AnotherFoxGuy/weatherspect\nResmî: https://github.com/AnotherFoxGuy/weatherspect\n",
       "stars": 8
+    },
+    {
+      "id": "weathr",
+      "name": "weathr",
+      "description": "Hava durumunu ASCII animasyonla gösterir.",
+      "category": "daily",
+      "source": "https://github.com/Veirt/weathr",
+      "license": "GPL-3.0-or-later",
+      "executable": "weathr",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "weathr"
+      ],
+      "install_notes": "cargo: cargo install --locked weathr\nnix: nix profile install nixpkgs#weathr\nResmî: https://github.com/Veirt/weathr\n"
     },
     {
       "id": "websocat",
@@ -18047,6 +22117,30 @@
       "install_notes": "pacman: sudo pacman -S wireguard-tools\napt: sudo apt install wireguard-tools\ndnf: sudo dnf install wireguard-tools\nnix: nix profile install nixpkgs#wireguard-tools\nKomutlar: wg (tünel yapılandırma ve anahtar üretimi) ve wg-quick (bash tabanlı hızlı kurulum).\nSistem izinleri: wg-quick arayüz oluşturma ve yönlendirme için root (CAP_NET_ADMIN) gerektirir; up/down komutları sudo ile çalıştırılmalıdır.\nwireguard çekirdek modülü gerekir; yoksa wireguard-go kullanıcı alanı uygulamasına düşer.\nResmî: https://www.wireguard.com/\n"
     },
     {
+      "id": "wiremix",
+      "name": "wiremix",
+      "description": "PipeWire için terminal ses karıştırıcı.",
+      "category": "media",
+      "source": "https://github.com/tsowell/wiremix",
+      "license": "Apache-2.0 OR MIT",
+      "executable": "wiremix",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "wiremix"
+      ],
+      "install_notes": "cargo: cargo install --locked wiremix\nnix: nix profile install nixpkgs#wiremix\nResmî: https://github.com/tsowell/wiremix\n"
+    },
+    {
       "id": "wireshark-cli",
       "name": "tshark",
       "description": "Wireshark CLI (tshark).",
@@ -18148,6 +22242,50 @@
       "install_notes": "pacman: sudo pacman -S wrangler\nnpm: npm install -g wrangler\nnix: nix profile install nixpkgs#wrangler\nResmî: https://developers.cloudflare.com/workers/wrangler/\n"
     },
     {
+      "id": "write-good",
+      "name": "write-good",
+      "description": "İngilizce metinlerdeki zayıf ifadeleri işaretler.",
+      "category": "editors",
+      "source": "https://github.com/btford/write-good",
+      "license": "MIT",
+      "executable": "write-good",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "write-good"
+      ],
+      "install_notes": "brew: brew install write-good\nnpm: npm install -g write-good\nnix: nix profile install nixpkgs#write-good\nResmî: https://github.com/btford/write-good\n"
+    },
+    {
+      "id": "wrkflw",
+      "name": "wrkflw",
+      "description": "GitHub Actions iş akışlarını yerelde doğrular ve çalıştırır.",
+      "category": "git",
+      "source": "https://github.com/bahdotsh/wrkflw",
+      "license": "MIT",
+      "executable": "wrkflw",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "wrkflw"
+      ],
+      "install_notes": "brew: brew install wrkflw\ncargo: cargo install --locked wrkflw\nnix: nix profile install nixpkgs#wrkflw\nResmî: https://github.com/bahdotsh/wrkflw\n"
+    },
+    {
       "id": "wtfutil",
       "name": "wtfutil",
       "description": "Kişisel bilgi panosu; widget'larla terminal dashboard.",
@@ -18169,6 +22307,30 @@
       ],
       "install_notes": "brew: brew install wtfutil\nnix: nix profile install nixpkgs#wtfutil\nResmî: https://wtfutil.com/\n",
       "installs": 3405
+    },
+    {
+      "id": "wuzz",
+      "name": "wuzz",
+      "description": "HTTP isteklerini etkileşimli olarak hazırlayıp incelemeye yarar.",
+      "category": "networking",
+      "source": "https://github.com/asciimoo/wuzz",
+      "license": "AGPL-3.0-only",
+      "executable": "wuzz",
+      "install_method": "apt",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "elevated",
+      "trust_class": "A",
+      "install_command": [
+        "sudo",
+        "apt",
+        "install",
+        "-y",
+        "wuzz"
+      ],
+      "install_notes": "apt: sudo apt install wuzz\nnix: nix profile install nixpkgs#wuzz\nResmî: https://github.com/asciimoo/wuzz\n"
     },
     {
       "id": "xh",
@@ -18194,6 +22356,28 @@
       "install_notes": "pacman: sudo pacman -S xh\ncargo: cargo install xh\nbrew: brew install xh\nnix: nix profile install nixpkgs#xh\nResmî: https://github.com/ducaale/xh#installation\n",
       "stars": 8351,
       "installs": 14996
+    },
+    {
+      "id": "xleak",
+      "name": "xleak",
+      "description": "Excel dosyalarını terminalde görüntüler.",
+      "category": "productivity",
+      "source": "https://github.com/bgreenwell/xleak",
+      "license": "MIT",
+      "executable": "xleak",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "xleak"
+      ],
+      "install_notes": "brew: brew install xleak\ncargo: cargo install --locked xleak\nnix: nix profile install nixpkgs#xleak\nResmî: https://github.com/bgreenwell/xleak\n"
     },
     {
       "id": "xonsh",
@@ -18245,6 +22429,28 @@
       "stars": 4860
     },
     {
+      "id": "xq",
+      "name": "xq",
+      "description": "XML ve HTML'i güzelleştirir ve içinden veri çeker.",
+      "category": "database",
+      "source": "https://github.com/sibprogrammer/xq",
+      "license": "MIT",
+      "executable": "xq",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "xq"
+      ],
+      "install_notes": "apt: sudo apt install xq\nbrew: brew install xq\nnix: nix profile install nixpkgs#xq-xml\nResmî: https://github.com/sibprogrammer/xq\n"
+    },
+    {
       "id": "xsv",
       "name": "xsv",
       "description": "Hızlı CSV komut satırı araç seti.",
@@ -18268,6 +22474,28 @@
       "install_notes": "pacman: sudo pacman -S xsv\ncargo: cargo install xsv\nbrew: brew install xsv\nResmî: https://github.com/BurntSushi/xsv\n",
       "stars": 10875,
       "installs": 971
+    },
+    {
+      "id": "xxh",
+      "name": "xxh",
+      "description": "SSH ile bağlandığın sunucuya kendi kabuğunu ve ayarlarını götürür.",
+      "category": "networking",
+      "source": "https://github.com/xxh/xxh",
+      "license": "BSD-2-Clause",
+      "executable": "xxh",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "xxh"
+      ],
+      "install_notes": "brew: brew install xxh\npipx: pipx install xxh-xxh\nnix: nix profile install nixpkgs#xxh\nResmî: https://github.com/xxh/xxh\n"
     },
     {
       "id": "yadm",
@@ -18323,6 +22551,50 @@
       "install_notes": "pacman: sudo pacman -S yamllint\napt: sudo apt install yamllint\ndnf: sudo dnf install yamllint\nbrew: brew install yamllint\npipx: pipx install yamllint\nnix: nix profile install nixpkgs#yamllint\nResmî: https://github.com/adrienverge/yamllint\n",
       "stars": 3500,
       "installs": 49891
+    },
+    {
+      "id": "yamlresume",
+      "name": "yamlresume",
+      "description": "YAML dosyasından özgeçmiş (PDF) üretir.",
+      "category": "productivity",
+      "source": "https://github.com/yamlresume/yamlresume",
+      "license": "MIT",
+      "executable": "yamlresume",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "yamlresume"
+      ],
+      "install_notes": "brew: brew install yamlresume\nnpm: npm install -g yamlresume\nResmî: https://github.com/yamlresume/yamlresume\n"
+    },
+    {
+      "id": "yank",
+      "name": "yank",
+      "description": "Terminal çıktısından seçtiğin parçayı panoya kopyalar.",
+      "category": "daily",
+      "source": "https://github.com/mptre/yank",
+      "license": "MIT",
+      "executable": "yank",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "yank"
+      ],
+      "install_notes": "apt: sudo apt install yank\nbrew: brew install yank\nnix: nix profile install nixpkgs#yank\nResmî: https://github.com/mptre/yank\n"
     },
     {
       "id": "yapf",
@@ -18444,6 +22716,28 @@
       "installs": 100173
     },
     {
+      "id": "yewtube",
+      "name": "yewtube",
+      "description": "Terminalden YouTube'da arama yapıp müzik ve video oynatır.",
+      "category": "media",
+      "source": "https://github.com/mps-youtube/yewtube",
+      "license": "GPL-3.0-or-later",
+      "executable": "yt",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "yewtube"
+      ],
+      "install_notes": "brew: brew install yewtube\npipx: pipx install yewtube\nnix: nix profile install nixpkgs#yewtube\nResmî: https://github.com/mps-youtube/yewtube\n"
+    },
+    {
       "id": "ykman",
       "name": "YubiKey Manager",
       "description": "YubiKey cihazlarını yapılandırır.",
@@ -18468,6 +22762,69 @@
       "install_notes": "pacman: sudo pacman -S yubikey-manager\napt: sudo apt install yubikey-manager\ndnf: sudo dnf install yubikey-manager\nbrew: brew install ykman\npipx: pipx install yubikey-manager\nnix: nix profile install nixpkgs#yubikey-manager\nResmî: https://github.com/Yubico/yubikey-manager\n",
       "stars": 1242,
       "installs": 22591
+    },
+    {
+      "id": "yo",
+      "name": "yo",
+      "description": "Yeoman şablonlarıyla yeni proje oluşturur.",
+      "category": "development",
+      "source": "https://github.com/yeoman/yo",
+      "license": "BSD-2-Clause",
+      "executable": "yo",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "yo"
+      ],
+      "install_notes": "brew: brew install yo\nnpm: npm install -g yo\nnix: nix profile install nixpkgs#yo\nResmî: https://github.com/yeoman/yo\n"
+    },
+    {
+      "id": "youtube-tui",
+      "name": "YouTube TUI",
+      "description": "Şık bir terminal YouTube arayüzü.",
+      "category": "media",
+      "source": "https://github.com/Siriusmart/youtube-tui",
+      "license": "GPL-3.0",
+      "executable": "youtube-tui",
+      "install_method": "cargo",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "C",
+      "risk_note": "Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.\n",
+      "install_command": [
+        "cargo",
+        "install",
+        "--locked",
+        "youtube-tui"
+      ],
+      "install_notes": "cargo: cargo install --locked youtube-tui\nResmî: https://github.com/Siriusmart/youtube-tui\n"
+    },
+    {
+      "id": "youtube-viewer",
+      "name": "youtube-viewer",
+      "description": "Hafif terminal YouTube istemcisi.",
+      "category": "media",
+      "source": "https://github.com/trizen/youtube-viewer",
+      "license": "Artistic-2.0",
+      "executable": "youtube-viewer",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#youtube-viewer\nResmî: https://github.com/trizen/youtube-viewer\n"
     },
     {
       "id": "yozefu",
@@ -18570,6 +22927,45 @@
       ],
       "install_notes": "pacman: sudo pacman -S ytfzf\napt: sudo apt install ytfzf\nnix: nix profile install nixpkgs#ytfzf\nResmî: https://github.com/pystardust/ytfzf\n",
       "stars": 4171
+    },
+    {
+      "id": "zbar",
+      "name": "zbar",
+      "description": "Görsellerdeki barkod ve QR kodları okur.",
+      "category": "media",
+      "source": "https://github.com/mchehab/zbar",
+      "license": "LGPL-2.1",
+      "executable": "zbarimg",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "zbar"
+      ],
+      "install_notes": "apt: sudo apt install zbar-tools\nbrew: brew install zbar\nnix: nix profile install nixpkgs#zbar\nResmî: https://github.com/mchehab/zbar\n"
+    },
+    {
+      "id": "zee",
+      "name": "zee",
+      "description": "Rust ile yazılmış modern terminal metin düzenleyicisi.",
+      "category": "editors",
+      "source": "https://github.com/zee-editor/zee",
+      "license": "MIT",
+      "executable": "zee",
+      "install_method": "manual",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "none",
+      "trust_class": "D",
+      "install_notes": "nix: nix profile install nixpkgs#zee\nResmî: https://github.com/zee-editor/zee\n"
     },
     {
       "id": "zellij",
@@ -18723,6 +23119,28 @@
       "install_notes": "cargo: cargo install zoxide --locked\nbrew: brew install zoxide\napt: sudo apt install zoxide\npacman: sudo pacman -S zoxide\ndnf: sudo dnf install zoxide\nnix: nix profile install nixpkgs#zoxide\nResmî: https://github.com/ajeetdsouza/zoxide#installation\n",
       "stars": 41080,
       "installs": 191795
+    },
+    {
+      "id": "zrok",
+      "name": "zrok",
+      "description": "Yerel servisleri ve dosyaları güvenli biçimde internete açar.",
+      "category": "networking",
+      "source": "https://github.com/openziti/zrok",
+      "license": "Apache-2.0",
+      "executable": "zrok",
+      "install_method": "brew",
+      "supported_platforms": [
+        "linux-x64",
+        "linux-aarch64"
+      ],
+      "privilege": "user",
+      "trust_class": "A",
+      "install_command": [
+        "brew",
+        "install",
+        "zrok"
+      ],
+      "install_notes": "brew: brew install zrok\nResmî: https://github.com/openziti/zrok\n"
     },
     {
       "id": "zsh",
@@ -18953,5 +23371,5 @@
       ]
     }
   ],
-  "git_sha": "2b25727d5ab4175cddf3170fb31826ab2208c805"
+  "git_sha": "dbd7dc4e5588ecab48c9cef846c52647bf06a8f5"
 }

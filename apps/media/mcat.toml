@@ -1,0 +1,18 @@
+id = "mcat"
+name = "mcat"
+description = "Görsel, video, PDF ve Markdown'u terminalde gösterir."
+category = "media"
+source = "https://github.com/Skardyy/mcat"
+license = "MIT"
+executable = "mcat"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "mcat"]
+install_notes = """
+brew: brew install mcat
+cargo: cargo install --locked mcat
+nix: nix profile install nixpkgs#mcat
+Resmî: https://github.com/Skardyy/mcat
+"""

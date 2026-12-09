@@ -1,0 +1,15 @@
+id = "vtm"
+name = "vtm"
+description = "Metin tabanlı masaüstü ortamı; pencereler terminal içinde açılır."
+category = "shells"
+source = "https://github.com/directvt/vtm"
+license = "MIT"
+executable = "vtm"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#vtm
+Resmî: https://github.com/directvt/vtm
+"""

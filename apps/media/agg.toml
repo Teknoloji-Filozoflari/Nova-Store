@@ -1,0 +1,17 @@
+id = "agg"
+name = "agg"
+description = "asciinema kayıtlarını GIF'e dönüştürür."
+category = "media"
+source = "https://github.com/asciinema/agg"
+license = "Apache-2.0"
+executable = "agg"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "agg"]
+install_notes = """
+brew: brew install agg
+nix: nix profile install nixpkgs#asciinema-agg
+Resmî: https://github.com/asciinema/agg
+"""

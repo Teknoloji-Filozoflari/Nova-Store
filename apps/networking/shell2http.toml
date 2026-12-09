@@ -1,0 +1,17 @@
+id = "shell2http"
+name = "shell2http"
+description = "Kabuk komutlarını HTTP üzerinden çalıştıran küçük sunucu."
+category = "networking"
+source = "https://github.com/msoap/shell2http"
+license = "MIT"
+executable = "shell2http"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "shell2http"]
+install_notes = """
+brew: brew install shell2http
+nix: nix profile install nixpkgs#shell2http
+Resmî: https://github.com/msoap/shell2http
+"""

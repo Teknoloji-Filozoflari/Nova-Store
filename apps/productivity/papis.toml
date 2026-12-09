@@ -1,0 +1,17 @@
+id = "papis"
+name = "papis"
+description = "Belge ve kaynakça yöneticisi."
+category = "productivity"
+source = "https://github.com/papis/papis"
+license = "GPL-3.0"
+executable = "papis"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "papis"]
+install_notes = """
+brew: brew install papis
+pipx: pipx install papis
+Resmî: https://github.com/papis/papis
+"""

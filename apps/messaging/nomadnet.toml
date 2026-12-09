@@ -1,0 +1,20 @@
+id = "nomadnet"
+name = "nomadnet"
+description = "Reticulum ağı üzerinde merkezsiz mesajlaşma ve sayfa paylaşımı."
+category = "messaging"
+source = "https://github.com/markqvist/NomadNet"
+license = "GPL-3.0-only"
+executable = "nomadnet"
+install_method = "pipx"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "C"
+risk_note = """
+Registry install (cargo/npm/pypi/uv): package contents are not pinned by Nova-Store signatures; review upstream before install.
+"""
+install_command = ["pipx", "install", "nomadnet"]
+install_notes = """
+pipx: pipx install nomadnet
+nix: nix profile install nixpkgs#nomadnet
+Resmî: https://github.com/markqvist/NomadNet
+"""

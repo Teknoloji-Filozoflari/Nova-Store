@@ -1,0 +1,15 @@
+id = "clipse"
+name = "clipse"
+description = "Terminal arayüzlü pano geçmişi yöneticisi."
+category = "daily"
+source = "https://github.com/savedra1/clipse"
+license = "MIT"
+executable = "clipse"
+install_method = "manual"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "none"
+trust_class = "D"
+install_notes = """
+nix: nix profile install nixpkgs#clipse
+Resmî: https://github.com/savedra1/clipse
+"""

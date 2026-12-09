@@ -1,0 +1,17 @@
+id = "krew"
+name = "krew"
+description = "kubectl eklentilerini bulup kuran eklenti yöneticisi."
+category = "cloud"
+source = "https://github.com/kubernetes-sigs/krew"
+license = "Apache-2.0"
+executable = "kubectl-krew"
+install_method = "brew"
+supported_platforms = ["linux-x64", "linux-aarch64"]
+privilege = "user"
+trust_class = "A"
+install_command = ["brew", "install", "krew"]
+install_notes = """
+brew: brew install krew
+nix: nix profile install nixpkgs#krew
+Resmî: https://github.com/kubernetes-sigs/krew
+"""
