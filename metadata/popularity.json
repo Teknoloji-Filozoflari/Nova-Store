@@ -6,236 +6,299 @@
   "stars": 270
  },
  "act": {
-  "installs": 66462,
-  "stars": 72898
+  "installs": 65864,
+  "stars": 72934
  },
  "actionlint": {
-  "installs": 224700,
-  "stars": 4468
+  "installs": 229906,
+  "stars": 4485
  },
  "adguardian": {
-  "stars": 1695
+  "stars": 1698
  },
  "aerc": {
-  "installs": 1938
+  "installs": 1968
  },
  "age": {
-  "installs": 75235,
-  "stars": 24827
+  "installs": 78595,
+  "stars": 24888
+ },
+ "agent-deck": {
+  "installs": 96,
+  "stars": 1399
+ },
+ "agg": {
+  "installs": 5270,
+  "stars": 1764
  },
  "aichat": {
-  "installs": 4726,
-  "stars": 10641
+  "installs": 4626,
+  "stars": 10659
+ },
+ "air": {
+  "stars": 24181
  },
  "alpine": {
-  "installs": 373
+  "installs": 371
  },
  "amdgpu-top": {
-  "stars": 1766
+  "stars": 1774
  },
  "amfora": {
-  "installs": 334,
-  "stars": 1366
+  "installs": 327,
+  "stars": 1364
  },
  "amp-editor": {
-  "installs": 579,
-  "stars": 4145
+  "installs": 562,
+  "stars": 4147
  },
  "ansible": {
-  "installs": 237820
+  "installs": 235851
  },
  "ansible-lint": {
-  "stars": 3942
+  "stars": 3944
  },
  "argocd": {
-  "installs": 145780
+  "installs": 146928
  },
  "aria2": {
-  "installs": 137913
+  "installs": 144271
  },
  "arp-scan": {
-  "installs": 7462,
+  "installs": 7439,
   "stars": 1328
  },
  "arttime": {
-  "stars": 1403
+  "stars": 1408
  },
  "asciimatics-demo": {
   "stars": 4316
  },
  "asciinema": {
-  "installs": 15105
+  "installs": 15142
  },
  "asciiquarium": {
-  "installs": 5124
+  "installs": 5117
  },
  "asdf": {
-  "installs": 94514
+  "installs": 94909
+ },
+ "asn": {
+  "installs": 559,
+  "stars": 1961
  },
  "ast-grep": {
-  "installs": 99568
+  "installs": 100959
  },
  "astroterm": {
-  "stars": 2671
+  "stars": 2692
  },
  "atac": {
-  "installs": 966,
-  "stars": 3760
+  "installs": 953,
+  "stars": 3762
  },
  "atlas": {
-  "installs": 7652
+  "installs": 7521
  },
  "atool": {
-  "installs": 462
+  "installs": 451
  },
  "atuin": {
-  "installs": 201513
+  "installs": 212962
  },
  "auto-cpufreq": {
-  "stars": 7884
+  "stars": 7890
  },
  "autojump": {
-  "installs": 9503,
-  "stars": 16969
+  "installs": 9348,
+  "stars": 16972
+ },
+ "autorestic": {
+  "installs": 163,
+  "stars": 1891
  },
  "aws-cli": {
-  "installs": 2306965
+  "installs": 2300491
  },
  "aws-vault": {
-  "installs": 44516,
-  "stars": 8992
+  "installs": 44532,
+  "stars": 8995
  },
  "bacon": {
-  "installs": 1688
+  "installs": 1664
  },
  "bagels": {
-  "installs": 816,
-  "stars": 2955
+  "installs": 795,
+  "stars": 2962
  },
  "bandwhich": {
-  "installs": 3359,
-  "stars": 12251
+  "installs": 3342,
+  "stars": 12174
+ },
+ "basalt": {
+  "stars": 1423
  },
  "bash": {
-  "installs": 277545
+  "installs": 275566
  },
  "bash-language-server": {
-  "installs": 5616,
-  "stars": 2818
+  "installs": 5740,
+  "stars": 2823
  },
  "bashtop": {
-  "stars": 11115
+  "stars": 11112
  },
  "bat": {
-  "installs": 206744,
-  "stars": 61872
+  "installs": 207464,
+  "stars": 61789
+ },
+ "bats": {
+  "installs": 117699,
+  "stars": 6394
  },
  "bazel": {
-  "installs": 17025
+  "installs": 16644
  },
  "bc": {
-  "installs": 31419
+  "installs": 31268
+ },
+ "beancount": {
+  "installs": 820,
+  "stars": 6309
  },
  "beets": {
-  "installs": 892
+  "installs": 978
  },
  "below": {
-  "stars": 2549
+  "stars": 2552
  },
  "bench": {
   "stars": 910
  },
+ "bfs": {
+  "installs": 1463,
+  "stars": 1287
+ },
  "binsider": {
-  "stars": 4544
+  "stars": 4548
  },
  "binwalk": {
-  "installs": 10386,
-  "stars": 14775
+  "installs": 10430,
+  "stars": 14802
  },
  "biome": {
-  "installs": 44750
+  "installs": 45438
  },
  "bitwarden-cli": {
-  "installs": 50654
+  "installs": 51458
  },
  "black": {
-  "stars": 42263
+  "stars": 42299
+ },
+ "blink": {
+  "installs": 172,
+  "stars": 7627
  },
  "bluetui": {
-  "stars": 3090
+  "stars": 3094
  },
  "bluetuith": {
   "stars": 1435
  },
  "bmon": {
-  "installs": 1514,
+  "installs": 1518,
   "stars": 1404
  },
+ "bob": {
+  "installs": 1775,
+  "stars": 2159
+ },
+ "bookokrat": {
+  "installs": 2844,
+  "stars": 1343
+ },
+ "bore": {
+  "stars": 11672
+ },
  "borg": {
-  "installs": 5010
+  "installs": 4833
  },
  "bottom": {
-  "installs": 37401,
-  "stars": 14501
+  "installs": 37399,
+  "stars": 14404
  },
  "bpftop": {
-  "stars": 2715
+  "stars": 2716
  },
  "bpytop": {
-  "stars": 10929
+  "stars": 10931
  },
  "brightnessctl": {
-  "stars": 1283
+  "stars": 1286
  },
  "brogue-ce": {
-  "stars": 1547
+  "stars": 1556
  },
  "broot": {
-  "installs": 20206,
-  "stars": 13321
+  "installs": 20147,
+  "stars": 13274
  },
  "bsdgames": {
   "stars": 235
  },
  "btop": {
-  "installs": 148338,
-  "stars": 35673
+  "installs": 149203,
+  "stars": 35739
+ },
+ "bucklespring": {
+  "stars": 1567
  },
  "buku": {
   "stars": 7264
  },
  "bulletty": {
-  "stars": 454
+  "stars": 457
+ },
+ "bup": {
+  "installs": 368,
+  "stars": 7382
+ },
+ "byobu": {
+  "installs": 9425,
+  "stars": 1760
  },
  "calcure": {
   "installs": 47,
-  "stars": 2411
+  "stars": 2414
  },
  "calcurse": {
-  "installs": 635
+  "installs": 641
  },
  "caligula": {
-  "stars": 2482
+  "stars": 2492
  },
  "carapace": {
-  "installs": 26745
+  "installs": 26813
+ },
+ "carbon-now-cli": {
+  "stars": 6035
  },
  "carbonyl": {
-  "stars": 19618
+  "stars": 19629
  },
  "cargo-audit": {
-  "installs": 2384
+  "installs": 2451
  },
  "cargo-binstall": {
-  "installs": 16219,
-  "stars": 3008
+  "installs": 16364,
+  "stars": 3014
  },
  "cargo-edit": {
-  "installs": 2540,
-  "stars": 3481
+  "installs": 2502,
+  "stars": 3483
  },
  "cargo-nextest": {
-  "installs": 9580
+  "installs": 10691
  },
  "cargo-watch": {
   "stars": 2846
@@ -250,257 +313,365 @@
   "stars": 1591
  },
  "cava": {
-  "installs": 4342,
-  "stars": 6583
+  "installs": 4348,
+  "stars": 6593
  },
  "cbonsai": {
-  "installs": 2394
+  "installs": 2378
  },
  "ccache": {
-  "installs": 317318
+  "installs": 323504
  },
  "cdebug": {
-  "stars": 1692
+  "stars": 1694
+ },
+ "cfonts": {
+  "installs": 154,
+  "stars": 1911
  },
  "cgdb": {
   "stars": 1856
  },
  "chafa": {
-  "installs": 24874
+  "installs": 25423
  },
  "chatgpt-cli": {
-  "stars": 970
+  "stars": 972
  },
  "chdig": {
   "installs": 369,
   "stars": 301
  },
  "cheat": {
-  "installs": 3040,
-  "stars": 13524
+  "installs": 2957,
+  "stars": 13532
  },
  "checkov": {
-  "installs": 37929
+  "installs": 37880
+ },
+ "chess-tui": {
+  "stars": 1241
  },
  "chezmoi": {
-  "installs": 160873
+  "installs": 164290
  },
  "choose": {
-  "installs": 922,
-  "stars": 2299
+  "installs": 915,
+  "stars": 2301
  },
  "circumflex": {
-  "installs": 1915,
-  "stars": 2118
+  "installs": 1913,
+  "stars": 2124
  },
  "clamav": {
-  "installs": 23289
+  "installs": 23774
  },
  "clang-format": {
-  "installs": 75425
+  "installs": 75295
+ },
+ "claude-monitor": {
+  "stars": 8836
+ },
+ "cliamp": {
+  "stars": 4806
  },
  "clifm": {
-  "stars": 1742
+  "stars": 1743
+ },
+ "clipboard": {
+  "installs": 1311,
+  "stars": 5956
+ },
+ "clipse": {
+  "stars": 1070
  },
  "cloc": {
-  "installs": 40744,
-  "stars": 23708
+  "installs": 41160,
+  "stars": 23721
+ },
+ "cloudflare-speed-cli": {
+  "installs": 3544,
+  "stars": 1111
  },
  "cloudflared": {
-  "installs": 342050,
-  "stars": 16976
+  "installs": 348349,
+  "stars": 17017
  },
  "cmake": {
-  "installs": 1311683
+  "installs": 1305678
  },
  "cmatrix": {
-  "installs": 14227,
-  "stars": 5326
+  "installs": 14087,
+  "stars": 5328
  },
  "cmus": {
-  "installs": 1945,
-  "stars": 6307
+  "installs": 1947,
+  "stars": 6313
  },
  "codespell": {
-  "installs": 5353,
-  "stars": 2446
+  "installs": 5001,
+  "stars": 2448
  },
  "codex": {
-  "stars": 137529
+  "stars": 138486
  },
  "cointop": {
-  "stars": 4381
+  "stars": 4382
+ },
+ "colorls": {
+  "stars": 5155
+ },
+ "concord": {
+  "installs": 1994,
+  "stars": 1727
+ },
+ "cookcli": {
+  "installs": 1801,
+  "stars": 1473
+ },
+ "cookiecutter": {
+  "installs": 8387,
+  "stars": 25200
  },
  "copilot-cli": {
-  "stars": 11520
+  "stars": 11574
  },
  "cosign": {
-  "installs": 54994,
-  "stars": 6508
+  "installs": 55474,
+  "stars": 6526
  },
  "cotp": {
-  "stars": 400
+  "stars": 401
  },
  "cowsay": {
-  "installs": 27077,
+  "installs": 26611,
   "stars": 419
  },
  "cpufetch": {
-  "installs": 703,
-  "stars": 2170
+  "installs": 695,
+  "stars": 2168
  },
  "crane": {
-  "installs": 32653,
-  "stars": 4164
+  "installs": 33137,
+  "stars": 4171
  },
  "crictl": {
-  "installs": 838,
-  "stars": 2036
+  "installs": 769,
+  "stars": 2038
  },
  "croc": {
-  "installs": 23148,
-  "stars": 41120
+  "installs": 23875,
+  "stars": 41167
+ },
+ "cronboard": {
+  "installs": 2007,
+  "stars": 1483
  },
  "crush": {
-  "stars": 29291
+  "stars": 29697
+ },
+ "csvkit": {
+  "stars": 6419
  },
  "csvlens": {
-  "installs": 4418,
-  "stars": 4055
+  "installs": 4502,
+  "stars": 4061
+ },
+ "csvtk": {
+  "installs": 655,
+  "stars": 1175
  },
  "ctop": {
-  "installs": 3793,
-  "stars": 17861
+  "installs": 3785,
+  "stars": 17859
  },
  "curl": {
-  "installs": 298434
+  "installs": 299457
  },
  "curlie": {
-  "installs": 2476,
+  "installs": 2540,
   "stars": 3738
  },
+ "daktilo": {
+  "installs": 137,
+  "stars": 1257
+ },
+ "darkhttpd": {
+  "installs": 92,
+  "stars": 1362
+ },
+ "dasel": {
+  "installs": 14208,
+  "stars": 8183
+ },
  "dblab": {
-  "installs": 1215,
-  "stars": 3254
+  "installs": 1225,
+  "stars": 3259
  },
  "dbmate": {
-  "installs": 8624,
-  "stars": 7589
+  "installs": 8757,
+  "stars": 7597
  },
  "ddgr": {
   "installs": 2346,
-  "stars": 3583
+  "stars": 3588
+ },
+ "decktape": {
+  "stars": 2442
  },
  "delta": {
-  "installs": 116765,
-  "stars": 33127
+  "installs": 119371,
+  "stars": 33043
  },
  "delve": {
-  "installs": 8910,
-  "stars": 24987
+  "installs": 8880,
+  "stars": 24991
  },
  "deno": {
-  "installs": 167129
+  "installs": 168105
  },
  "desed": {
-  "installs": 109,
-  "stars": 1222
+  "installs": 105,
+  "stars": 1223
+ },
+ "desktop-tui": {
+  "stars": 1238
  },
  "devpod": {
-  "stars": 15360
+  "stars": 15368
+ },
+ "diff-so-fancy": {
+  "installs": 12791,
+  "stars": 18133
  },
  "difftastic": {
-  "installs": 27973
+  "installs": 28242
  },
  "dig": {
-  "installs": 16348
+  "installs": 16329
  },
  "direnv": {
-  "installs": 146658
+  "installs": 147323
  },
  "discordo": {
-  "stars": 5915
+  "stars": 5925
  },
  "diskonaut": {
-  "stars": 3169
+  "stars": 3171
+ },
+ "diskus": {
+  "installs": 376,
+  "stars": 1274
  },
  "distrobox": {
-  "installs": 1828,
-  "stars": 13159
+  "installs": 1846,
+  "stars": 13177
  },
  "dive": {
-  "installs": 9867,
-  "stars": 54797
+  "installs": 9777,
+  "stars": 54811
+ },
+ "dnote": {
+  "installs": 273,
+  "stars": 3107
  },
  "dockle": {
-  "stars": 3298
+  "stars": 3305
  },
  "dockly": {
-  "installs": 270,
-  "stars": 4038
+  "installs": 278,
+  "stars": 4039
  },
  "doctl": {
-  "installs": 50830,
-  "stars": 3457
+  "installs": 52405,
+  "stars": 3458
+ },
+ "doctoc": {
+  "stars": 4477
  },
  "dog": {
-  "stars": 6697
+  "stars": 6696
  },
  "doggo": {
-  "installs": 11113,
-  "stars": 4576
+  "installs": 11231,
+  "stars": 4586
  },
  "dolphie": {
-  "installs": 737,
-  "stars": 1209
+  "installs": 741,
+  "stars": 1208
+ },
+ "dolt": {
+  "installs": 17170,
+  "stars": 25128
+ },
+ "doxx": {
+  "installs": 1294,
+  "stars": 3801
  },
  "dprint": {
-  "installs": 6669
+  "installs": 7009
  },
  "dry": {
-  "stars": 3279
+  "stars": 3281
+ },
+ "dstask": {
+  "installs": 317,
+  "stars": 1230
  },
  "dtop": {
-  "installs": 2817,
-  "stars": 1512
+  "installs": 2863,
+  "stars": 1521
  },
  "dua-cli": {
-  "stars": 6625
+  "stars": 6578
  },
  "duckdb": {
-  "installs": 63956
+  "installs": 63063
  },
  "ducker": {
-  "stars": 932
+  "stars": 934
  },
  "duf": {
-  "stars": 15413
+  "stars": 15424
+ },
+ "dune": {
+  "stars": 1084
  },
  "durdraw": {
-  "installs": 433,
-  "stars": 1878
+  "installs": 451,
+  "stars": 1881
  },
  "dust": {
-  "installs": 40115,
-  "stars": 12930
+  "installs": 40536,
+  "stars": 12826
+ },
+ "dyff": {
+  "installs": 3114,
+  "stars": 1921
  },
  "dysk": {
-  "installs": 32680
+  "installs": 32622
  },
  "e1s": {
-  "installs": 402,
-  "stars": 952
+  "installs": 433,
+  "stars": 951
  },
  "editorconfig-checker": {
-  "installs": 3081,
-  "stars": 663
+  "installs": 3075,
+  "stars": 664
  },
  "eget": {
-  "installs": 1412,
-  "stars": 2118
+  "installs": 1397,
+  "stars": 2116
+ },
+ "eilmeldung": {
+  "stars": 1082
+ },
+ "eks-node-viewer": {
+  "stars": 1648
  },
  "eksctl": {
-  "installs": 24060
+  "installs": 24548
  },
  "elia": {
   "stars": 2482
@@ -509,1669 +680,2257 @@
   "stars": 649
  },
  "elvish": {
-  "installs": 279
+  "installs": 278
  },
  "emacs": {
-  "installs": 33640
+  "installs": 31340
  },
  "endcord": {
-  "stars": 1052
+  "stars": 1056
  },
  "entr": {
-  "installs": 9316
+  "installs": 9325
+ },
+ "epr": {
+  "installs": 224,
+  "stars": 1422
  },
  "erdtree": {
-  "stars": 2603
+  "stars": 2605
  },
  "etcdctl": {
-  "installs": 8073
+  "installs": 8044
  },
  "euporie": {
-  "stars": 2727
+  "stars": 2732
  },
  "exiftool": {
-  "installs": 146079
+  "installs": 156535
  },
  "eza": {
-  "stars": 24351
+  "stars": 24250
  },
  "f2": {
-  "installs": 261
+  "installs": 318
  },
  "fabric-ai": {
-  "stars": 44877
+  "stars": 44937
  },
  "fail2ban": {
-  "stars": 19202
+  "stars": 19253
  },
  "far2l": {
-  "stars": 2250
+  "stars": 2251
  },
  "fasd": {
-  "stars": 5890
+  "stars": 5888
  },
  "fastfetch": {
-  "installs": 216021,
-  "stars": 25581
+  "installs": 213936,
+  "stars": 25641
+ },
+ "fastmod": {
+  "installs": 517,
+  "stars": 1942
+ },
+ "fclones": {
+  "installs": 1248,
+  "stars": 3038
  },
  "fd": {
-  "installs": 276985,
-  "stars": 45460
+  "installs": 280476,
+  "stars": 45378
  },
  "fdupes": {
-  "stars": 3043
+  "stars": 3046
  },
  "felix": {
   "stars": 924
  },
  "feroxbuster": {
-  "installs": 3153,
-  "stars": 8218
+  "installs": 3182,
+  "stars": 8225
  },
  "fff": {
   "stars": 4177
  },
  "ffmpeg": {
-  "installs": 1791234
+  "installs": 1809496
+ },
+ "ffsend": {
+  "installs": 166,
+  "stars": 7437
  },
  "ffuf": {
-  "installs": 10666,
-  "stars": 17173
+  "installs": 10815,
+  "stars": 17221
  },
  "figlet": {
-  "installs": 14595
+  "installs": 14461
  },
  "fio": {
-  "installs": 6102,
-  "stars": 6449
+  "installs": 6173,
+  "stars": 6453
  },
  "fish": {
-  "installs": 150312
+  "installs": 150755
  },
  "flamegraph": {
-  "stars": 19865
+  "stars": 19875
+ },
+ "flow-control": {
+  "installs": 383,
+  "stars": 2583
  },
  "flux": {
-  "installs": 3893
+  "installs": 3829
  },
  "flyctl": {
-  "installs": 194119
+  "installs": 196428
  },
  "fnm": {
-  "installs": 72486,
-  "stars": 27591
+  "installs": 73166,
+  "stars": 27642
  },
  "freeze": {
-  "stars": 4936
+  "stars": 4939
  },
  "fresh-editor": {
-  "stars": 9688
+  "stars": 9750
  },
  "frogmouth": {
-  "stars": 3330
+  "stars": 3331
  },
  "frotz": {
   "installs": 480
  },
  "fselect": {
-  "installs": 1347,
-  "stars": 4482
+  "installs": 1255,
+  "stars": 4485
  },
  "fx": {
-  "installs": 11049,
-  "stars": 20731
+  "installs": 11061,
+  "stars": 20744
  },
  "fzf": {
-  "stars": 84943
+  "stars": 84893
  },
  "fzy": {
-  "installs": 1473,
-  "stars": 3321
+  "installs": 1489,
+  "stars": 3324
  },
  "gallery-dl": {
-  "installs": 36149,
-  "stars": 20797
+  "installs": 36155,
+  "stars": 20890
+ },
+ "gcalcli": {
+  "installs": 4983,
+  "stars": 3792
  },
  "gdb": {
-  "installs": 24500
+  "installs": 24486
  },
  "gdu": {
-  "installs": 14689,
-  "stars": 6255
+  "installs": 15440,
+  "stars": 6280
  },
  "gemini-cli": {
-  "stars": 109741
+  "stars": 109974
  },
  "genact": {
-  "installs": 1865,
-  "stars": 12261
+  "installs": 1944,
+  "stars": 12309
  },
  "ggc": {
-  "installs": 914,
+  "installs": 925,
   "stars": 288
  },
  "gh": {
-  "installs": 3299982
+  "installs": 3351373
  },
  "gh-dash": {
-  "stars": 12807
+  "stars": 12836
  },
  "gifsicle": {
-  "installs": 12282
+  "installs": 12681
  },
  "git-absorb": {
-  "installs": 2304,
-  "stars": 5772
+  "installs": 2196,
+  "stars": 5778
  },
  "git-cliff": {
-  "installs": 5165,
-  "stars": 12462
+  "installs": 5193,
+  "stars": 12475
  },
  "git-crypt": {
-  "installs": 36715
+  "installs": 36161
  },
  "git-extras": {
-  "installs": 4866,
-  "stars": 18130
+  "installs": 4877,
+  "stars": 18129
  },
  "git-filter-repo": {
-  "installs": 90835,
-  "stars": 13599
+  "installs": 90971,
+  "stars": 13633
  },
  "git-lfs": {
-  "installs": 252007
+  "installs": 253127
  },
  "git-quick-stats": {
-  "installs": 2285,
-  "stars": 7014
+  "installs": 2278,
+  "stars": 7017
+ },
+ "git-secret": {
+  "installs": 3272,
+  "stars": 4063
  },
  "git-town": {
-  "installs": 3478,
-  "stars": 3410
+  "installs": 3494,
+  "stars": 3415
+ },
+ "gita": {
+  "installs": 161,
+  "stars": 1977
  },
  "gitleaks": {
-  "installs": 140433,
-  "stars": 31626
+  "installs": 144073,
+  "stars": 31796
+ },
+ "gitlogue": {
+  "installs": 1788,
+  "stars": 5306
+ },
+ "gitmoji-cli": {
+  "stars": 4831
  },
  "gitoxide": {
-  "installs": 1225,
-  "stars": 12201
+  "installs": 1216,
+  "stars": 12249
  },
  "gitsign": {
-  "installs": 461,
-  "stars": 1140
+  "installs": 466,
+  "stars": 1141
+ },
+ "gittype": {
+  "installs": 373,
+  "stars": 1689
  },
  "gitu": {
-  "stars": 2977
+  "stars": 2980
  },
  "gitui": {
-  "installs": 9377,
-  "stars": 22707
+  "installs": 9168,
+  "stars": 22721
  },
  "glab": {
-  "installs": 422752
+  "installs": 440984
  },
  "glances": {
-  "installs": 47375,
-  "stars": 34066
+  "installs": 46993,
+  "stars": 34112
  },
  "glow": {
-  "installs": 71777,
-  "stars": 28407
+  "installs": 75078,
+  "stars": 28430
  },
  "gnuchess": {
-  "installs": 243
+  "installs": 233
  },
  "go": {
-  "installs": 1220334
+  "installs": 1228520
  },
  "gobang": {
   "stars": 3327
  },
  "gobuster": {
-  "installs": 7083,
-  "stars": 14390
+  "installs": 7067,
+  "stars": 14409
+ },
+ "gocryptfs": {
+  "installs": 235,
+  "stars": 4846
+ },
+ "godap": {
+  "installs": 357,
+  "stars": 1003
  },
  "goful": {
   "stars": 383
  },
+ "gojq": {
+  "installs": 796,
+  "stars": 3826
+ },
  "golangci-lint": {
-  "installs": 144416
+  "installs": 145220
  },
  "gomuks": {
-  "stars": 1740
+  "stars": 1742
  },
  "gonzo": {
-  "installs": 1612,
+  "installs": 1600,
   "stars": 2806
  },
  "gopass": {
-  "installs": 3541,
-  "stars": 7356
+  "installs": 3972,
+  "stars": 7377
  },
  "gopls": {
-  "stars": 8028
+  "stars": 8030
  },
  "gotop": {
   "stars": 3102
  },
+ "gowall": {
+  "installs": 619,
+  "stars": 2331
+ },
  "gpg-tui": {
-  "installs": 520,
-  "stars": 1782
+  "installs": 507,
+  "stars": 1786
  },
  "gping": {
-  "installs": 7984,
-  "stars": 12766
+  "installs": 8093,
+  "stars": 12776
  },
  "gptme": {
-  "stars": 4507
+  "stars": 4510
+ },
+ "grex": {
+  "installs": 1904,
+  "stars": 8325
+ },
+ "grit": {
+  "stars": 1702
+ },
+ "gron": {
+  "installs": 2633,
+  "stars": 14545
  },
  "grpcurl": {
-  "installs": 30225,
-  "stars": 12895
+  "installs": 30082,
+  "stars": 12908
  },
  "grype": {
-  "installs": 35940,
-  "stars": 13425
+  "installs": 35706,
+  "stars": 13459
+ },
+ "gtop": {
+  "installs": 963,
+  "stars": 9929
  },
  "gtrash": {
   "installs": 165,
   "stars": 325
  },
  "gum": {
-  "installs": 32911,
-  "stars": 24835
+  "installs": 32959,
+  "stars": 24797
  },
  "gurk": {
-  "stars": 1419
+  "stars": 1421
  },
  "hackernews-tui": {
   "stars": 721
  },
  "hadolint": {
-  "installs": 29993,
-  "stars": 12568
+  "installs": 32302,
+  "stars": 12579
  },
  "harlequin": {
-  "stars": 6556
+  "stars": 6566
  },
  "hatch": {
-  "installs": 6540
+  "installs": 6489
  },
  "hcloud": {
-  "installs": 22666,
-  "stars": 1889
+  "installs": 23119,
+  "stars": 1894
  },
  "heaptrack": {
-  "stars": 4211
+  "stars": 4213
  },
  "helix": {
-  "installs": 22757
+  "installs": 22786
  },
  "helm": {
-  "installs": 488724
+  "installs": 488063
  },
  "helmfile": {
-  "installs": 40387,
-  "stars": 5239
+  "installs": 41411,
+  "stars": 5246
  },
  "hexedit": {
   "stars": 130
  },
  "hexyl": {
-  "installs": 3522,
-  "stars": 10438
+  "installs": 3488,
+  "stars": 10412
  },
  "himalaya": {
-  "installs": 117386,
-  "stars": 7798
+  "installs": 117846,
+  "stars": 7851
+ },
+ "hishtory": {
+  "installs": 148,
+  "stars": 3140
  },
  "hledger": {
-  "installs": 4719
+  "installs": 4594
  },
  "hollywood": {
-  "stars": 3288
+  "stars": 3293
  },
  "home-manager": {
-  "stars": 10599
+  "stars": 10622
  },
  "howdoi": {
   "stars": 10842
  },
  "hstr": {
-  "installs": 1450,
-  "stars": 4471
+  "installs": 1452,
+  "stars": 4474
  },
  "htop": {
-  "installs": 250400
+  "installs": 250490
  },
  "httpie": {
-  "installs": 75387
+  "installs": 72287
  },
  "httpstat": {
-  "installs": 316,
+  "installs": 317,
   "stars": 6222
  },
  "httpx-pd": {
-  "installs": 8630,
-  "stars": 10710
+  "installs": 8735,
+  "stars": 10744
  },
  "httrack": {
-  "installs": 23909
+  "installs": 23966
+ },
+ "hugo": {
+  "installs": 176258,
+  "stars": 90723
  },
  "hunter": {
   "stars": 1337
  },
  "hurl": {
-  "installs": 4987
+  "installs": 4954
  },
  "hwatch": {
-  "installs": 1915
+  "installs": 1882,
+  "stars": 1099
  },
  "hwinfo": {
   "stars": 317
  },
  "hydra": {
-  "stars": 12652
+  "stars": 12675
  },
  "hyfetch": {
-  "installs": 2292,
-  "stars": 2175
+  "installs": 2256,
+  "stars": 2180
  },
  "hyperfine": {
-  "installs": 22672,
-  "stars": 29530
+  "installs": 22896,
+  "stars": 29492
  },
  "iamb": {
-  "installs": 504,
-  "stars": 1343
+  "installs": 502,
+  "stars": 1342
  },
  "igrep": {
-  "stars": 850
+  "stars": 851
  },
  "imagemagick": {
-  "installs": 769631
+  "installs": 762895
+ },
+ "imgp": {
+  "installs": 366,
+  "stars": 1095
  },
  "impala": {
   "stars": 2904
  },
  "influxdb-cli": {
-  "installs": 2500
+  "installs": 2504
  },
  "infracost": {
-  "installs": 11582
+  "installs": 11760
+ },
+ "inshellisense": {
+  "installs": 282,
+  "stars": 10821
+ },
+ "intelli-shell": {
+  "installs": 718,
+  "stars": 1319
  },
  "iotop": {
-  "stars": 692
+  "stars": 693
  },
  "ipcalc": {
-  "installs": 2517
+  "installs": 2490
  },
  "iperf3": {
-  "installs": 85560
+  "installs": 85629
  },
  "iredis": {
-  "stars": 2762
+  "stars": 2763
  },
  "irssi": {
-  "installs": 3700
+  "installs": 3699
  },
  "isd": {
-  "stars": 2164
+  "stars": 2165
+ },
+ "jaq": {
+  "installs": 3931,
+  "stars": 3876
+ },
+ "jc": {
+  "installs": 3909,
+  "stars": 8722
+ },
+ "jid": {
+  "installs": 1371,
+  "stars": 7211
+ },
+ "jira-cli": {
+  "installs": 9814,
+  "stars": 6109
+ },
+ "jiratui": {
+  "installs": 3774,
+  "stars": 1736
  },
  "jj": {
-  "installs": 47194,
-  "stars": 32800
+  "installs": 47699,
+  "stars": 32891
  },
  "jless": {
-  "installs": 5857,
-  "stars": 5533
+  "installs": 5868,
+  "stars": 5537
+ },
+ "jnv": {
+  "installs": 2140,
+  "stars": 6142
+ },
+ "jo": {
+  "installs": 9667,
+  "stars": 4872
  },
  "joshuto": {
-  "installs": 257,
+  "installs": 261,
   "stars": 3748
  },
  "jp2a": {
-  "stars": 1089
+  "stars": 1092
  },
  "jpegoptim": {
-  "installs": 4761,
-  "stars": 1831
+  "installs": 5224,
+  "stars": 1834
  },
  "jq": {
-  "installs": 804231,
-  "stars": 36689
+  "installs": 803701,
+  "stars": 36585
  },
  "jqp": {
-  "installs": 742,
+  "installs": 831,
   "stars": 2851
  },
  "just": {
-  "installs": 441659,
-  "stars": 37070
+  "installs": 439170,
+  "stars": 37097
  },
  "k3d": {
-  "installs": 102186
+  "installs": 101255
  },
  "k6": {
-  "installs": 68387
+  "installs": 68340
  },
  "k9s": {
-  "installs": 154659
+  "installs": 159507
  },
  "kakoune": {
-  "installs": 1427
+  "installs": 1414
+ },
+ "kalker": {
+  "stars": 1941
  },
  "kaskade": {
-  "installs": 911,
+  "installs": 880,
   "stars": 1044
  },
+ "kb": {
+  "stars": 3434
+ },
  "kdash": {
-  "installs": 311,
+  "installs": 316,
   "stars": 2560
  },
+ "kew": {
+  "installs": 3357,
+  "stars": 3243
+ },
  "khal": {
-  "installs": 1827
+  "installs": 1829
  },
  "khard": {
-  "stars": 676
+  "stars": 675
  },
  "kibi": {
-  "stars": 1967
+  "stars": 1968
+ },
+ "killport": {
+  "installs": 643,
+  "stars": 1843
  },
  "kind": {
-  "installs": 57872
+  "installs": 57748
  },
  "kmon": {
-  "stars": 2969
+  "stars": 2972
  },
  "kompose": {
-  "installs": 4836
+  "installs": 4888
  },
  "kopia": {
-  "installs": 2393
+  "installs": 2385
+ },
+ "krew": {
+  "installs": 11359,
+  "stars": 7057
  },
  "ktop": {
-  "stars": 1122
+  "stars": 1125
  },
  "kubecolor": {
-  "installs": 7557,
-  "stars": 1492
+  "installs": 7603,
+  "stars": 1494
  },
  "kubeconform": {
-  "installs": 248283,
-  "stars": 3281
+  "installs": 253449,
+  "stars": 3285
  },
  "kubectx": {
-  "installs": 50410,
-  "stars": 20249
+  "installs": 50467,
+  "stars": 20220
+ },
+ "kubefwd": {
+  "installs": 1018,
+  "stars": 4188
  },
  "kubens": {
-  "installs": 50410,
-  "stars": 20249
+  "installs": 50467,
+  "stars": 20220
  },
  "kubeseal": {
-  "installs": 22747,
-  "stars": 9376
+  "installs": 22739,
+  "stars": 9381
  },
  "kubeshark": {
-  "installs": 2038
+  "installs": 2009
  },
  "kubetui": {
-  "stars": 411
+  "stars": 412
  },
  "kubie": {
-  "installs": 4302,
-  "stars": 2676
+  "installs": 4512,
+  "stars": 2683
  },
  "kustomize": {
-  "installs": 165852
+  "installs": 166199
+ },
+ "landrun": {
+  "installs": 133,
+  "stars": 2366
  },
  "lavat": {
-  "stars": 650
+  "stars": 652
  },
  "lazydocker": {
-  "stars": 53598
+  "stars": 53587
  },
  "lazygit": {
-  "stars": 84392
+  "stars": 84430
  },
  "lazyjournal": {
-  "installs": 1412,
-  "stars": 1463
+  "installs": 1407,
+  "stars": 1464
  },
  "lazysql": {
-  "stars": 4470
+  "stars": 4482
+ },
+ "lazyssh": {
+  "installs": 2017,
+  "stars": 4042
  },
  "ledger": {
-  "installs": 1472
+  "installs": 1447
  },
  "lf": {
-  "installs": 5043,
-  "stars": 9621
+  "installs": 4525,
+  "stars": 9628
  },
  "lfimg": {
   "stars": 267
  },
  "lfk": {
-  "installs": 1015,
-  "stars": 947
+  "installs": 1063,
+  "stars": 953
+ },
+ "lftp": {
+  "installs": 16416,
+  "stars": 1310
  },
  "links": {
-  "installs": 3004
+  "installs": 2996
  },
  "linode-cli": {
   "stars": 445
  },
  "llama-cpp": {
-  "installs": 297188,
-  "stars": 138034
+  "installs": 300979,
+  "stars": 139194
  },
  "lldb": {
-  "installs": 319015
+  "installs": 320161
  },
  "llmfit": {
-  "installs": 75094,
-  "stars": 39653
+  "installs": 75899,
+  "stars": 40727
  },
  "lnav": {
-  "installs": 8911
+  "installs": 8918
  },
  "loc": {
   "stars": 2452
  },
  "localstack": {
-  "installs": 6434
+  "installs": 5938
+ },
+ "logdy": {
+  "installs": 661,
+  "stars": 2324
  },
  "lolcat": {
-  "stars": 6603
+  "stars": 6602
  },
  "lsd": {
-  "stars": 16442
+  "stars": 16394
  },
  "lsix": {
-  "installs": 217,
-  "stars": 4174
+  "installs": 214,
+  "stars": 4173
  },
  "lsof": {
-  "installs": 9599,
+  "installs": 8816,
   "stars": 580
  },
  "lua-language-server": {
-  "installs": 23054
+  "installs": 23513
+ },
+ "lux": {
+  "installs": 1072,
+  "stars": 31875
+ },
+ "lychee": {
+  "installs": 19709,
+  "stars": 4205
  },
  "lynis": {
-  "installs": 2268
+  "installs": 2281
  },
  "lynx": {
-  "installs": 14618
+  "installs": 14503
  },
  "macchina": {
-  "stars": 2000
+  "stars": 1999
+ },
+ "mackup": {
+  "installs": 7087,
+  "stars": 15368
  },
  "magic-wormhole": {
-  "installs": 15035
+  "installs": 15105
  },
  "mapscii": {
-  "stars": 9297
+  "stars": 9296
  },
  "mariadb-client": {
-  "installs": 37664
+  "installs": 37733
  },
  "markdownlint-cli2": {
-  "installs": 12457,
-  "stars": 999
+  "installs": 12324,
+  "stars": 1006
+ },
+ "markitdown": {
+  "stars": 201905
  },
  "marksman": {
-  "installs": 7028,
-  "stars": 3417
+  "installs": 6914,
+  "stars": 3425
+ },
+ "marp-cli": {
+  "installs": 8981,
+  "stars": 3969
  },
  "masscan": {
-  "stars": 26212
+  "stars": 26223
+ },
+ "massren": {
+  "installs": 114,
+  "stars": 1401
  },
  "mblaze": {
   "stars": 515
  },
  "mc": {
-  "installs": 20339
+  "installs": 20014
+ },
+ "mcat": {
+  "installs": 3462,
+  "stars": 1506
  },
  "mcfly": {
-  "installs": 2599,
-  "stars": 7834
+  "installs": 2576,
+  "stars": 7840
  },
  "md-tui": {
-  "stars": 570
+  "stars": 574
+ },
+ "mdbook": {
+  "installs": 2809,
+  "stars": 22382
  },
  "mdcat": {
-  "installs": 7817,
-  "stars": 2409
+  "installs": 7875,
+  "stars": 2408
+ },
+ "mdp": {
+  "installs": 331,
+  "stars": 5286
  },
  "mediainfo": {
-  "installs": 18050
+  "installs": 18069
  },
  "mergiraf": {
-  "installs": 3290
+  "installs": 3281
  },
  "meson": {
-  "installs": 58843
+  "installs": 57452
  },
  "micro": {
-  "installs": 16187
+  "installs": 16179
  },
  "miller": {
-  "installs": 9743
+  "installs": 10132
  },
  "minesweep-rs": {
   "stars": 234
  },
  "minikube": {
-  "installs": 53105
+  "installs": 52517
+ },
+ "minisign": {
+  "installs": 12271,
+  "stars": 2990
  },
  "mise": {
-  "installs": 877816
+  "installs": 886317
  },
  "mmv": {
   "stars": 808
  },
  "mods": {
-  "installs": 702,
-  "stars": 4520
+  "installs": 654,
+  "stars": 4518
  },
  "mold": {
-  "stars": 17801
+  "stars": 17815
  },
  "monolith": {
-  "installs": 2632,
-  "stars": 15647
+  "installs": 2640,
+  "stars": 15667
  },
- "moreutils": {
-  "installs": 34861
- },
- "mpd": {
-  "installs": 5503
- },
- "mpv": {
-  "installs": 93179
- },
- "msedit": {
-  "installs": 1600,
-  "stars": 14840
- },
- "mtr": {
-  "installs": 28550,
-  "stars": 3403
- },
- "multitail": {
-  "installs": 1091
- },
- "musikcube": {
-  "installs": 945
- },
- "mycli": {
-  "installs": 30381,
-  "stars": 12008
- },
- "nano": {
-  "installs": 35022
- },
- "nap": {
-  "installs": 149,
+ "mop": {
   "stars": 2217
  },
+ "moreutils": {
+  "installs": 34485
+ },
+ "mpd": {
+  "installs": 5646
+ },
+ "mpv": {
+  "installs": 93312
+ },
+ "mq": {
+  "installs": 5015,
+  "stars": 1094
+ },
+ "msedit": {
+  "installs": 1615,
+  "stars": 14864
+ },
+ "mtr": {
+  "installs": 29562,
+  "stars": 3407
+ },
+ "multitail": {
+  "installs": 1081
+ },
+ "murex": {
+  "installs": 324,
+  "stars": 1932
+ },
+ "musikcube": {
+  "installs": 940
+ },
+ "mycli": {
+  "installs": 30756,
+  "stars": 12012
+ },
+ "nano": {
+  "installs": 34855
+ },
+ "nap": {
+  "installs": 148,
+  "stars": 2219
+ },
  "navi": {
-  "installs": 3906,
-  "stars": 17923
+  "installs": 3777,
+  "stars": 17937
  },
  "nb": {
-  "installs": 1992
+  "installs": 1991
  },
  "ncdu": {
-  "installs": 35773
+  "installs": 35595
  },
  "nchat": {
-  "stars": 2050
+  "stars": 2062
  },
  "ncmpcpp": {
-  "installs": 1158,
-  "stars": 2509
+  "installs": 1137,
+  "stars": 2512
  },
  "ncpamixer": {
   "stars": 452
  },
  "ncspot": {
-  "installs": 2196,
-  "stars": 6826
+  "installs": 2176,
+  "stars": 6830
  },
  "neofetch": {
-  "stars": 23607
+  "stars": 23597
  },
  "neomutt": {
-  "installs": 5402
+  "installs": 5228
  },
  "neovim": {
-  "installs": 496016,
-  "stars": 104349
+  "installs": 497688,
+  "stars": 104307
  },
  "nerdctl": {
-  "stars": 10505
+  "stars": 10510
  },
  "nerdlog": {
-  "installs": 223,
-  "stars": 1593
+  "installs": 221,
+  "stars": 1596
  },
  "nethack": {
-  "installs": 2648
+  "installs": 2639
  },
  "nethogs": {
-  "stars": 3723
+  "stars": 3728
  },
  "netscanner": {
-  "stars": 1914
+  "stars": 1918
  },
  "newsboat": {
-  "installs": 4491
+  "installs": 4483
  },
  "ngrep": {
-  "installs": 2209,
-  "stars": 1028
+  "installs": 2098,
+  "stars": 1029
  },
  "nikto": {
-  "stars": 10906
+  "stars": 10919
  },
  "ninja": {
-  "installs": 363045
+  "installs": 365920
  },
  "nload": {
-  "installs": 1279,
-  "stars": 419
+  "installs": 1256,
+  "stars": 423
  },
  "nmap": {
-  "installs": 267910
+  "installs": 269000
  },
  "nnn": {
-  "installs": 7117,
-  "stars": 22167
+  "installs": 7109,
+  "stars": 22180
+ },
+ "no-more-secrets": {
+  "installs": 236,
+  "stars": 7853
  },
  "nodejs": {
-  "installs": 2631817
+  "installs": 2674812
  },
  "nom": {
   "stars": 760
+ },
+ "nomadnet": {
+  "stars": 2700
  },
  "nsnake": {
   "stars": 229
  },
  "nuclei": {
-  "stars": 33619
+  "stars": 33784
  },
  "nudoku": {
-  "installs": 615,
+  "installs": 616,
   "stars": 376
  },
+ "numbat": {
+  "installs": 1517,
+  "stars": 2877
+ },
  "nushell": {
-  "installs": 47879
+  "installs": 47130
  },
  "nvitop": {
-  "stars": 7277
+  "stars": 7285
  },
  "nvme-cli": {
-  "stars": 1909
+  "stars": 1913
  },
  "nvtop": {
-  "installs": 7477,
-  "stars": 11201
+  "installs": 7535,
+  "stars": 11214
  },
  "nyancat": {
-  "stars": 1592
+  "stars": 1594
  },
  "offlineimap": {
-  "stars": 641
+  "stars": 642
  },
  "oh-my-pi": {
-  "stars": 40686
+  "stars": 41149
  },
  "oh-my-posh": {
-  "installs": 61773
+  "installs": 60638
  },
  "oha": {
   "installs": 5515,
-  "stars": 10853
+  "stars": 10812
  },
  "oils": {
-  "installs": 203
+  "installs": 196
  },
  "onefetch": {
-  "stars": 12097
+  "stars": 12109
  },
  "openapi-tui": {
-  "stars": 1370
+  "stars": 1375
  },
  "openhands": {
-  "stars": 95071
+  "stars": 95552
  },
  "opentofu": {
-  "installs": 100548
+  "installs": 99585
+ },
+ "ops": {
+  "stars": 1537
  },
  "orbiton": {
-  "stars": 734
+  "stars": 735
  },
  "oryx": {
-  "stars": 2615
+  "stars": 2617
  },
  "osv-scanner": {
-  "installs": 30610,
-  "stars": 11725
+  "installs": 32156,
+  "stars": 11776
  },
  "otel-tui": {
-  "installs": 28,
-  "stars": 1142
+  "installs": 29,
+  "stars": 1144
  },
  "oterm": {
-  "installs": 2945,
-  "stars": 2450
+  "installs": 2900,
+  "stars": 2451
+ },
+ "ots": {
+  "installs": 216,
+  "stars": 1846
  },
  "ouch": {
-  "installs": 3432,
-  "stars": 3986
+  "installs": 3463,
+  "stars": 3926
+ },
+ "ov": {
+  "installs": 1199,
+  "stars": 2059
+ },
+ "ox": {
+  "installs": 196,
+  "stars": 3759
  },
  "oxipng": {
-  "installs": 9061,
-  "stars": 4359
+  "installs": 9051,
+  "stars": 4377
  },
  "oxker": {
-  "stars": 2101
+  "stars": 2111
  },
  "p7zip": {
-  "installs": 132222
+  "installs": 135926
  },
  "pacseek": {
-  "stars": 674
+  "stars": 676
  },
  "pandoc": {
-  "installs": 412568
+  "installs": 410276
+ },
+ "papis": {
+  "installs": 350,
+  "stars": 1814
  },
  "parallel": {
-  "installs": 67090
+  "installs": 66820
  },
  "paru": {
-  "stars": 9160
+  "stars": 9170
  },
  "pass": {
-  "installs": 6011
+  "installs": 5882
+ },
+ "pastel": {
+  "installs": 1014,
+  "stars": 6656
+ },
+ "patat": {
+  "installs": 109,
+  "stars": 2753
  },
  "pdm": {
-  "installs": 8248
+  "installs": 8036
  },
  "peco": {
-  "installs": 4240,
-  "stars": 7913
+  "installs": 4150,
+  "stars": 7914
+ },
+ "pet": {
+  "installs": 385,
+  "stars": 5403
  },
  "pfetch": {
-  "stars": 2162
+  "stars": 2161
  },
  "pg-activity": {
   "stars": 3059
  },
  "pgcli": {
-  "installs": 14909,
-  "stars": 13467
+  "installs": 14981,
+  "stars": 13465
  },
  "piper-tts": {
-  "stars": 6557
+  "stars": 6634
  },
  "pipes-sh": {
-  "installs": 2054,
-  "stars": 3062
+  "installs": 2030,
+  "stars": 3065
  },
  "pipx": {
-  "installs": 763107
+  "installs": 790192
  },
  "pkgx": {
-  "installs": 887
+  "installs": 880
+ },
+ "plakar": {
+  "installs": 1671,
+  "stars": 2504
  },
  "plandex": {
-  "stars": 15935
+  "stars": 15938
  },
  "planor": {
   "stars": 86
  },
  "playerctl": {
-  "stars": 2985
+  "stars": 2987
+ },
+ "pm2": {
+  "stars": 43341
  },
  "pngquant": {
-  "installs": 18797
+  "installs": 19061
  },
  "pnpm": {
-  "installs": 622912
+  "installs": 627165
  },
  "podman-tui": {
-  "installs": 7734,
-  "stars": 1279
+  "installs": 7861,
+  "stars": 1283
  },
  "pokete": {
   "stars": 3157
  },
  "pop": {
   "installs": 460,
-  "stars": 2938
+  "stars": 2943
  },
  "popeye": {
-  "installs": 1519
+  "installs": 1563
  },
  "poppler": {
-  "installs": 714235
+  "installs": 724214
  },
  "posting": {
-  "stars": 12673
+  "stars": 12685
  },
  "powertop": {
   "stars": 1363
  },
  "pre-commit": {
-  "installs": 125349
+  "installs": 127258
  },
  "presenterm": {
-  "installs": 1545,
-  "stars": 9023
+  "installs": 1536,
+  "stars": 9031
  },
  "process-compose": {
-  "stars": 2982
+  "stars": 2990
  },
  "procs": {
-  "installs": 14020,
-  "stars": 6356
+  "installs": 14073,
+  "stars": 6326
  },
  "progress": {
-  "installs": 764,
-  "stars": 8858
+  "installs": 776,
+  "stars": 8857
+ },
+ "proxelar": {
+  "installs": 416,
+  "stars": 1127
  },
  "prs": {
-  "installs": 105,
+  "installs": 96,
   "stars": 268
  },
  "pspg": {
-  "installs": 1406,
-  "stars": 2746
+  "installs": 1419,
+  "stars": 2747
  },
  "psql": {
-  "installs": 267165
+  "installs": 269555
  },
  "pudb": {
   "stars": 3257
  },
  "pueue": {
-  "installs": 1313,
-  "stars": 6475
+  "installs": 1335,
+  "stars": 6490
  },
  "pulsemixer": {
   "stars": 809
  },
  "pulumi": {
-  "installs": 40101
+  "installs": 40073
  },
  "pv": {
-  "installs": 40563
+  "installs": 40085
  },
  "pyenv": {
-  "installs": 684427,
-  "stars": 45190
+  "installs": 674425,
+  "stars": 45195
+ },
+ "pyradio": {
+  "stars": 1104
  },
  "pyright": {
-  "stars": 15772
+  "stars": 15779
  },
  "q-dns": {
-  "installs": 722,
-  "stars": 2565
+  "installs": 705,
+  "stars": 2571
  },
  "qpdf": {
-  "installs": 70630,
-  "stars": 5646
+  "installs": 73330,
+  "stars": 5661
+ },
+ "qrcp": {
+  "installs": 359,
+  "stars": 10545
  },
  "qsv": {
-  "installs": 9374,
-  "stars": 3978
+  "installs": 9210,
+  "stars": 3928
+ },
+ "quickemu": {
+  "stars": 16875
  },
  "qwen-code": {
-  "stars": 31188
+  "stars": 31385
  },
  "radare2": {
-  "installs": 21747
+  "installs": 21890
  },
  "rainfrog": {
-  "installs": 2998,
-  "stars": 5434
+  "installs": 2923,
+  "stars": 5438
  },
  "ramalama": {
-  "installs": 7991,
-  "stars": 3129
+  "installs": 7872,
+  "stars": 3139
  },
  "ranger": {
-  "installs": 5719,
-  "stars": 17470
+  "installs": 5681,
+  "stars": 17475
  },
  "rbenv": {
-  "installs": 95053,
-  "stars": 16755
+  "installs": 92821,
+  "stars": 16756
  },
  "rbw": {
-  "installs": 1141,
-  "stars": 1629
+  "installs": 1156,
+  "stars": 1637
+ },
+ "rclip": {
+  "stars": 1086
  },
  "rclone": {
-  "installs": 231142
+  "installs": 237794
  },
  "rdfind": {
-  "stars": 1324
+  "stars": 1326
+ },
+ "recoverpy": {
+  "installs": 21,
+  "stars": 1804
  },
  "redis": {
-  "installs": 340975
+  "installs": 345935
+ },
+ "reflex": {
+  "installs": 157,
+  "stars": 3548
  },
  "regctl": {
-  "installs": 2352,
-  "stars": 1989
+  "installs": 2306,
+  "stars": 1995
+ },
+ "release-it": {
+  "installs": 532,
+  "stars": 9087
  },
  "repgrep": {
-  "stars": 550
+  "stars": 551
+ },
+ "repomix": {
+  "stars": 29912
  },
  "resterm": {
-  "installs": 6640,
-  "stars": 2018
+  "installs": 6553,
+  "stars": 2020
  },
  "restic": {
-  "installs": 25753
+  "installs": 28032
+ },
+ "rich-cli": {
+  "stars": 3783
  },
  "ripgrep": {
-  "stars": 70892
+  "stars": 70983
+ },
+ "ripgrep-all": {
+  "installs": 3613,
+  "stars": 9967
  },
  "rmlint": {
-  "stars": 2489
+  "stars": 2496
+ },
+ "roapi": {
+  "installs": 93,
+  "stars": 3438
+ },
+ "rpg-cli": {
+  "installs": 34,
+  "stars": 1679
+ },
+ "rsnapshot": {
+  "installs": 170,
+  "stars": 3694
  },
  "rsync": {
-  "installs": 143468
+  "installs": 145100
+ },
+ "rtorrent": {
+  "installs": 5881,
+  "stars": 4901
  },
  "ruff": {
-  "installs": 131316,
-  "stars": 51918
+  "installs": 132155,
+  "stars": 51903
  },
  "runme": {
-  "installs": 5049,
-  "stars": 2219
+  "installs": 4920,
+  "stars": 2223
  },
  "rustic": {
-  "installs": 749
+  "installs": 751
  },
  "rustnet": {
-  "stars": 5596
+  "stars": 5732
  },
  "rustscan": {
-  "installs": 2450,
-  "stars": 20900
+  "installs": 2436,
+  "stars": 20943
  },
  "rustup": {
-  "installs": 115546
+  "installs": 117511
  },
  "rusty-rain": {
   "stars": 481
  },
  "s-search": {
-  "installs": 759,
-  "stars": 2621
+  "installs": 758,
+  "stars": 2623
  },
  "s-tui": {
-  "stars": 5126
+  "stars": 5125
  },
  "s3cmd": {
-  "installs": 9223
+  "installs": 9495
+ },
+ "s5cmd": {
+  "installs": 1523,
+  "stars": 4257
+ },
+ "sad": {
+  "installs": 519,
+  "stars": 2063
  },
  "sc-im": {
   "stars": 5729
  },
  "scc": {
-  "installs": 7696,
-  "stars": 8928
+  "installs": 7757,
+  "stars": 8948
  },
  "sccache": {
-  "installs": 46638,
-  "stars": 8051
+  "installs": 47865,
+  "stars": 8090
  },
  "scooter": {
-  "installs": 788,
-  "stars": 1307
+  "installs": 784,
+  "stars": 1309
  },
  "screenfetch": {
-  "stars": 4082
+  "stars": 4081
+ },
+ "scriptisto": {
+  "installs": 25,
+  "stars": 1097
  },
  "sd": {
-  "installs": 15667,
-  "stars": 7596
+  "installs": 15827,
+  "stars": 7534
  },
  "semgrep": {
-  "installs": 79435,
-  "stars": 18237
+  "installs": 80172,
+  "stars": 18335
  },
  "sen": {
   "stars": 1047
  },
  "sequin": {
-  "installs": 76,
-  "stars": 815
+  "installs": 74,
+  "stars": 816
  },
  "serie": {
-  "stars": 2227
+  "stars": 2237
+ },
+ "serve": {
+  "stars": 9921
  },
  "sesh": {
-  "installs": 9453,
-  "stars": 2947
+  "installs": 9971,
+  "stars": 2953
+ },
+ "shallow-backup": {
+  "installs": 249,
+  "stars": 1342
+ },
+ "sharing": {
+  "stars": 1846
  },
  "shell-gpt": {
-  "stars": 12339
+  "stars": 12344
+ },
+ "shell2http": {
+  "installs": 87,
+  "stars": 1519
  },
  "shellcheck": {
-  "installs": 204191,
-  "stars": 40437
+  "installs": 214808,
+  "stars": 40458
+ },
+ "shellspec": {
+  "installs": 3586,
+  "stars": 1412
  },
  "shfmt": {
-  "installs": 90767,
-  "stars": 9251
+  "installs": 92961,
+  "stars": 9269
+ },
+ "sift": {
+  "installs": 253,
+  "stars": 1656
  },
  "signal-cli": {
-  "stars": 5086
+  "stars": 5098
  },
  "skaffold": {
-  "installs": 16693
+  "installs": 16761
  },
  "skate": {
-  "installs": 146,
-  "stars": 1859
+  "installs": 144,
+  "stars": 1861
  },
  "skim": {
-  "stars": 7031
+  "stars": 7037
  },
  "skopeo": {
-  "stars": 11455
+  "stars": 11476
  },
  "sl": {
-  "installs": 6645,
-  "stars": 3366
+  "installs": 6492,
+  "stars": 3373
  },
  "slides": {
-  "installs": 599,
-  "stars": 11721
+  "installs": 588,
+  "stars": 11729
  },
  "slumber": {
   "stars": 1240
  },
  "smartmontools": {
-  "installs": 45698
+  "installs": 47830
+ },
+ "smassh": {
+  "stars": 2063
+ },
+ "smenu": {
+  "installs": 37,
+  "stars": 2512
+ },
+ "snallygaster": {
+  "stars": 2114
+ },
+ "sngrep": {
+  "installs": 660,
+  "stars": 1219
+ },
+ "so": {
+  "installs": 184,
+  "stars": 1423
  },
  "socat": {
-  "installs": 66330,
+  "installs": 64588,
   "stars": 338
  },
+ "socialscan": {
+  "stars": 1883
+ },
  "soft-serve": {
-  "stars": 7267
+  "stars": 7266
  },
  "sops": {
-  "installs": 99747,
-  "stars": 23991
+  "installs": 99245,
+  "stars": 24043
  },
  "sox": {
-  "installs": 28391
+  "installs": 28502
  },
  "speedtest-cli": {
-  "stars": 14027
+  "stars": 14026
+ },
+ "spotatui": {
+  "stars": 1925
  },
  "spotdl": {
-  "stars": 27074
+  "stars": 27162
  },
  "spotify-player": {
-  "installs": 7310,
-  "stars": 7343
+  "installs": 7317,
+  "stars": 7358
+ },
+ "sq": {
+  "installs": 2646,
+  "stars": 2584
  },
  "sqlfluff": {
-  "installs": 8032
+  "installs": 8301
+ },
+ "sqlit": {
+  "stars": 5029
  },
  "sqlite3": {
-  "installs": 125878
+  "installs": 127586
  },
  "ssh-audit": {
-  "installs": 1058,
-  "stars": 4379
+  "installs": 1088,
+  "stars": 4391
+ },
+ "ssh-chat": {
+  "stars": 5925
+ },
+ "sshamble": {
+  "stars": 1285
+ },
+ "sshfs": {
+  "installs": 929,
+  "stars": 7785
+ },
+ "sshm": {
+  "stars": 1440
+ },
+ "sshs": {
+  "installs": 1253,
+  "stars": 1661
+ },
+ "sshuttle": {
+  "installs": 26640,
+  "stars": 13711
+ },
+ "sshx": {
+  "installs": 169,
+  "stars": 7741
  },
  "starship": {
-  "installs": 274336
+  "installs": 290330
+ },
+ "steam-tui": {
+  "stars": 1043
  },
  "step-cli": {
-  "installs": 10596
+  "installs": 10388
  },
  "stern": {
-  "installs": 28247,
-  "stars": 4936
+  "installs": 27986,
+  "stars": 4942
  },
  "stockfish": {
-  "installs": 5930
+  "installs": 6088
  },
  "streamlink": {
-  "installs": 14152
+  "installs": 13738
  },
  "stress-ng": {
-  "installs": 35104,
-  "stars": 2838
+  "installs": 38083,
+  "stars": 2843
  },
  "stu": {
-  "installs": 338,
+  "installs": 343,
   "stars": 931
  },
  "stylua": {
-  "installs": 14215,
-  "stars": 2369
+  "installs": 14371,
+  "stars": 2376
  },
  "subfinder": {
-  "installs": 12217,
-  "stars": 14937
+  "installs": 12279,
+  "stars": 14982
  },
  "superfile": {
-  "installs": 8692,
-  "stars": 24180
+  "installs": 8821,
+  "stars": 24250
+ },
+ "surge": {
+  "stars": 3666
+ },
+ "svgo": {
+  "installs": 2678,
+  "stars": 22877
  },
  "syft": {
-  "installs": 39155,
-  "stars": 10035
+  "installs": 38795,
+  "stars": 10062
  },
  "syncthing": {
-  "installs": 49805
+  "installs": 51733
  },
  "sysdig": {
-  "stars": 8325
+  "stars": 8324
  },
  "systemctl-tui": {
-  "stars": 2121
+  "stars": 2128
+ },
+ "systemd-manager-tui": {
+  "stars": 1607
+ },
+ "systeroid": {
+  "stars": 1477
  },
  "sysz": {
-  "stars": 1889
+  "stars": 1890
+ },
+ "t-rec": {
+  "installs": 358,
+  "stars": 1260
  },
  "tabiew": {
-  "stars": 3200
+  "stars": 3204
  },
  "taplo": {
-  "installs": 10683
+  "installs": 10939
  },
  "task": {
-  "installs": 6754
+  "installs": 6873
+ },
+ "taskbook": {
+  "stars": 9352
  },
  "taskell": {
   "stars": 1779
  },
  "taskwarrior-tui": {
-  "installs": 3100,
+  "installs": 3080,
   "stars": 2163
  },
  "tcpdump": {
-  "installs": 10177
+  "installs": 11504
  },
  "tcsh": {
-  "installs": 2494
+  "installs": 2438
+ },
+ "tdf": {
+  "installs": 407,
+  "stars": 2042
+ },
+ "tdl": {
+  "stars": 8393
  },
  "tealdeer": {
-  "stars": 6714
+  "stars": 6730
  },
  "television": {
-  "stars": 6466
+  "stars": 6471
+ },
+ "teller": {
+  "installs": 134,
+  "stars": 3239
+ },
+ "tere": {
+  "installs": 129,
+  "stars": 1808
  },
  "termframe": {
+  "installs": 487,
   "stars": 148
  },
+ "terminal-image-viewer": {
+  "installs": 212,
+  "stars": 1688
+ },
  "terminal-parrot": {
-  "stars": 1421
+  "stars": 1422
  },
  "termscp": {
-  "stars": 3184
+  "stars": 3190
  },
  "termshark": {
-  "installs": 541,
-  "stars": 10079
+  "installs": 531,
+  "stars": 10083
  },
  "termusic": {
-  "stars": 2261
+  "stars": 2264
  },
  "terraform-docs": {
-  "installs": 72311
+  "installs": 72562
  },
  "terragrunt": {
-  "installs": 111287
+  "installs": 107744
  },
  "testssl": {
-  "installs": 6096
+  "installs": 6255
  },
  "tflint": {
-  "stars": 5869
+  "stars": 5872
  },
  "tftui": {
-  "stars": 1299
+  "stars": 1300
  },
  "tgpt": {
-  "installs": 1003,
-  "stars": 3309
+  "installs": 1029,
+  "stars": 3312
+ },
+ "tgt": {
+  "stars": 1063
  },
  "thefuck": {
-  "stars": 98017
+  "stars": 98242
  },
  "ticker": {
-  "stars": 6281
+  "stars": 6286
  },
  "tickrs": {
-  "stars": 1716
+  "stars": 1717
  },
  "tig": {
-  "installs": 16184
+  "installs": 15993
  },
  "tilt": {
-  "installs": 111728
+  "installs": 111230
+ },
+ "timetrap": {
+  "stars": 1511
  },
  "timg": {
-  "installs": 2478,
-  "stars": 2816
+  "installs": 2487,
+  "stars": 2823
  },
  "tiny": {
-  "stars": 1180
+  "stars": 1182
  },
  "tiptop": {
   "stars": 2136
  },
  "tldr": {
-  "stars": 64370
+  "stars": 64421
+ },
+ "tldx": {
+  "installs": 585,
+  "stars": 1943
+ },
+ "tmate": {
+  "installs": 1214,
+  "stars": 6139
  },
  "tmatrix": {
   "stars": 435
  },
  "tmux": {
-  "installs": 607489,
-  "stars": 50895
+  "installs": 618684,
+  "stars": 50912
  },
  "tmuxinator": {
-  "installs": 7500,
+  "installs": 7418,
   "stars": 13747
  },
  "todo-txt": {
-  "installs": 637,
-  "stars": 6206
+  "installs": 660,
+  "stars": 6204
  },
  "todoman": {
-  "stars": 604
+  "stars": 606
  },
  "toilet": {
-  "stars": 315
+  "stars": 316
  },
  "toipe": {
-  "stars": 667
+  "stars": 665
  },
  "tokei": {
-  "installs": 17899,
-  "stars": 15252
+  "installs": 17910,
+  "stars": 15217
  },
  "toot": {
   "stars": 1331
  },
  "topgrade": {
-  "installs": 51048,
-  "stars": 4896
+  "installs": 51355,
+  "stars": 4914
+ },
+ "torrra": {
+  "installs": 590,
+  "stars": 1246
+ },
+ "toxic": {
+  "stars": 1308
+ },
+ "tproxy": {
+  "installs": 165,
+  "stars": 3712
  },
  "translate-shell": {
-  "installs": 1477,
-  "stars": 7540
+  "installs": 1486,
+  "stars": 7543
  },
  "trash-cli": {
-  "installs": 23267,
-  "stars": 4664
+  "installs": 23464,
+  "stars": 4677
  },
  "tree": {
-  "installs": 316219
+  "installs": 313261
  },
  "treemd": {
-  "stars": 741
+  "stars": 749
  },
  "trippy": {
-  "installs": 2673,
-  "stars": 8240
+  "installs": 2669,
+  "stars": 8267
  },
  "trivy": {
-  "installs": 145125
+  "installs": 148014
  },
  "trufflehog": {
-  "installs": 63542,
-  "stars": 29909
+  "installs": 63520,
+  "stars": 30063
+ },
+ "trurl": {
+  "installs": 127,
+  "stars": 3381
+ },
+ "trzsz-ssh": {
+  "installs": 1827,
+  "stars": 2817
+ },
+ "ttl": {
+  "installs": 1066,
+  "stars": 1511
  },
  "tts": {
-  "stars": 46322
+  "stars": 46338
  },
  "tty-clock": {
-  "installs": 1145,
-  "stars": 1156
+  "installs": 1152,
+  "stars": 1158
  },
  "tty-share": {
-  "installs": 116
+  "installs": 115
  },
  "tty-solitaire": {
-  "installs": 135,
-  "stars": 364
+  "installs": 143,
+  "stars": 363
+ },
+ "ttyd": {
+  "installs": 10671,
+  "stars": 12732
  },
  "ttygif": {
-  "installs": 151,
+  "installs": 153,
   "stars": 4014
  },
  "ttyper": {
-  "stars": 1622
+  "stars": 1623
+ },
+ "ttyplot": {
+  "installs": 365,
+  "stars": 1393
+ },
+ "tuios": {
+  "installs": 7184,
+  "stars": 6980
  },
  "tut": {
-  "installs": 77,
+  "installs": 75,
   "stars": 501
  },
+ "twin": {
+  "stars": 1079
+ },
  "typos": {
-  "installs": 54510,
-  "stars": 4244
+  "installs": 54845,
+  "stars": 4250
  },
  "tz": {
-  "installs": 308,
-  "stars": 904
+  "installs": 224,
+  "stars": 905
  },
  "ueberzugpp": {
-  "stars": 1335
+  "stars": 1334
  },
  "ugrep": {
-  "installs": 44852
+  "installs": 44945
  },
  "unimatrix": {
   "stars": 1951
  },
+ "unison": {
+  "installs": 7574,
+  "stars": 5633
+ },
  "units": {
-  "installs": 1230
+  "installs": 1148
  },
  "unzip": {
   "installs": 41655
  },
  "updo": {
-  "stars": 1152
+  "stars": 1153
+ },
+ "upterm": {
+  "installs": 641,
+  "stars": 1367
+ },
+ "urlhunter": {
+  "stars": 1706
  },
  "urlscan": {
   "stars": 250
  },
  "usql": {
-  "stars": 10193
+  "stars": 10204
  },
  "uv": {
-  "installs": 2128442,
-  "stars": 93106
+  "installs": 2165709,
+  "stars": 93233
  },
  "vale": {
-  "installs": 82803
+  "installs": 83391
  },
  "valkey": {
-  "installs": 14629
+  "installs": 14885
  },
  "vault": {
-  "installs": 31
+  "installs": 30
  },
  "vdirsyncer": {
-  "stars": 1925
+  "stars": 1928
  },
  "vegeta": {
-  "installs": 2344,
-  "stars": 25262
+  "installs": 2286,
+  "stars": 25267
  },
  "velero": {
-  "installs": 16756
+  "installs": 16795
+ },
+ "vet": {
+  "installs": 536,
+  "stars": 1132
  },
  "vhs": {
-  "installs": 10054,
-  "stars": 21612
+  "installs": 10706,
+  "stars": 21602
  },
  "viddy": {
-  "installs": 3157,
-  "stars": 5462
+  "installs": 3189,
+  "stars": 5464
  },
  "vifm": {
-  "installs": 1494
+  "installs": 1500
  },
  "vim": {
-  "installs": 270552
+  "installs": 276211
  },
  "vis": {
-  "stars": 5380
+  "stars": 5407
  },
  "viu": {
-  "stars": 3320
+  "stars": 3325
+ },
+ "vivid": {
+  "installs": 7946,
+  "stars": 2297
  },
  "volta": {
-  "installs": 4929
+  "installs": 4663
  },
  "vtcode": {
-  "installs": 2086,
-  "stars": 928
+  "installs": 2054,
+  "stars": 931
+ },
+ "vtm": {
+  "stars": 3386
  },
  "w3m": {
-  "installs": 11594,
-  "stars": 1093
+  "installs": 11605,
+  "stars": 1095
+ },
+ "walk": {
+  "installs": 1108,
+  "stars": 3656
  },
  "wander": {
   "stars": 483
  },
  "watchexec": {
-  "installs": 13561,
-  "stars": 7455
+  "installs": 14494,
+  "stars": 7411
  },
  "watson": {
-  "stars": 2555
+  "stars": 2556
  },
  "wavemon": {
-  "stars": 1274
+  "stars": 1275
  },
  "weatherspect": {
   "stars": 8
  },
+ "weathr": {
+  "stars": 3112
+ },
  "websocat": {
-  "installs": 15727,
-  "stars": 8766
+  "installs": 15813,
+  "stars": 8775
  },
  "weechat": {
-  "installs": 7437
+  "installs": 7392
  },
  "wego": {
-  "installs": 313,
-  "stars": 8579
+  "installs": 310,
+  "stars": 8580
  },
  "wget": {
-  "installs": 314881
+  "installs": 313688
  },
  "whisper-cpp": {
-  "stars": 55982
+  "stars": 56113
  },
  "whois": {
-  "installs": 4429,
-  "stars": 636
+  "installs": 4390,
+  "stars": 635
+ },
+ "wiremix": {
+  "stars": 1120
  },
  "wishlist": {
-  "installs": 81,
-  "stars": 1676
+  "installs": 83,
+  "stars": 1679
+ },
+ "write-good": {
+  "installs": 187,
+  "stars": 5110
+ },
+ "wrkflw": {
+  "installs": 265,
+  "stars": 3363
  },
  "wtfutil": {
-  "installs": 3405
+  "installs": 3388
+ },
+ "wuzz": {
+  "stars": 10771
  },
  "xh": {
-  "installs": 14996,
-  "stars": 8351
+  "installs": 15057,
+  "stars": 8315
+ },
+ "xleak": {
+  "installs": 350,
+  "stars": 1534
  },
  "xplr": {
-  "stars": 4860
+  "stars": 4862
+ },
+ "xq": {
+  "installs": 3649,
+  "stars": 1166
  },
  "xsv": {
-  "installs": 971,
-  "stars": 10875
+  "installs": 946,
+  "stars": 10828
+ },
+ "xxh": {
+  "installs": 363,
+  "stars": 6143
  },
  "yadm": {
-  "installs": 1395,
-  "stars": 6487
+  "installs": 1418,
+  "stars": 6497
  },
  "yamllint": {
-  "installs": 49891,
-  "stars": 3500
+  "installs": 50530,
+  "stars": 3502
+ },
+ "yamlresume": {
+  "installs": 856,
+  "stars": 1576
+ },
+ "yank": {
+  "installs": 222,
+  "stars": 1721
  },
  "yapf": {
-  "stars": 13987
+  "stars": 13986
  },
  "yarn": {
-  "installs": 60802
+  "installs": 59179
  },
  "yash": {
-  "installs": 98
+  "installs": 107
  },
  "yay": {
-  "stars": 13870
+  "stars": 13874
  },
  "yazi": {
-  "installs": 100173,
-  "stars": 43957
+  "installs": 100411,
+  "stars": 44072
+ },
+ "yewtube": {
+  "installs": 1461,
+  "stars": 8818
  },
  "ykman": {
-  "installs": 22591,
-  "stars": 1242
+  "installs": 24032,
+  "stars": 1243
+ },
+ "yo": {
+  "installs": 392,
+  "stars": 3967
+ },
+ "youtube-tui": {
+  "stars": 1208
+ },
+ "youtube-viewer": {
+  "stars": 1323
  },
  "yozefu": {
-  "installs": 322,
+  "installs": 320,
   "stars": 357
  },
  "yq": {
-  "installs": 622982,
-  "stars": 16479
+  "installs": 630560,
+  "stars": 16455
  },
  "yt-dlp": {
-  "installs": 645933,
-  "stars": 213625
+  "installs": 651914,
+  "stars": 215551
  },
  "ytfzf": {
-  "stars": 4171
+  "stars": 4172
+ },
+ "zbar": {
+  "installs": 25213,
+  "stars": 1396
+ },
+ "zee": {
+  "stars": 1817
  },
  "zellij": {
-  "installs": 72166
+  "installs": 73297
  },
  "zenith": {
-  "installs": 1326,
-  "stars": 3079
+  "installs": 1323,
+  "stars": 3080
  },
  "zile": {
-  "installs": 139
+  "installs": 136
  },
  "zip": {
-  "installs": 11589
+  "installs": 12010
  },
  "zk": {
-  "installs": 2027,
-  "stars": 2896
+  "installs": 1991,
+  "stars": 2943
  },
  "zoxide": {
-  "installs": 191795,
-  "stars": 41080
+  "installs": 199124,
+  "stars": 41048
+ },
+ "zrok": {
+  "installs": 2453,
+  "stars": 4856
  },
  "zsh": {
-  "installs": 219829
+  "installs": 222881
  }
 }
